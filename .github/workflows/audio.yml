@@ -22,7 +22,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: |
           sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install -q kokoro-onnx==0.4.9 soundfile numpy
+          pip install -q kokoro-onnx==0.7.0 soundfile numpy
           mkdir -p voces
           B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
           curl -sL -o voces/kokoro.onnx $B/kokoro-v1.0.onnx
