@@ -1,0 +1,62 @@
+# Graba en los ordenadores de GitHub (gratis en repositorios públicos) las frases que aún no tienen MP3 y las sube al repositorio.
+name: Grabar audio
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["_proyecto/audio/PEDIDO.txt"]
+permissions:
+  contents: write
+concurrency: audio
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q kokoro-onnx==0.4.9 soundfile numpy
+          mkdir -p voces
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -sL -o voces/kokoro.onnx $B/kokoro-v1.0.onnx
+          curl -sL -o voces/voices.bin $B/voices-v1.0.bin
+          find audio -name '*.mp3' 2>/dev/null | sort > antes.txt || true
+      - run: cd _proyecto && VOCES=$PWD/../voces python3 -m audio.generar --parte ${{ matrix.parte }}/10 --minutos 100
+      - run: |
+          mkdir -p sale/mp3
+          find audio -name '*.mp3' | sort | comm -13 antes.txt - | xargs -r cp -t sale/mp3
+          cp _proyecto/audio/tiempos-*.json sale/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        with: {name: "parte-${{ matrix.parte }}", path: sale, if-no-files-found: ignore}
+  juntar:
+    needs: grabar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: partes}
+      - run: |
+          mkdir -p audio
+          find partes -name '*.mp3' -exec mv -t audio {} +
+          python3 - <<'P'
+          import json, glob, pathlib
+          f = pathlib.Path("_proyecto/audio/tiempos.json"); t = json.loads(f.read_text()) if f.exists() else {}
+          for g in glob.glob("partes/**/tiempos-*.json", recursive=True): t.update(json.load(open(g)))
+          f.write_text(json.dumps(t))
+          P
+          rm -rf partes
+          pip install -q shapely
+          python3 _proyecto/build.py $(cat _proyecto/audio/OPCIONES.txt 2>/dev/null)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio _proyecto/audio/tiempos.json index.html sw.js
+          git commit -m "Audio grabado" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done

@@ -1,0 +1,938 @@
+@@ deck hello | A1 | Saludos y presentaciones
+to introduce | presentar | Can I introduce my friend Rosa? | ¿Os presento a mi amiga Rosa?
+a first name | un nombre de pila | Her first name is Olivia. | Su nombre de pila es Olivia.
+a surname | un apellido | How do you spell your surname? | ¿Cómo se escribe tu apellido?
+Nice to meet you | Encantado de conocerte | Nice to meet you, Ben. I'm Clara. | Encantada de conocerte, Ben. Soy Clara.
+How are you? | ¿Cómo estás? | Hi, Mark! How are you? | ¡Hola, Mark! ¿Cómo estás?
+Good evening | Buenas noches (al llegar) | Good evening, and welcome to the hotel. | Buenas noches y bienvenidos al hotel.
+Good night | Buenas noches (al irse a dormir) | I'm going to bed. Good night! | Me voy a la cama. ¡Buenas noches!
+See you later | Hasta luego | I'm off to class. See you later! | Me voy a clase. ¡Hasta luego!
+to shake hands | darse la mano | At work, people usually shake hands. | En el trabajo la gente suele darse la mano.
+a neighbour | un vecino, una vecina | My neighbour is from Wales. | Mi vecina es de Gales.
+a stranger | un desconocido | I feel shy with strangers. | Soy tímido con los desconocidos.
+a guest | un invitado, una invitada | There are ten guests at the party. | Hay diez invitados en la fiesta.
+a language | un idioma | He speaks three languages. | Habla tres idiomas.
+to spell | deletrear | Can you spell your name, please? | ¿Puedes deletrear tu nombre, por favor?
+Excuse me | Perdona (para llamar la atención) | Excuse me, is this seat free? | Perdona, ¿está libre este asiento?
+Cheers | Gracias (informal), ¡salud! | Here's your coffee. Oh, cheers! | Aquí tienes tu café. ¡Ah, gracias!
+
+@@ deck cafe | A1 | En el café
+a cup of tea | una taza de té | Could I have a cup of tea, please? | ¿Me pones una taza de té, por favor?
+a white coffee | un café con leche | A white coffee without sugar, please. | Un café con leche sin azúcar, por favor.
+a black coffee | un café solo | My dad always has a black coffee after lunch. | Mi padre siempre se toma un café solo después de comer.
+tap water | agua del grifo | Can we have some tap water, please? | ¿Nos pones agua del grifo, por favor?
+still water | agua sin gas | Is that still water or sparkling water? | ¿Es agua sin gas o con gas?
+an orange juice | un zumo de naranja | I'd like an orange juice with ice. | Quiero un zumo de naranja con hielo.
+a slice of cake | un trozo de tarta | Let's share a slice of cake. | Vamos a compartir un trozo de tarta.
+a biscuit | una galleta | I love a biscuit with my tea. | Me encanta tomarme una galleta con el té.
+toast | pan tostado | I have toast and butter for breakfast. | Desayuno pan tostado con mantequilla.
+jam | mermelada | This strawberry jam is homemade. | Esta mermelada de fresa es casera.
+a tray | una bandeja | Put the cups on the tray. | Pon las tazas en la bandeja.
+a spoon | una cuchara | Excuse me, I need a clean spoon. | Perdone, necesito una cuchara limpia.
+the bill | la cuenta | Can we have the bill, please? | ¿Nos trae la cuenta, por favor?
+to order | pedir (en un bar) | Are you ready to order? | ¿Ya sabéis qué vais a pedir?
+to take away | para llevar | Two teas to take away, please. | Dos tés para llevar, por favor.
+a waiter | un camarero | The waiter is very friendly. | El camarero es muy simpático.
+
+@@ deck family | A1 | La familia
+parents | padres (padre y madre) | My parents live in Reading. | Mis padres viven en Reading.
+a husband | un marido | Her husband is a chef. | Su marido es cocinero.
+a wife | una mujer, una esposa | His wife works at the hospital. | Su mujer trabaja en el hospital.
+a daughter | una hija | They've got a daughter and two sons. | Tienen una hija y dos hijos.
+a son | un hijo | My son is six years old. | Mi hijo tiene seis años.
+a cousin | un primo, una prima | My cousin and I are the same age. | Mi prima y yo tenemos la misma edad.
+an aunt | una tía | My aunt makes fantastic paella. | Mi tía hace una paella buenísima.
+an uncle | un tío | Is your uncle on holiday? | ¿Tu tío está de vacaciones?
+a niece | una sobrina | My niece loves dinosaurs. | A mi sobrina le encantan los dinosaurios.
+a nephew | un sobrino | Our nephew is at university. | Nuestro sobrino está en la universidad.
+relatives | parientes | I've got relatives in Scotland. | Tengo parientes en Escocia.
+siblings | hermanos (chicos y chicas) | Have you got any siblings? | ¿Tienes hermanos?
+a grandson | un nieto | Their grandson plays the piano. | Su nieto toca el piano.
+an only child | un hijo único, una hija única | I'm an only child, but I've got lots of cousins. | Soy hijo único, pero tengo un montón de primos.
+a twin | un gemelo, una gemela | Lily is my twin sister. | Lily es mi hermana gemela.
+to look like | parecerse a (físicamente) | You look like your grandmother. | Te pareces a tu abuela.
+
+@@ deck daily | A1 | El día a día y las horas
+to wake up | despertarse | I wake up before my alarm. | Me despierto antes de que suene el despertador.
+to get up | levantarse | We get up late on Sundays. | Los domingos nos levantamos tarde.
+to have a shower | ducharse | I have a shower at night. | Me ducho por la noche.
+to get dressed | vestirse | The kids get dressed on their own. | Los niños se visten solos.
+to have breakfast | desayunar | She has breakfast on the train. | Desayuna en el tren.
+to brush your teeth | lavarse los dientes | Brush your teeth before bed. | Lávate los dientes antes de acostarte.
+to leave home | salir de casa | I leave home at quarter to eight. | Salgo de casa a las ocho menos cuarto.
+to get to work | llegar al trabajo | He gets to work at nine. | Llega al trabajo a las nueve.
+half past | y media | The class starts at half past ten. | La clase empieza a las diez y media.
+quarter to | menos cuarto | Lunch is at quarter to one. | La comida es a la una menos cuarto.
+midnight | medianoche | The last bus leaves at midnight. | El último autobús sale a medianoche.
+to get home | llegar a casa | What time do you get home? | ¿A qué hora llegas a casa?
+to have a nap | echarse la siesta | My grandad has a nap every afternoon. | Mi abuelo se echa la siesta todas las tardes.
+to go to bed | acostarse | I usually go to bed at eleven. | Normalmente me acuesto a las once.
+once a week | una vez a la semana | We go swimming once a week. | Vamos a nadar una vez a la semana.
+at the weekend | el fin de semana | I never work at the weekend. | Nunca trabajo el fin de semana.
+
+@@ deck town | A1 | En la ciudad
+a high street | una calle principal, la calle de las tiendas | There's a bakery on the high street. | Hay una panadería en la calle principal.
+a cash machine | un cajero automático | Is there a cash machine near here? | ¿Hay algún cajero por aquí cerca?
+a chemist's | una farmacia | The chemist's closes at six. | La farmacia cierra a las seis.
+a library | una biblioteca | I study in the library on Saturdays. | Los sábados estudio en la biblioteca.
+a bookshop | una librería | This bookshop has got a lovely café. | Esta librería tiene una cafetería preciosa.
+a pavement | una acera | Please walk on the pavement. | Camina por la acera, por favor.
+a zebra crossing | un paso de cebra | Cross at the zebra crossing. | Cruza por el paso de cebra.
+traffic lights | un semáforo | Turn left at the traffic lights. | Gira a la izquierda en el semáforo.
+a roundabout | una rotonda | At the roundabout, go straight on. | En la rotonda, sigue recto.
+a corner | una esquina | The bank is on the corner. | El banco está en la esquina.
+opposite | enfrente de | The post office is opposite the church. | Correos está enfrente de la iglesia.
+next to | al lado de | My hotel is next to the station. | Mi hotel está al lado de la estación.
+straight on | todo recto | Go straight on for two minutes. | Sigue todo recto dos minutos.
+to turn right | girar a la derecha | Turn right after the bridge. | Gira a la derecha después del puente.
+to cross | cruzar | Look both ways before you cross the road. | Mira a los dos lados antes de cruzar la calle.
+a bus stop | una parada de autobús | The bus stop is in front of the school. | La parada de autobús está delante del colegio.
+
+@@ deck food | A1 | La compra y la comida
+a market stall | un puesto de mercado | This market stall sells fresh fish. | Este puesto vende pescado fresco.
+vegetables | verduras | The children don't like vegetables. | A los niños no les gustan las verduras.
+potatoes | patatas | Roast potatoes are my favourite. | Las patatas asadas son mis favoritas.
+an onion | una cebolla | Can you chop an onion, please? | ¿Puedes picar una cebolla, por favor?
+garlic | ajo | My mum puts garlic in everything. | Mi madre le echa ajo a todo.
+strawberries | fresas | English strawberries are delicious in June. | Las fresas inglesas están riquísimas en junio.
+a loaf of bread | un pan (la pieza entera) | We need a loaf of bread and some milk. | Necesitamos un pan y leche.
+a dozen eggs | una docena de huevos | A dozen eggs, please. | Una docena de huevos, por favor.
+half a kilo | medio kilo | Half a kilo of tomatoes, please. | Medio kilo de tomates, por favor.
+a tin of tuna | una lata de atún | There's a tin of tuna in the cupboard. | Hay una lata de atún en el armario.
+ham | jamón | I'd like a ham sandwich, please. | Quiero un sándwich de jamón, por favor.
+chicken | pollo | We often have chicken on Sundays. | Los domingos solemos comer pollo.
+fresh | fresco | The bread is fresh today. | El pan es del día.
+a shopping list | una lista de la compra | Where's the shopping list? | ¿Dónde está la lista de la compra?
+a carrier bag | una bolsa de la compra | Do you need a carrier bag? | ¿Necesitas bolsa?
+a pound | una libra | The apples are two pounds a kilo. | Las manzanas están a dos libras el kilo.
+
+@@ grammar a1-1 | A1 | El verbo be | Ser, estar y tener años
+En español tienes *ser* y *estar*. En inglés los dos son **be**: *I'm Spanish* = Soy español; *I'm in London* = Estoy en Londres.
+
+|Persona|Afirmativa|Negativa
+|I|am / 'm|am not / 'm not
+|you / we / they|are / 're|are not / aren't
+|he / she / it|is / 's|is not / isn't
+
+Al hablar casi siempre se contrae: *We're late* = Llegamos tarde.
+
+**La pregunta.** Se cambia el orden, el verbo va delante: *You are tired* pasa a *Are you tired?* En la respuesta corta afirmativa no se contrae: *Yes, I am*, nunca *Yes, I'm*.
+
+**El sujeto no se puede quitar.** En español el verbo ya dice quién es («Está en casa»). En inglés *is* no dice si hablas de él, de ella o de una cosa, así que hay que ponerlo: *She's at home*. Si no hay nadie, se usa **it**:
+- *It's late* = Es tarde
+- *It's cold today* = Hoy hace frío
+- *It's five o'clock* = Son las cinco
+
+**Cosas que en español «tienes» y en inglés «eres».** Muchas sensaciones, y también la edad, van con *be* más un adjetivo:
+- *I'm hungry / thirsty* = Tengo hambre / sed
+- *I'm cold / hot* = Tengo frío / calor
+- *I'm scared* = Tengo miedo
+- *You're right* = Tienes razón
+- *I'm thirty* = Tengo treinta años
+
+> *I'm cold* es que tienes frío tú. *It's cold* es que hace frío. Cambia el sujeto, cambia el significado.
+err:
+- «Tengo 20 años» es *I'm 20* o *I'm 20 years old*. *I have 20 years* es la traducción literal y está mal.
+- «Es muy tarde» es *It's very late*. *Is very late* no tiene sujeto y suena a pregunta sin terminar.
+- «Tengo hambre» es *I'm hungry*, con el adjetivo. *I have hungry* mezcla los dos idiomas.
+- «Mi hermana es muy simpática» es *My sister is very nice*. No repitas el sujeto: *My sister she is* está mal.
+ex:
+gap | My name's Lucía and I ___ (be) from Spain. | am ; 'm | Con *I* siempre va *am*, que al hablar se queda en *'m*.
+gap | We ___ (be) very tired after the flight. | are ; 're | *We*, *you* y *they* comparten forma: *are*.
+gap | London ___ (be) a very big city. | is ; 's | Una ciudad es *it*, así que *is*.
+gap | My brother ___ (be) twenty-five years old. | is ; 's | La edad va con *be*: en inglés «eres» veinticinco, no los «tienes».
+table | Presente de be (sin contraer) | Persona, be | I = am ; you = are ; he / she / it = is ; we = are ; they = are | Solo hay tres formas: *am* para *I*, *is* para una persona o cosa y *are* para todo lo demás.
+mc | My grandmother ___ eighty today. | has ; *is ; have ; are | La edad se dice con *be*, y *my grandmother* equivale a *she*.
+mc | ___ hungry. Can we eat now? | I have ; *I'm ; Am ; Is | *Hungry* es un adjetivo («hambriento»), por eso va con *be*. Y el sujeto no se puede quitar.
+gap | Where are Ana and Luis? ___ at the airport. | They're ; They are | Necesitas sujeto y verbo. «Están» en inglés son dos palabras: *They are*.
+gap | What's the weather like today? ___ cold and windy. | It's ; It is | Para el tiempo se usa *it* como sujeto, aunque en español no haya ninguno.
+order | Mi ciudad es muy tranquila. | My city is very quiet. | El orden es el mismo que en español: sujeto, verbo y adjetivo.
+gap | I'm from Spain, but I ___ (be, en negativa) from Madrid. | 'm not ; am not | *Am not* solo se contrae como *I'm not*. No existe *amn't* en inglés estándar.
+gap | He ___ (be, en negativa) English. He's Scottish. | isn't ; is not ; 's not | Hay dos contracciones posibles: *he isn't* y *he's not*. Significan lo mismo.
+gap | Are you hungry? Yes, I ___. | am | En una respuesta corta afirmativa no se contrae: *Yes, I am*.
+mc | Sarah isn't here. ___ at work. | She ; *She's ; Is ; Has | «Está en el trabajo» necesita sujeto y verbo: *She* + *is*.
+mc | What time is it? ___ ten o'clock. | Is ; Are ; *It's ; They're | La hora va siempre en singular y con *it*, aunque en español digamos «son las diez».
+mc | Are you Italian? No, ___. | I amn't ; I no ; *I'm not ; I don't | Si la pregunta lleva *are*, la respuesta lleva *be*, no *do*.
+order | No me dan miedo las arañas. | I'm not scared of spiders. | «Tener miedo de algo» es *be scared of* algo.
+gap | ___ (be) your parents at home today? | Are | En la pregunta el verbo pasa delante del sujeto, y *your parents* es *they*.
+order | ¿Están abiertas las tiendas los domingos? | Are the shops open on Sundays? | Solo se adelanta *are*. El adjetivo *open* se queda detrás del sujeto.
+tr | Tengo frío. | I'm cold. ; I am cold. ; I feel cold. ; I'm feeling cold. | Frío como sensación tuya: *I'm cold*. *It's cold* sería «hace frío».
+tr | Es muy tarde. | It's very late. ; It is very late. ; It's really late. ; It is really late. | Sin *it* la frase se queda sin sujeto, y en inglés es obligatorio.
+tr | ¿Cuántos años tienes? | How old are you? ; What age are you? | Literalmente preguntas «cómo de viejo eres». No aparecen ni *years* ni *have*.
+
+@@ grammar a1-2 | A1 | Los artículos | A, an, the o nada
+En inglés el artículo no distingue masculino, femenino ni plural. Lo difícil es saber cuándo ponerlo y cuándo no.
+
+|Artículo|Cuándo|Ejemplo
+|a / an|uno cualquiera, una profesión|*a bus*, *an engineer*
+|the|algo que los dos sabemos cuál es|*the kitchen*
+|nada|cosas en general|*I like music*
+
+**A o an depende del sonido**, no de la letra. *An* va delante de sonido vocálico: *an apple*, y también *an hour*, porque la hache es muda. En cambio, *a university*, porque empieza por el sonido «yu».
+
+**Las profesiones llevan a/an**: *I'm a teacher* = Soy profesor. En español no ponemos artículo y por eso se olvida.
+
+**En general, sin artículo.** Aquí es donde más fallamos, porque en español sí lo ponemos:
+- *I like dogs* = Me gustan los perros (todos)
+- *Life is short* = La vida es corta
+- *English is easy* = El inglés es fácil
+
+Si son unos concretos, vuelve *the*: *The dogs next door are noisy* = Los perros de al lado son ruidosos.
+
+**Expresiones fijas sin artículo:**
+- lugares de rutina: *go to work*, *go to school*, *go to bed*, *at home*
+- comidas: *have breakfast*, *after lunch*
+- días y meses: *on Monday* = el lunes
+- tratamientos con nombre: *Mr Jones* = el señor Jones
+
+> Con el médico, el banco o el cine sí hay artículo: *go to the doctor*, *go to the bank*, *go to the cinema*.
+err:
+- «Soy médico» es *I'm a doctor*. *I'm doctor* suena incompleto.
+- «Me gusta la música» es *I like music*. Con *the* preguntarían «¿qué música?».
+- «Voy al trabajo» es *I go to work*, sin *the*.
+- «Una hora» es *an hour*, no *a hour*: la hache no suena.
+- Para «un» o «una» usa *a/an*. *One* es el número: *one coffee, not two*.
+ex:
+gap | My mum is ___ (a, an) doctor in a small hospital. | a | Las profesiones llevan artículo, y *doctor* empieza por consonante.
+gap | It's raining. You need ___ (a, an) umbrella. | an | *Umbrella* empieza por sonido vocálico.
+gap | The city centre is ___ (a, an) hour from here by train. | an | La hache de *hour* es muda, así que el primer sonido es una vocal.
+table | ¿A o an? | Palabra, artículo | hour = an ; house = a ; university = a ; umbrella = an ; European city = a ; old house = an | Escucha el sonido inicial: *university* y *European* empiezan por «yu», que cuenta como consonante.
+mc | I'm ___. I build bridges. | engineer ; a engineer ; *an engineer ; one engineer | Profesión con artículo, y *engineer* empieza por vocal: *an*.
+gap | There's a café and a bank in my street. ___ (A, An, The) café is very nice. | The | La primera vez dices *a café*. La segunda ya sabemos cuál es: *the café*.
+gap | Where's Dad? He's in ___ (a, an, the) kitchen. | the | En una casa hay una cocina y los dos sabemos cuál es.
+mc | ___ is my favourite sport. | The football ; *Football ; A football ; One football | Los deportes hablan en general, sin artículo. *A football* es un balón.
+gap | My sister is scared of ___ (los perros). | dogs | Los perros en general, todos: plural y sin *the*.
+gap | ___ (El inglés) is my favourite subject. | English | Los idiomas van sin artículo y con mayúscula.
+gap | I go to ___ (el trabajo) by train. | work | *Go to work* es una expresión fija sin *the*, igual que *go to school*.
+order | Mi hermana es profesora en Bristol. | My sister is a teacher in Bristol. | No te dejes la *a* delante de la profesión.
+mc | What time do you have ___? | the lunch ; *lunch ; one lunch ; lunches | Las comidas del día no llevan artículo: *have breakfast*, *have lunch*, *have dinner*.
+gap | We have ___ (el desayuno) at eight o'clock. | breakfast | «Desayunar» es *have breakfast*, sin artículo.
+mc | ___ lives next door. | The Mr Patel ; *Mr Patel ; The mister Patel ; Sir Patel | Con *Mr*, *Mrs* o *Ms* y apellido no hay artículo. *Sir* se usa solo, o con nombre de pila si es caballero.
+gap | I'm not at ___ (casa). I'm at the office. | home | «En casa» es *at home*, sin artículo ni posesivo.
+mc | ___ beautiful day! | What ; *What a ; What an ; How | Las exclamaciones con un nombre contable en singular llevan *a*: *What a day!*
+order | Me gustan los gatos, pero no los perros. | I like cats but not dogs. | Los dos nombres van en general, así que ninguno lleva *the*.
+order | El tren está en el andén dos. | The train is on platform two. | *The train* es uno concreto. *Platform two* lleva número y no necesita artículo.
+tr | Soy estudiante. | I'm a student. ; I am a student. | Lo que eres (profesión u ocupación) lleva *a/an*.
+tr | Me gusta el café. | I like coffee. | El café en general, sin *the*. *I like the coffee* sería este café concreto.
+tr | Voy al trabajo en autobús. | I go to work by bus. ; I go to work on the bus. ; I take the bus to work. ; I get the bus to work. ; I catch the bus to work. ; I'm going to work by bus. ; I'm going to work on the bus. | Ni *work* ni *by bus* llevan artículo. En cambio, *on the bus* sí.
+
+@@ grammar a1-3 | A1 | Plurales y posesivos | This, those, my, his y Laura's
+**El plural.** Casi siempre añades *-s*. Tras *-s, -x, -ch, -sh* se añade *-es* (*boxes*), y consonante + *y* cambia a *-ies* (*baby, babies*). Algunos son irregulares: *man, men; woman, women; child, children; person, people; foot, feet*.
+
+Los adjetivos **no** tienen plural: *two red cars* = dos coches rojos.
+
+|Número|Cerca|Lejos
+|Singular|this|that
+|Plural|these|those
+
+*This* es «este, esta, esto». *That* cubre «ese» y «aquel»: el inglés solo distingue cerca y lejos.
+
+**Los posesivos** no cambian con lo que se posee, solo con quién lo tiene:
+
+|Persona|Posesivo
+|I / you|my / your
+|he / she / it|his / her / its
+|we / they|our / their
+
+El «su» español tiene cinco traducciones posibles. Piensa en el dueño: si es de Ana, *her*; si es de Pablo, *his*; si es de los dos, *their*. *Ana loves her brother* = Ana quiere a su hermano.
+
+**El genitivo sajón.** Con personas, el dueño va delante:
+- *Laura's house* = la casa de Laura
+- *my sister's friend* = el amigo de mi hermana
+- *my parents' car* = el coche de mis padres (si ya acaba en *-s*, solo el apóstrofo)
+- *the children's room* = el cuarto de los niños
+
+> Para presentar a alguien se usa *this*: *This is my friend Grace* = Esta es mi amiga Grace.
+err:
+- «La casa de Laura» es *Laura's house*. *The house of Laura* es gramática española, y *the Laura's house* lleva un artículo de más.
+- «Mis padres» es *my parents*. *My fathers* son dos padres varones, y *parents* no son «parientes» (eso es *relatives*).
+- «Ana y su marido» es *Ana and her husband*: manda Ana, no el marido.
+- «Coches caros» es *expensive cars*, no *expensives cars*.
+- «Los niños» es *the children*. Ya es plural: *childrens* no existe.
+ex:
+gap | They've got two ___ (child), a boy and a girl. | children | *Child* tiene plural irregular y no añade ninguna *-s*.
+gap | The two ___ (woman) in this photo are my aunts. | women | Cambia la vocal: *woman, women*. Se pronuncia más o menos «uímin».
+gap | We need three ___ (box) for the books. | boxes | Tras *-x* se añade *-es*, porque la *-s* sola no se podría pronunciar.
+table | El plural | Singular, plural | baby = babies ; watch = watches ; man = men ; person = people ; foot = feet ; key = keys | *Key* lleva vocal antes de la *y*, así que solo añade *-s*. *Baby* lleva consonante y cambia a *-ies*.
+mc | Her ___ are very tall. | childs ; childrens ; *children ; child | *Children* ya es plural.
+gap | ___ (This, These) photos are from our holiday in Wales. | These | *Photos* es plural, así que «estas» es *these*.
+gap | Look at ___ (that, those) man over there. He's my uncle. | that | Uno solo y lejos (*over there*): *that*.
+mc | ___ keys on that table are for the garage. | This ; That ; Them ; *Those | *Keys* es plural y están lejos. *Them* no puede ir delante de un nombre.
+gap | Anna loves ___ (su) job. | her | El trabajo es de Anna, una mujer: *her*.
+gap | Paul and ___ (su) wife live near the river. | his | Es la mujer de Paul, así que *his*. Da igual que *wife* sea femenino.
+gap | They're twins. ___ (Su) birthday is in May. | Their | El cumpleaños es de los dos: *their*. No lo confundas con *they're*.
+gap | London is famous for ___ (su) parks. | its | El «su» de una cosa o ciudad es *its*, sin apóstrofo. *It's* es *it is*.
+order | Estas son las amigas de mi hija. | These are my daughter's friends. | Primero la dueña con *'s* y después lo que tiene.
+gap | This is my ___ (sister) car. She loves it. | sister's | Un solo dueño: nombre + *'s*.
+gap | My ___ (parents) house is small, but they love it. | parents' | *Parents* ya acaba en *-s*, así que basta con el apóstrofo.
+mc | We live in London with ___ daughter. | us ; ours ; *our ; we | Delante de un nombre va *our*. *Us* es «nosotros» como complemento y *ours* es «el nuestro».
+mc | ___ wife is Irish. | *Paul's ; The Paul's ; Of Paul ; Pauls' | Con el nombre de una persona no se pone *the*: *Paul's wife*.
+mc | It's ___ birthday today. | the my mum's ; *my mum's ; my mum ; of my mum | «El cumpleaños de mi madre» es *my mum's birthday*. *My* ya sustituye al artículo.
+order | El coche de mis padres es viejo. | My parents' car is old. | Dueños en plural acabados en *-s*: solo apóstrofo.
+order | ¿Cómo se llama tu mujer? | What's your wife's name? | Literalmente, «¿cuál es el nombre de tu mujer?».
+tr | ¿Quién es esa chica? | Who's that girl? ; Who is that girl? | «Esa» en singular es *that*.
+tr | Es la casa de Laura. | It's Laura's house. ; It is Laura's house. ; It's Laura's home. ; It is Laura's home. ; That's Laura's house. ; That is Laura's house. | El dueño va delante y con *'s*. No hace falta *the*.
+
+@@ grammar a1-4 | A1 | El presente simple | Rutinas y adverbios de frecuencia
+Se usa para rutinas, hábitos y cosas que son siempre verdad: *I work in Oxford* = Trabajo en Oxford.
+
+Es muy fácil salvo por un detalle: con *he, she, it* el verbo lleva **-s**.
+
+|Persona|Afirmativa|Negativa
+|I / you / we / they|work|don't work
+|he / she / it|works|doesn't work
+
+**La -s tiene su ortografía:**
+- Tras *-s, -sh, -ch, -x, -o*, añade *-es*: *watches, goes, does*
+- Consonante + *y* cambia a *-ies*: *study, studies*
+- *Have* es irregular: *has*
+
+**La negativa** necesita ayuda: *don't* o *doesn't* y después el verbo **sin nada**. La *-s* ya está en *doesn't*, por eso es *She doesn't work* y no *She doesn't works*.
+
+**Los adverbios de frecuencia** son *always* (siempre), *usually* (normalmente), *often* (a menudo), *sometimes* (a veces), *hardly ever* (casi nunca) y *never* (nunca). En español se mueven con libertad; en inglés tienen sitio fijo:
+- delante del verbo: *I always get up early* = Siempre me levanto pronto
+- detrás de *be*: *He's never late* = Nunca llega tarde
+
+*Never* ya es negativo, así que el verbo va en afirmativa: *I never eat meat* = Nunca como carne.
+
+Las expresiones largas van al final: *I go to the gym twice a week* = Voy al gimnasio dos veces por semana.
+
+> Con los días se usa *on* y plural para la costumbre: *on Fridays* = los viernes.
+err:
+- «Mi hermano vive aquí» es *My brother lives here*. La *-s* se olvida mucho al hablar.
+- «No me gusta» es *I don't like it*. En inglés no se niega solo con *no*: *I no like* está mal.
+- «Siempre estoy cansado» es *I'm always tired*. *Always I'm tired* sigue el orden español.
+- «Nunca bebo café» es *I never drink coffee*. *I don't never drink* tiene dos negaciones.
+ex:
+gap | I ___ (get up) at seven every day. | get up | Con *I* el verbo va tal cual, sin cambios.
+gap | My husband ___ (work) in a school. | works | *My husband* es *he*, así que el verbo lleva *-s*.
+gap | She ___ (watch) the news after dinner. | watches | Tras *-ch* se añade *-es*.
+gap | My cousin ___ (study) history at Oxford. | studies | Consonante + *y*: la *y* cambia a *-ies*.
+table | La tercera persona | Verbo, he / she / it | go = goes ; play = plays ; have = has ; do = does ; finish = finishes ; carry = carries | *Play* tiene vocal antes de la *y* y solo añade *-s*. *Have* es el único irregular de la lista.
+mc | My flatmate ___ in a hotel. | work ; *works ; working ; is work | Una sola persona, tercera del singular: *-s*.
+gap | She ___ (have) lunch at one o'clock. | has | *Have* hace *has*, no *haves*.
+gap | The shop ___ (close) at half past five on Saturdays. | closes | Una tienda es *it*, y también lleva *-s*.
+gap | We're vegetarian. We ___ (not eat) meat. | don't eat ; do not eat | La negativa se hace con *don't* + verbo.
+gap | My dad ___ (not drive). He always takes the bus. | doesn't drive ; does not drive | Con *he* se usa *doesn't*, y *drive* se queda sin *-s*.
+mc | I ___ red wine. | no drink ; not drink ; doesn't drink ; *don't drink | En inglés hace falta *don't* para negar un verbo normal.
+mc | My brother doesn't ___ French. | speaks ; *speak ; speaking ; to speak | *Doesn't* ya lleva la marca de tercera persona. El verbo va en su forma base.
+order | Mi abuelo no bebe café. | My grandfather doesn't drink coffee. | *Doesn't* va entre el sujeto y el verbo.
+mc | He's not hungry in the morning. He never ___ breakfast. | have ; *has ; doesn't have ; don't have | *Never* ya niega la frase, así que el verbo va en afirmativa, y con *-s* porque es *he*.
+gap | It often ___ (rain) here in April. | rains | El tiempo atmosférico usa *it*: tercera persona.
+gap | Jack ___ (go) to the gym on Fridays. | goes | Tras *-o* se añade *-es*: *goes*, *does*.
+mc | ___ late for work. | Always she's ; She's ever ; *She's always ; Always is | Con *be*, el adverbio va justo detrás: *she's always*. *Ever* no significa «siempre».
+order | Mi novio siempre hace la cena. | My boyfriend always cooks dinner. | Con un verbo normal, el adverbio va justo delante.
+order | Nunca llego tarde a clase. | I'm never late for class. | «Llegar tarde» es *be late*, y *never* va detrás de *be*.
+tr | Nunca desayuno. | I never have breakfast. ; I never eat breakfast. | *Never* delante del verbo y sin *don't*.
+tr | Mi hermana vive en Oxford. | My sister lives in Oxford. | *My sister* es *she*, así que *lives*.
+tr | Mis padres no trabajan los sábados. | My parents don't work on Saturdays. ; My parents do not work on Saturdays. ; My parents don't work Saturdays. ; My parents don't work on a Saturday. | *My parents* es *they*: *don't*. Y «los sábados» como costumbre es *on Saturdays*.
+
+@@ grammar a1-5 | A1 | Las preguntas | Do, does y las palabras interrogativas
+En español basta con la entonación: «¿Vives aquí?». En inglés hay que cambiar la frase, y casi siempre con un ayudante: **do** o **does**.
+
+|Palabra|Ayudante|Sujeto|Verbo
+|(ninguna)|Do|you|live here?
+|Where|do|they|work?
+|What time|does|it|open?
+
+*Does* va con *he, she, it*. Como ya lleva la marca, el verbo se queda sin *-s*: *Does she live here?* = ¿Vive aquí?
+
+**Con be, can y have got no hay do.** Solo se cambia el orden: *Are you ready?* = ¿Estás listo? *Can you help me?* = ¿Me ayudas?
+
+**Palabras interrogativas:** *what* (qué), *where* (dónde), *when* (cuándo), *who* (quién), *why* (por qué), *how* (cómo). Con *how* se forman muchas más:
+- *How old are you?* = ¿Cuántos años tienes?
+- *How much is it?* = ¿Cuánto cuesta?
+- *How often do you cook?* = ¿Cada cuánto cocinas?
+- *How long is the film?* = ¿Cuánto dura la película?
+
+**La preposición se va al final.** En español empezamos por ella («¿**De** dónde eres?»). En inglés empiezas por la palabra interrogativa y la preposición espera al final:
+- *Where are you **from**?* = ¿De dónde eres?
+- *Who do you live **with**?* = ¿Con quién vives?
+- *What are you scared **of**?* = ¿De qué tienes miedo?
+
+**Respuestas cortas.** Repite el ayudante: *Do you smoke? No, I don't.*
+
+> En inglés no se escribe el signo de apertura: solo *?* al final.
+err:
+- «¿Dónde vives?» es *Where do you live?* Si dices *Where you live?*, falta el ayudante.
+- «¿De dónde eres?» es *Where are you from?*, nunca *From where are you?*
+- *Does she works here?* tiene la *-s* dos veces. Es *Does she work here?*
+- «¿Te gusta? Sí, me gusta» es *Yes, I do*. *Yes, I like* se queda cojo: a *like* le falta el complemento.
+ex:
+gap | ___ (Do, Does) your brother speak Spanish? | Does | *Your brother* es *he*: *does*.
+gap | ___ (Do, Does) your friends live near here? | Do | *Your friends* es *they*: *do*.
+table | Palabras interrogativas | Español, inglés | qué = what ; dónde = where ; cuándo = when ; quién = who ; por qué = why ; cómo = how | Ojo con *who* y *how*: tienen las mismas letras y se confunden mucho.
+gap | ___ are you late? Because there are no buses today. | Why | Si la respuesta empieza por *because*, la pregunta es *why*.
+gap | ___ is the ticket? It's twelve pounds. | How much | Para preguntar el precio, *how much* + *be*.
+mc | ___ are you? I'm twenty-six. | How many years ; *How old ; How much years ; What old | La edad se pregunta con *how old*. La palabra *years* no aparece.
+gap | What time does the museum ___ (open)? | open | *Does* ya lleva la marca de tercera persona, así que *open* va sin *-s*.
+mc | What ___ on Sundays? | you do ; do you ; *do you do ; does you do | El primer *do* es el ayudante y el segundo es el verbo «hacer». Hacen falta los dos.
+gap | What ___ your flatmate do? She's a chef. | does | *What does she do?* es la forma normal de preguntar en qué trabaja alguien.
+mc | Where ___? | she lives ; does she lives ; lives she ; *does she live | Palabra interrogativa, *does*, sujeto y verbo sin *-s*.
+gap | How ___ do you go to the gym? Twice a week. | often | La respuesta es una frecuencia, y «cada cuánto» es *how often*.
+order | ¿A qué hora sale el tren? | What time does the train leave? | *What time* va sin preposición y *leave* se queda al final.
+mc | ___? I'm from Cádiz. | From where are you ; *Where are you from ; Of where are you ; Where you are from | La preposición *from* va al final, y *are* delante de *you*.
+gap | What kind of music do you listen ___? | to | El verbo es *listen to*, y en la pregunta *to* se queda al final.
+gap | Who do you live ___? I live with my sister. | with | «Con quién» se parte: *who* al principio y *with* al final.
+gap | Does Kate smoke? No, she ___. | doesn't ; does not | La respuesta corta repite el ayudante de la pregunta.
+mc | ___ «paraguas» in English? | How say ; How you say ; *How do you say ; How is say | «¿Cómo se dice?» lleva ayudante y sujeto: *How do you say…?*
+gap | ___ does the film start? At eight o'clock. | When ; What time ; At what time | Valen *when* y *what time*. *At what time* es correcto, pero más formal.
+order | ¿Por qué no te gusta el queso? | Why don't you like cheese? | En la pregunta negativa, *don't* va entero delante del sujeto.
+order | ¿De qué trata este libro? | What is this book about? | «Tratar de» es *be about*, y *about* se va al final.
+tr | ¿Te gusta el té? | Do you like tea? | Hace falta *do*, y *tea* va sin *the* porque hablas en general.
+tr | ¿De dónde es tu profesora? | Where's your teacher from? ; Where is your teacher from? ; Where does your teacher come from? | *From* se queda al final. *Teacher* vale para profesor y profesora.
+
+@@ grammar a1-6 | A1 | Hay, tengo y algo de | There is, have got, some y any
+**«Hay» tiene dos formas en inglés**, porque el verbo mira lo que viene detrás:
+
+|Frase|Singular o incontable|Plural
+|Afirmativa|There's a bank|There are two banks
+|Negativa|There isn't a bank|There aren't any banks
+|Pregunta|Is there a bank?|Are there any banks?
+
+*Have* nunca significa «hay»: «Hay un banco» no es *Have a bank*.
+
+**Have got = tener.** Es muy británico y muy frecuente al hablar: *I've got a car* = Tengo coche. *She's got two dogs* = Tiene dos perros.
+- Negativa: *I haven't got a car*
+- Pregunta: *Have you got a car? Yes, I have.*
+
+También vale *Do you have…? / I don't have…*, que es lo normal en EE. UU. No mezcles los dos sistemas: *Do you have got* no existe.
+
+**Contables e incontables.** *Apples* se cuentan: *one apple, two apples*. *Bread, milk, cheese, money* o *information* no: no llevan *a* ni plural. *I need some bread* = Necesito pan.
+
+**Some y any** acompañan a plurales e incontables:
+- *some* en afirmativas: *There's some milk* = Hay leche
+- *any* en negativas y en casi todas las preguntas: *Is there any milk?* = ¿Hay leche?
+- *some* también al ofrecer o pedir: *Would you like some tea?* = ¿Quieres té?
+
+**Cantidad:** *how much* con incontables (*how much cheese?*) y *how many* con plurales (*how many eggs?*).
+
+> *People* es plural: *There are a lot of people* = Hay mucha gente.
+err:
+- «Hay tres sillas» es *There are three chairs*. *There is three chairs* no concuerda.
+- «¿Hay un baño?» es *Is there a toilet?* Si dices *There is a toilet?*, no has cambiado el orden.
+- «Una información» es *some information* o *a piece of information*. *An information* no existe.
+- «No tengo dinero» es *I haven't got any money*. *I haven't got some money* está mal en una negativa.
+ex:
+gap | ___ (Hay) a supermarket near the station. | There's ; There is | Detrás viene uno solo, así que singular.
+gap | ___ (Hay) three eggs in the fridge. | There are ; There're | Tres huevos es plural: *there are*. La forma *there're* casi no se escribe.
+gap | I need ___ (some, any) potatoes for dinner. | some | Frase afirmativa y plural sin número: *some*.
+gap | There isn't ___ (some, any) milk in the fridge. | any | En negativas se usa *any*.
+table | A, an o some | Palabra, delante va | bread = some ; apple = an ; tomato = a ; milk = some ; money = some ; egg = an | Lo que no se cuenta en inglés (*bread*, *milk*, *money*) no puede llevar *a*.
+mc | ___ two banks in this street. | Have ; There have ; It has ; *There are | «Hay» es siempre *there* + *be*, nunca *have*.
+mc | I'd like ___, please. | a bread ; breads ; one bread ; *some bread | *Bread* es incontable. Para una unidad: *a loaf of bread*.
+gap | My neighbour ___ (have got) two dogs. | has got ; 's got | *My neighbour* es *he* o *she*: *has got*, que se contrae en *'s got*.
+gap | We ___ (have got, en negativa) a car. | haven't got ; have not got ; 've not got | El *not* se une a *have*, no a *got*.
+order | ¿Hay un cajero cerca de aquí? | Is there a cash machine near here? | En la pregunta, *is* pasa delante de *there*.
+gap | ___ you got a pen? | Have | Con *have got* la pregunta no lleva *do*: se adelanta *have*.
+mc | Have you got a ticket? ___ | Yes, I've. ; Yes, I got. ; Yes, I am. ; *Yes, I have. | La respuesta corta repite *have*, y al final de frase no se contrae.
+gap | Would you like ___ (some, any) tea? | some | Es una pregunta, pero estás ofreciendo algo: *some*.
+gap | How ___ (much, many) apples do you want? | many | Las manzanas se cuentan: *how many*.
+gap | How ___ (much, many) cheese do we need? | much | *Cheese* es incontable: *how much*.
+mc | ___ some orange juice on the table. | There are ; It has ; *There's ; Is | El zumo no se cuenta, así que va en singular aunque lleve *some*.
+gap | ___ (¿Hay…?) a chemist's near here? No, sorry. | Is there | La farmacia es una sola, y en pregunta va primero el verbo.
+mc | I need ___ about the trains to Worcester. | an information ; some informations ; *some information ; informations | *Information* no tiene plural ni lleva *an*.
+order | Hay mucha gente en el mercado. | There are a lot of people at the market. | «Gente» es singular en español, pero *people* es plural.
+order | No tenemos leche. | We haven't got any milk. | *Any* acompaña a *milk* porque la frase es negativa.
+tr | Hay un problema. | There's a problem. ; There is a problem. | «Hay» con una sola cosa: *there's*.
+tr | No tengo tiempo. | I haven't got time. ; I haven't got any time. ; I don't have time. ; I don't have any time. ; I have no time. ; I've got no time. ; I've no time. | *Time* es incontable. Valen *have got* y *have*, pero sin mezclarlos.
+
+@@ placement
+a1-1 | It's my birthday today. I ___ thirty years old. | *am | have | has | is
+a1-2 | My sister is ___ in a big hospital. | nurse | *a nurse | an nurse | one nurse
+a1-3 | That's ___ car, the blue one. | the Laura's | of Laura | *Laura's | Laura
+a1-4 | My flatmate ___ meat. | no eat | don't eat | doesn't eats | *doesn't eat
+a1-5 | Where ___? | your parents live | *do your parents live | live your parents | does your parents live
+a1-6 | ___ any eggs in the fridge? | There are | Have | *Are there | Is there
+
+@@ culture u1 | Ponerse a la cola
+En Inglaterra la cola (*queue*) se respeta en la parada del autobús, en la caja y hasta para el baño. Colarse es *to jump the queue*, y es raro que alguien te grite: lo normal es oír suspiros y algún *Excuse me, there's a queue*. Si no sabes dónde acaba, pregunta *Are you in the queue?* En la barra del pub no siempre hay fila, pero todo el mundo sabe a quién le toca. Si te atienden antes, di *I think they were first*.
+
+@@ culture u2 | Fancy a cuppa?
+*Cuppa* viene de *cup of tea*, y *Fancy a cuppa?* significa «¿te apetece un té?». Se toma a cualquier hora: al levantarse, en la oficina, cuando hay buenas noticias y cuando las hay malas. Lo normal es té negro fuerte con un chorrito de leche fría. Y cuidado con las invitaciones: en buena parte del norte de Inglaterra, *tea* también es la cena. Si alguien te dice *Come for tea at six*, ve con hambre.
+
+@@ culture u3 | Sorry, sorry, sorry
+Un británico dice *please*, *thank you* y *sorry* sin parar. Al bajar del autobús muchos dan las gracias al conductor, y si pisas a alguien, es muy posible que te pida perdón a ti. No es culpa, es una forma de quitar tensión. Para un español, pedir «Un café» no es de mala educación; en inglés, *A coffee* a secas suena brusco. Añade siempre el *please*, y si dudas, añade otro.
+
+@@ culture u4 | Cenar a las seis y media
+La comida (*lunch*) suele ser hacia la una y muchas veces es un sándwich delante del ordenador. La cena llega pronto, entre las seis y las siete, y es la comida fuerte del día. En los pueblos y en muchos centros, las tiendas cierran sobre las cinco y media, y bastantes cocinas de pub dejan de servir a las nueve. Si llegas a las diez con hambre española, seguramente acabes en un *takeaway*, comida para llevar.
+
+@@ culture u5 | Hablar del tiempo
+*Lovely day, isn't it?* no es una pregunta sobre meteorología. Es una forma segura de decir «hola, soy amable» en la parada, en el ascensor o en la tienda. Lo único que tienes que hacer es darle la razón a la otra persona: *Yes, beautiful!* o *I know, it's freezing!* Llevar la contraria rompe el juego. Y si de repente sale el sol a quince grados, verás a gente en camiseta por la calle.
+
+@@ culture u6 | Libras, millas y pintas
+Una libra (*pound*) son cien peniques, que al hablar se quedan en *p*. La palabra coloquial es *quid*, sin plural: *ten quid*. Casi todo se paga con tarjeta sin contacto, incluso en muchos puestos de mercado. Con las medidas conviven dos mundos: la fruta va en kilos, pero la carretera va en millas, la cerveza y la leche en pintas, y mucha gente dice su peso en *stone*, también sin plural: *ten stone*. Un *stone* son algo más de seis kilos.
+
+@@ dialog party | A1 | At a party | Chloe | invitada de la fiesta | informal | bf_emma
+desc: Estás en Londres, en la fiesta de tu amigo Marco. No conoces a casi nadie y una chica se acerca a hablar contigo.
+vocab: a neighbour = un vecino, una vecina ; on my own = yo solo, yo sola ; starving = muerto de hambre ; thirsty = con sed ; drinks = bebidas ; a jacket = una chaqueta
+phrases: Nice to meet you. = Encantado de conocerte. ; How do you know Marco? = ¿De qué conoces a Marco? ; I'm here on my own. = He venido solo. ; Come with me! = ¡Ven conmigo!
+n1: Hi there! I don't know many people here. I'm Chloe. || ¡Hola! No conozco a mucha gente aquí. Soy Chloe.
++ Hi, Chloe! I'm {name}. Nice to meet you. || ¡Hola, Chloe! Soy {name}. Encantado de conocerte. >> n2
++ Hello! Me neither. Nice to meet you, Chloe. || ¡Hola! Yo tampoco. Encantado de conocerte, Chloe. >> n2
+- Hello, Chloe. I present myself. || Hola, Chloe. Me presento. !! «Me presento» no se traduce: basta con decir *I'm…* y tu nombre. *Present* es entregar un premio o presentar un programa.
+n2: Nice to meet you too! Where are you from? || ¡Igualmente! ¿De dónde eres?
++ I'm from Spain. || Soy de España. >> n3
++ I'm Spanish, but I live in London now. || Soy español, pero ahora vivo en Londres. >> n3
+- I'm of Spain. || Soy de España. !! El «de» de origen es *from*: *I'm from Spain*.
+n3: Oh, lovely! And how do you know Marco? || ¡Qué bien! ¿Y de qué conoces a Marco?
++ We work together. || Trabajamos juntos. >> n4
++ He's my neighbour. || Es mi vecino. >> n4
+- He's a mate of the work. || Es un compañero del trabajo. !! «Del trabajo» es *from work*, sin artículo: *He's a friend from work*.
+n4: Ah, OK! He's really nice. Are you here with friends? || ¡Ah, vale! Es muy majo. ¿Has venido con amigos?
++ No, I'm here on my own. || No, he venido solo. >> n5
++ Yes, that's my friend Nuria, in the red jacket. || Sí, esa es mi amiga Nuria, la de la chaqueta roja. >> n6
+- No, I'm only. || No, estoy solo. !! *Only* es «solamente». «Estoy solo» es *I'm on my own* o *I'm alone*.
+n5: Well, now you know me! Are you hungry? There's a lot of pizza in the kitchen. || ¡Bueno, ahora me conoces a mí! ¿Tienes hambre? Hay un montón de pizza en la cocina.
++ Yes, I'm starving! || ¡Sí, estoy muerto de hambre! >> n7
++ Not really, but I'm thirsty. || La verdad es que no, pero tengo sed. >> n8
+- Yes, I have a lot of hunger! || ¡Sí, tengo mucha hambre! !! El hambre va con *be* y un adjetivo: *I'm very hungry*.
+n6: Oh, Nuria! She's so funny. Are you two hungry? There's a lot of pizza in the kitchen. || ¡Ah, Nuria! Es graciosísima. ¿Tenéis hambre? Hay un montón de pizza en la cocina.
++ Yes, we're starving! || ¡Sí, estamos muertos de hambre! >> n7
++ No, we're fine, but we're thirsty. || No, estamos bien, pero tenemos sed. >> n8
+- Yes, we have hungry! || ¡Sí, tenemos hambre! !! *Hungry* es un adjetivo y va con *be*: *We're hungry*.
+n7: Great, me too! Come with me, before it's all gone! || ¡Genial, yo también! ¡Ven conmigo, antes de que se acabe!
+n8: No problem, the drinks are over there. Come with me, I'm thirsty too! || Sin problema, las bebidas están allí. ¡Ven conmigo, que yo también tengo sed!
+
+@@ dialog tearoom | A1 | In a tea room | Margaret | camarera | formal | bf_isabella
+desc: Estás en Windsor, en un salón de té cerca del castillo. Entras a merendar y te atiende la camarera.
+vocab: a pot of tea = una tetera ; a scone = un bollito inglés ; jam = mermelada ; cream = nata ; a black coffee = un café solo ; by the window = junto a la ventana
+phrases: Could I have a pot of tea, please? = ¿Me pone una tetera, por favor? ; Just a little milk, please. = Solo un poco de leche, por favor. ; Anything to eat? = ¿Algo de comer? ; I'm not hungry. = No tengo hambre.
+n1: Good afternoon, and welcome. A table for one? || Buenas tardes y bienvenido. ¿Mesa para uno?
++ Yes, please. It's just me. || Sí, por favor. Solo yo. >> n2
++ For two, please. My friend is on the way. || Para dos, por favor. Mi amiga viene de camino. >> n2
+- Yes. I want a table. || Sí. Quiero una mesa. !! *I want* sin *please* suena a orden. Prueba con *Yes, please* o *A table for one, please*.
+n2: Of course. Is this table by the window all right? || Por supuesto. ¿Le parece bien esta mesa junto a la ventana?
++ It's perfect, thank you. || Es perfecta, gracias. >> n3
++ Yes, it's lovely. Thank you very much. || Sí, es preciosa. Muchas gracias. >> n3
+- Yes, it likes me. || Sí, me gusta. !! *Like* funciona al revés que «gustar»: el sujeto eres tú. *I like it.*
+n3: What would you like to drink? || ¿Qué desea beber?
++ Could I have a pot of tea, please? || ¿Me pone una tetera, por favor? >> n4
++ Can I have a coffee, please? || ¿Me pone un café, por favor? >> n5
+- Put me a tea, please. || Póngame un té, por favor. !! «Ponme» no se traduce con *put*. Para pedir: *Could I have…?* o *Can I have…?*
+n4: Of course. Would you like milk with your tea? || Claro. ¿Quiere leche con el té?
++ Yes, just a little, please. || Sí, solo un poco, por favor. >> n6
++ No, thank you. Have you got any lemon? || No, gracias. ¿Tiene limón? >> n6
+- Yes, a few milk, please. || Sí, un poco de leche, por favor. !! *A few* es «unos pocos», para cosas que se cuentan. La leche no se cuenta: *a little milk*.
+n5: Certainly. Black or white? || Claro. ¿Solo o con leche?
++ White, please. || Con leche, por favor. >> n6
++ Black, please, with no sugar. || Solo, por favor, sin azúcar. >> n6
+- Alone, please. || Solo, por favor. !! *Alone* es estar sin compañía. Un café solo es *a black coffee*.
+n6: Of course. And anything to eat? The scones are fresh today. || Por supuesto. ¿Y algo de comer? Los scones son de hoy.
++ Yes, I'd like a scone with jam and cream, please. || Sí, quiero un scone con mermelada y nata, por favor. >> n7
++ No, thank you. I'm not hungry. || No, gracias. No tengo hambre. >> n8
+- Yes, a scone with marmalade of strawberry, please. || Sí, un scone con mermelada de fresa, por favor. !! *Marmalade* es solo la de naranja u otros cítricos. La de fresa es *strawberry jam*.
+n7: Good choice. Our jam is homemade. I'll be right back with everything. || Buena elección. Nuestra mermelada es casera. Enseguida se lo traigo todo.
+n8: That's fine. I'll be right back with your drink. Enjoy the view! || Muy bien. Enseguida le traigo la bebida. ¡Disfrute de las vistas!
+
+@@ dialog colleague | A1 | Family photos | Gareth | compañero de trabajo | informal | bm_lewis
+desc: Es tu primera semana en una oficina de Reading. Tienes una foto en la mesa y tu compañero se para a verla.
+vocab: parents = padres ; an only child = hijo único, hija única ; a nurse = un enfermero, una enfermera ; a village = un pueblo ; a birthday party = una fiesta de cumpleaños ; my little girl = mi niña
+phrases: What does he do? = ¿En qué trabaja? ; What a sweet photo! = ¡Qué foto más bonita! ; How old is she? = ¿Cuántos años tiene? ; Another time, then. = Otra vez será.
+n1: Morning! Nice photo. Is that your family? || ¡Buenas! Qué foto más chula. ¿Es tu familia?
++ Yes, these are my parents and that's my brother. || Sí, estos son mis padres y ese es mi hermano. >> n2
++ No, they're my friends from Spain. || No, son mis amigos de España. >> n3
+- Yes, these are my fathers and my brother. || Sí, estos son mis padres y mi hermano. !! *Fathers* son padres varones. Tu padre y tu madre son *your parents*.
+n2: Your brother's very tall! What does he do? || ¡Qué alto es tu hermano! ¿En qué trabaja?
++ He's a nurse. || Es enfermero. >> n4
++ He's a student. || Es estudiante. >> n4
+- He is nurse in a hospital. || Es enfermero en un hospital. !! Las profesiones llevan *a* o *an*: *He's a nurse*.
+n3: They look fun! And have you got any brothers or sisters? || ¡Parecen divertidos! ¿Y tienes hermanos?
++ Yes, I've got two sisters. || Sí, tengo dos hermanas. >> n4
++ No, I'm an only child. || No, soy hijo único. >> n4
+- No, I'm a unique son. || No, soy hijo único. !! *Unique* es «único» en el sentido de especial. Si no tienes hermanos, eres *an only child*.
+n4: Oh, right. And where do your parents live? || Ah, vale. ¿Y dónde viven tus padres?
++ They live in Valencia, near the beach. || Viven en Valencia, cerca de la playa. >> n5
++ Their house is in a small village near Toledo. || Su casa está en un pueblecito cerca de Toledo. >> n5
+- Your house is in Valencia. || Su casa está en Valencia. !! *Your* es «tu» o «su» de usted. El «su» de ellos es *their*: *Their house is in Valencia*.
+n5: Lucky them! Look, this is my little girl, Maisie. || ¡Qué suerte tienen! Mira, esta es mi niña, Maisie.
++ She's lovely! How old is she? || ¡Es preciosa! ¿Cuántos años tiene? >> n6
++ What a sweet photo! Is she at school? || ¡Qué foto más bonita! ¿Va al colegio? >> n6
+- She's lovely! How many years has she? || ¡Es preciosa! ¿Cuántos años tiene? !! La edad se pregunta con *be*: *How old is she?*
+n6: She's five, and she loves school. It's her birthday party on Saturday. Do you want to come? || Tiene cinco años y le encanta el cole. El sábado es su fiesta de cumpleaños. ¿Quieres venir?
++ Yes, I'd love to! Thank you. || ¡Sí, me encantaría! Gracias. >> n7
++ Thanks, but I'm busy on Saturday, sorry. || Gracias, pero el sábado estoy ocupado, lo siento. >> n8
+- Yes, I want. Thank you. || Sí, quiero. Gracias. !! *Want* no puede quedarse solo: necesita *it* o *to*. Para aceptar, lo natural es *Yes, I'd love to!*
+n7: Brilliant! It's at our house at three o'clock. My mum's cakes are amazing! || ¡Estupendo! Es en nuestra casa a las tres. ¡Las tartas de mi madre son increíbles!
+n8: No worries. Another time, then! I can bring you some cake on Monday. || No pasa nada. ¡Otra vez será! El lunes te puedo traer tarta.
+
+@@ dialog porter | A1 | At the porter's lodge | Mr Whitlock | portero del college | formal | bm_george
+desc: Llegas a un college de Oxford, donde vas a vivir una temporada. En la entrada te recibe el portero con tu llave.
+vocab: a key = una llave ; a lift = un ascensor ; the dining hall = el comedor ; an alarm = un despertador, una alarma ; the main gate = la puerta principal ; stairs = escaleras
+phrases: What time is breakfast? = ¿A qué hora es el desayuno? ; I'm afraid not. = Me temo que no. ; I hardly ever get up early. = Casi nunca madrugo. ; That's good to know. = Es bueno saberlo.
+n1: Good morning, and welcome to the college. Are you a new student? || Buenos días y bienvenido al college. ¿Es usted alumno nuevo?
++ Yes, I am. My name's {name}. || Sí. Me llamo {name}. >> n2
++ No, I'm here for a summer course. || No, vengo a un curso de verano. >> n2
+- Yes, I'm a student new. || Sí, soy un estudiante nuevo. !! El adjetivo va delante del nombre: *a new student*.
+n2: Lovely. Here's your key. Your room is on the first floor. || Muy bien. Aquí tiene la llave. Su habitación está en la primera planta.
++ Thank you. Is there a lift? || Gracias. ¿Hay ascensor? >> n3
++ Thank you. What time is breakfast? || Gracias. ¿A qué hora es el desayuno? >> n4
+- Thank you. At what hour is the breakfast? || Gracias. ¿A qué hora es el desayuno? !! Se dice *What time…?*, y las comidas van sin *the*: *What time is breakfast?*
+n3: I'm afraid not. It's a very old building. But there aren't many stairs. || Me temo que no. Es un edificio muy antiguo. Pero no hay muchas escaleras.
++ That's fine. And what time is breakfast? || No pasa nada. ¿Y a qué hora es el desayuno? >> n4
++ No problem. When is breakfast, please? || No hay problema. ¿Cuándo es el desayuno, por favor? >> n4
+- It's equal. And what time is breakfast? || Da igual. ¿Y a qué hora es el desayuno? !! «Da igual» no es *equal*. Di *It doesn't matter* o *That's fine*.
+n4: Breakfast is from eight to nine in the dining hall. Do you usually get up early? || El desayuno es de ocho a nueve en el comedor. ¿Suele madrugar?
++ Yes, I always get up at seven. || Sí, siempre me levanto a las siete. >> n5
++ No, I hardly ever get up before nine. || No, casi nunca me levanto antes de las nueve. >> n6
+- Yes, always I get up at seven. || Sí, siempre me levanto a las siete. !! El adverbio va entre el sujeto y el verbo: *I always get up*.
+n5: Excellent. No problem for you, then. And dinner is at half past six. || Excelente. Entonces, ningún problema. Y la cena es a las seis y media.
++ Half past six? In Spain I have dinner at ten! || ¿A las seis y media? ¡En España ceno a las diez! >> n7
++ That's early for me, but it's fine. || Para mí es pronto, pero está bien. >> n7
+- Half past six? In Spain we dinner at ten! || ¿A las seis y media? ¡En España cenamos a las diez! !! *Dinner* es un nombre, no un verbo. «Cenar» es *have dinner*.
+n6: Oh dear! You need a good alarm, then. And dinner is at half past six. || ¡Vaya! Pues necesita un buen despertador. Y la cena es a las seis y media.
++ So early! We have dinner at ten in Spain. || ¡Qué pronto! En España cenamos a las diez. >> n7
++ Half past six? That's very early! || ¿A las seis y media? ¡Es prontísimo! >> n7
+- At six and a half? That's very early! || ¿A las seis y media? ¡Es prontísimo! !! La hora se dice *half past six*. *Six and a half* sirve para cantidades, como seis kilos y medio.
+n7: Ha! A lot of people say that. One more thing. The main gate closes at midnight. || ¡Ja! Eso dice mucha gente. Una cosa más. La puerta principal cierra a medianoche.
++ Thank you. That's good to know. || Gracias. Es bueno saberlo. >> n8
++ That's all right. I never stay out late. || No pasa nada. Nunca vuelvo tarde. >> n8
+- That's all right. I don't never stay out late. || No pasa nada. Nunca vuelvo tarde. !! *Never* ya es negativo. Con *don't* tienes dos negaciones: *I never stay out late*.
+n8: Very good. I'm here every day if you need anything. Enjoy Oxford! || Muy bien. Estoy aquí todos los días si necesita algo. ¡Disfrute de Oxford!
+
+@@ dialog directions | A1 | Asking the way | Mrs Dawson | vecina del pueblo | formal | bf_isabella
+desc: Estás en Moreton-in-Marsh, un pueblo de los Cotswolds, y no encuentras la estación. Una señora que pasea a su perro se fija en ti.
+vocab: lost = perdido ; the high street = la calle principal ; to turn right = girar a la derecha ; a train station = una estación de tren ; an umbrella = un paraguas ; a journey = un viaje
+phrases: How do I get to the station? = ¿Cómo se llega a la estación? ; Can you say that again, please? = ¿Me lo repite, por favor? ; Got it, thank you! = ¡Entendido, gracias! ; Have a good journey! = ¡Buen viaje!
+n1: Good afternoon. Lovely day, isn't it? Are you lost? || Buenas tardes. Hace un día precioso, ¿verdad? ¿Se ha perdido?
++ Yes, a bit. Where's the station, please? || Sí, un poco. ¿Dónde está la estación, por favor? >> n2
++ Yes, I think so. How do I get to the station, please? || Sí, creo que sí. ¿Cómo se llega a la estación, por favor? >> n2
+- Yes, I'm lost. For go to the station, please? || Sí, me he perdido. ¿Para ir a la estación, por favor? !! «¿Para ir a…?» no funciona en inglés. Haz la pregunta entera: *How do I get to the station?*
+n2: Oh, it's not far. Go along the high street and turn right after the pub. || Ah, no está lejos. Vaya por la calle principal y gire a la derecha después del pub.
++ Sorry, can you say that again, please? || Perdone, ¿me lo repite, por favor? >> n3
++ Turn right after the pub. Got it, thank you! || A la derecha después del pub. ¡Entendido, gracias! >> n4
+- Sorry, can you repeat me, please? || Perdone, ¿me lo repite, por favor? !! *Repeat me* sería «repetirme a mí». Di *Can you repeat that?* o *Can you say that again?*
+n3: Of course. Go along this street, past the shops, and turn right after the pub. || Claro. Vaya por esta calle, pase las tiendas y gire a la derecha después del pub.
++ I see. Thanks very much for your help. || Ya veo. Muchas gracias por su ayuda. >> n4
++ Now I've got it. Thank you! || Ahora sí. ¡Gracias! >> n4
+- OK, I'm agree. Thank you! || Vale, de acuerdo. ¡Gracias! !! *Agree* es un verbo (*I agree*) y es para opiniones. Si has entendido, di *Got it* o *I see*.
+n4: You're welcome. And where are you from? || De nada. ¿Y de dónde es usted?
++ I'm from Granada, in the south of Spain. || Soy de Granada, en el sur de España. >> n5
++ I'm from Spain. And you? Are you from here? || Soy de España. ¿Y usted? ¿Es de aquí? >> n6
+- I'm from Spain. And you, of where are you? || Soy de España. ¿Y usted, de dónde es? !! La preposición va al final y es *from*: *Where are you from?*
+n5: How wonderful! And do you like our weather? || ¡Qué maravilla! ¿Y le gusta nuestro tiempo?
++ Yes, I do. It's never too hot here! || Sí. ¡Aquí nunca hace demasiado calor! >> n7
++ It's nice today, but I'm always cold! || Hoy hace bueno, ¡pero siempre tengo frío! >> n7
+- Yes, today it makes sun! || ¡Sí, hoy hace sol! !! El tiempo va con *be*, no con *make*: *It's sunny today*.
+n6: Yes, I live in that little house over there. And do you like our weather? || Sí, vivo en aquella casita. ¿Y le gusta nuestro tiempo?
++ I love it today! It's so sunny. || ¡Hoy me encanta! Hace mucho sol. >> n7
++ Not really. It rains every day! || La verdad es que no. ¡Llueve todos los días! >> n7
+- Yes, I like. || Sí, me gusta. !! Tras *like* tiene que haber algo: *Yes, I like it*. O la respuesta corta: *Yes, I do*.
+n7: Ha! Well, always carry an umbrella. What time is your train? || ¡Ja! Bueno, lleve siempre paraguas. ¿A qué hora sale su tren?
++ It's at quarter past four. || A las cuatro y cuarto. >> n8
++ It leaves in twenty minutes. || Sale dentro de veinte minutos. >> n8
+- It's at the four and quarter. || A las cuatro y cuarto. !! Primero los minutos y luego la hora, sin artículo: *quarter past four*.
+n8: Oh, don't worry, the station is only five minutes from here. Have a good journey! || Ah, no se preocupe, la estación está a solo cinco minutos de aquí. ¡Buen viaje!
+
+@@ dialog market | A1 | At the market | Des | vendedor de fruta y verdura | informal | bm_lewis
+desc: Es sábado y estás en un mercado de Worcester. Quieres fruta o verdura para el fin de semana y te paras en un puesto.
+vocab: a stall = un puesto ; a box of strawberries = una caja de fresas ; half a kilo = medio kilo ; cash = efectivo ; change = cambio ; a five-pound note = un billete de cinco libras
+phrases: Have you got any strawberries? = ¿Tienes fresas? ; That's all, thanks. = Eso es todo, gracias. ; How much is that? = ¿Cuánto es? ; Cash or card? = ¿Efectivo o tarjeta?
+n1: Morning! What can I get you? || ¡Buenas! ¿Qué te pongo?
++ Hello! Have you got any strawberries? || ¡Hola! ¿Tienes fresas? >> n2
++ Good morning. I'd like some tomatoes, please. || Buenos días. Quiero tomates, por favor. >> n3
+- Put me some tomatoes, please. || Ponme tomates, por favor. !! «Ponme» no es *put me*. En un puesto se dice *I'd like…* o *Can I have…?*
+n2: Yes, just here, and they're lovely and sweet. How many boxes would you like? || Sí, aquí mismo, y están bien dulces. ¿Cuántas cajas quieres?
++ Just one, please. || Solo una, por favor. >> n4
++ Two, please. They look great! || Dos, por favor. ¡Tienen una pinta estupenda! >> n4
+- How much cost one box? || ¿Cuánto cuesta una caja? !! Falta el ayudante: *How much does one box cost?* Más corto: *How much is one box?*
+n3: No problem. How many would you like? || Sin problema. ¿Cuántos quieres?
++ Six big ones, please. || Seis grandes, por favor. >> n4
++ Half a kilo, please. || Medio kilo, por favor. >> n4
+- Six bigs, please. || Seis grandes, por favor. !! Los adjetivos no tienen plural ni van solos. «Seis grandes» es *six big ones*.
+n4: There you go. Anything else? || Aquí tienes. ¿Algo más?
++ Yes, have you got any cheese? || Sí, ¿tienes queso? >> n5
++ No, that's all, thanks. || No, eso es todo, gracias. >> n6
+- No, nothing more. || No, nada más. !! Se entiende, pero suena seco y calcado. Lo natural es *No, that's all, thanks*.
+n5: Not here, sorry, but there's a cheese stall next to the bread. || Aquí no, lo siento, pero hay un puesto de quesos al lado del pan.
++ Great, thanks. How much is that, please? || Estupendo, gracias. ¿Cuánto es, por favor? >> n6
++ Oh, good. That's everything, then. || Ah, bien. Pues eso es todo. >> n6
+- Great, thanks. How much I pay you? || Estupendo, gracias. ¿Cuánto te pago? !! Una pregunta con verbo normal necesita *do*. Aquí lo natural es *How much is that?*
+n6: That's three pounds fifty, please. Cash or card? || Son tres libras cincuenta, por favor. ¿Efectivo o tarjeta?
++ Card, please. || Tarjeta, por favor. >> n7
++ Cash. Here's a five-pound note. || Efectivo. Aquí tienes un billete de cinco libras. >> n8
+- In effective, please. || En efectivo, por favor. !! *Effective* es «eficaz». El dinero en efectivo es *cash*.
+n7: No problem. Just tap here. Lovely, thank you! Have a good weekend! || Sin problema. Acerca la tarjeta aquí. ¡Perfecto, gracias! ¡Buen fin de semana!
+n8: Thanks very much. And here's your change, one pound fifty. Have a good weekend! || Muchas gracias. Y aquí tienes el cambio, una libra cincuenta. ¡Buen fin de semana!
+
+@@ dialog phonecall | A1 | Calling a friend | Owen | amigo | informal | bm_george
+desc: Llamas por teléfono a tu amigo Owen porque te apetece hacer algo con él el sábado.
+vocab: busy = ocupado ; free = libre ; to meet = quedar ; a comedy = una comedia ; outside = fuera de, a la puerta de ; a cousin = un primo, una prima
+phrases: Are you free on Saturday? = ¿Estás libre el sábado? ; Do you fancy a film? = ¿Te apetece ver una peli? ; How about seven o'clock? = ¿Qué tal a las siete? ; The more the merrier! = ¡Cuantos más, mejor!
+n1: Hello? || ¿Dígame?
++ Hi, Owen! It's {name}. || ¡Hola, Owen! Soy {name}. >> n2
++ Hi, Owen, it's me! Are you at home? || ¡Hola, Owen, soy yo! ¿Estás en casa? >> n2
+- Hi, Owen! Here is Lucía. || ¡Hola, Owen! Aquí Lucía. !! Al teléfono te identificas con *It's…* o *This is…*, no con *Here is* ni con *I am*.
+n2: Oh, hi! I'm at home, on the sofa. How are you? || ¡Ah, hola! Estoy en casa, en el sofá. ¿Cómo estás?
++ Good, thanks. Are you free on Saturday? || Bien, gracias. ¿Estás libre el sábado? >> n3
++ Not bad. Do you want to go to the cinema on Saturday? || Bastante bien. ¿Quieres ir al cine el sábado? >> n4
+- Good, thanks. Can we stay on Saturday? || Bien, gracias. ¿Podemos quedar el sábado? !! *Stay* es quedarse en un sitio. Quedar con alguien es *meet* o *meet up*.
+n3: Yes, I think so. Why? What's the plan? || Sí, creo que sí. ¿Por qué? ¿Cuál es el plan?
++ Do you fancy a film? || ¿Te apetece ver una peli? >> n4
++ Let's go to the cinema! || ¡Vamos al cine! >> n4
+- Let's to go to the cinema! || ¡Vamos al cine! !! Tras *let's* va el verbo sin *to*: *Let's go*.
+n4: Great idea! There's a new comedy on. What time is good for you? || ¡Buena idea! Echan una comedia nueva. ¿A qué hora te viene bien?
++ How about seven o'clock? || ¿Qué tal a las siete? >> n5
++ Is five o'clock OK? || ¿Te va bien a las cinco? >> n6
+- How about at the seven? || ¿Qué tal a las siete? !! Las horas no llevan artículo: *How about seven?*
+n5: Perfect. We can have a pizza before the film. Where do you want to meet? || Perfecto. Podemos tomarnos una pizza antes de la peli. ¿Dónde quieres quedar?
++ Outside the cinema, at half past five? || ¿En la puerta del cine, a las cinco y media? >> n7
++ Let's meet at the station at half past five. || Quedamos en la estación a las cinco y media. >> n7
+- In the door of the cinema. || En la puerta del cine. !! *In the door* sería dentro de la puerta. Se dice *outside the cinema* o *at the entrance*.
+n6: Perfect. We can have a pizza after the film. Where do you want to meet? || Perfecto. Podemos tomarnos una pizza después de la peli. ¿Dónde quieres quedar?
++ Outside the cinema, at quarter to five? || ¿En la puerta del cine, a las cinco menos cuarto? >> n7
++ Let's meet at the station at half past four. || Quedamos en la estación a las cuatro y media. >> n7
+- In the station, at four and half. || En la estación, a las cuatro y media. !! Dos arreglos: el punto de encuentro va con *at* (*at the station*) y la hora es *half past four*.
+n7: Sounds good! Can I bring my cousin? She's here for the weekend. || ¡Me parece bien! ¿Puedo llevar a mi prima? Está aquí este fin de semana.
++ Of course! The more the merrier! || ¡Claro! ¡Cuantos más, mejor! >> n8
++ Yes, no problem. What's her name? || Sí, sin problema. ¿Cómo se llama? >> n8
+- Yes, no problem. How is she called? || Sí, sin problema. ¿Cómo se llama? !! «¿Cómo se llama?» es *What's her name?*, literalmente «¿cuál es su nombre?».
+n8: Brilliant! Her name's Megan and she's great fun. See you on Saturday. Bye! || ¡Genial! Se llama Megan y es muy divertida. Nos vemos el sábado. ¡Adiós!
+
+@@ story st-a1-1 | A1 | The Red Suitcase | La maleta roja | bf_emma
+Nuria is in a small hotel in London, and she's very tired. || Nuria está en un hotel pequeño de Londres y está muy cansada.
+She opens her red suitcase, but her clothes aren't there. || Abre su maleta roja, pero su ropa no está.
+There's a big yellow tie, a wig and two enormous shoes. || Hay una corbata amarilla muy grande, una peluca y dos zapatos enormes.
+"This isn't my suitcase!" she says. || «¡Esta no es mi maleta!», dice.
+Then her phone rings. || Entonces le suena el móvil.
+"Hello, my name's Walter," says a man. "I think I've got your suitcase." || «Hola, me llamo Walter», dice un hombre. «Creo que tengo su maleta».
+"I'm a clown, and I'm at a birthday party now." || «Soy payaso y ahora mismo estoy en una fiesta de cumpleaños».
+"There are twenty children here, and I haven't got my shoes!" || «¡Aquí hay veinte niños y no tengo mis zapatos!».
+Nuria takes a taxi to the party with the suitcase. || Nuria coge un taxi a la fiesta con la maleta.
+When she opens the door, all the children laugh. || Cuando abre la puerta, todos los niños se ríen.
+Walter is in the living room, and he's in Nuria's pink pyjamas. || Walter está en el salón y lleva puesto el pijama rosa de Nuria.
+"Sorry," he says. "But the children love them!" || «Lo siento», dice. «¡Pero a los niños les encanta!».
+gl: suitcase = maleta ; tie = corbata ; wig = peluca ; enormous = enorme ; rings = suena ; clown = payaso ; laugh = reírse ; pyjamas = pijama
+q: What is in the red suitcase? | Nuria's clothes | *Clown clothes | Birthday presents
+q: Where is Walter? | At the hotel | At the airport | *At a birthday party
+q: How does Nuria get to the party? | *By taxi | By bus | On foot
+q: Why do the children laugh? | Because Nuria has got big shoes | *Because Walter is in Nuria's pyjamas | Because the party is over
+
+@@ story st-a1-2 | A1 | The Lady and the Castle | La señora y el castillo | bm_george
+Every morning, Ravi has a cup of tea in a café in Windsor. || Todas las mañanas, Ravi se toma un té en una cafetería de Windsor.
+From his table he can see the castle. || Desde su mesa se ve el castillo.
+At ten o'clock, an old lady always comes in with a little brown dog. || A las diez entra siempre una señora mayor con un perrito marrón.
+She wears a green hat and beautiful gloves, and everyone says hello to her. || Lleva un sombrero verde y unos guantes preciosos, y todo el mundo la saluda.
+"She's very elegant," thinks Ravi. "Is she a princess?" || «Es muy elegante», piensa Ravi. «¿Será una princesa?».
+Today there are no free tables, so she sits next to him. || Hoy no hay mesas libres, así que se sienta a su lado.
+"Excuse me," says Ravi. "Do you live in the castle?" || «Perdone», dice Ravi. «¿Vive usted en el castillo?».
+"No, dear, but I'm there every day," says the lady. || «No, hijo, pero estoy allí todos los días», dice la señora.
+"I know all the rooms, and I've got a lot of keys." || «Conozco todas las habitaciones y tengo un montón de llaves».
+"So you're a very important person!" says Ravi. || «¡Entonces es usted una persona muy importante!», dice Ravi.
+"Of course I am," she says, and she finishes her tea. || «Por supuesto que sí», dice ella, y se termina el té.
+"I clean the toilets." || «Limpio los baños».
+gl: castle = castillo ; wears = lleva puesto ; gloves = guantes ; everyone = todo el mundo ; free = libre ; keys = llaves ; clean = limpiar
+q: What time does the lady come to the café? | At nine | *At ten | At twelve
+q: Why does she sit next to Ravi? | She knows him | Her dog likes him | *There are no free tables
+q: What does Ravi think? | *She's a princess | She's a teacher | She's a tourist
+q: What is her job? | She sells tea | *She's a cleaner | She's a guide
+
+@@ story st-a1-3 | A1 | Grandma's Surprise | La sorpresa de la abuela | bf_isabella
+Grandma Joyce is eighty-two, and she's got a new phone. || La abuela Joyce tiene ochenta y dos años y un móvil nuevo.
+Now she sends messages to the family all day long. || Ahora se pasa el día mandando mensajes a la familia.
+On Friday, there's a new message: "Come to my house at six. I've got a surprise for you!" || El viernes hay un mensaje nuevo: «Venid a mi casa a las seis. ¡Tengo una sorpresa para vosotros!».
+"It's dinner!" says her son, Colin. "I love my mum's roast chicken." || «¡Es una cena!», dice su hijo Colin. «Me encanta el pollo asado de mi madre».
+At six o'clock, eleven people are at Grandma's door, and they're all very hungry. || A las seis hay once personas en la puerta de la abuela, y todas tienen mucha hambre.
+But there's no food on the table. || Pero en la mesa no hay comida.
+There's only a cat and a big blue suitcase. || Solo hay un gato y una maleta azul muy grande.
+"This is Winston," says Grandma. "He's my neighbour's cat." || «Este es Winston», dice la abuela. «Es el gato de mi vecino».
+"And where's the surprise?" asks Colin. || «¿Y dónde está la sorpresa?», pregunta Colin.
+"My neighbour and I are off to Tenerife tonight. We're in love!" || «Mi vecino y yo nos vamos esta noche a Tenerife. ¡Estamos enamorados!».
+"Winston eats twice a day, and he doesn't like dogs. Goodbye!" || «Winston come dos veces al día y no le gustan los perros. ¡Adiós!».
+gl: sends messages = manda mensajes ; all day long = todo el día ; roast chicken = pollo asado ; hungry = con hambre ; neighbour's = del vecino ; are off to = nos vamos a ; in love = enamorados ; twice a day = dos veces al día
+q: How old is Grandma Joyce? | Sixty-two | Seventy-two | *Eighty-two
+q: What does Colin think the surprise is? | *Dinner | A cat | A holiday
+q: Whose cat is Winston? | Colin's | *The neighbour's | The vet's
+q: Where does Grandma go? | To a restaurant | To the vet | *To Tenerife
+
+@@ story st-a1-4 | A1 | The Noise at Three o'Clock | El ruido de las tres | bm_lewis
+Felix is a student in Oxford, and he lives on the second floor of an old house. || Felix es estudiante en Oxford y vive en la segunda planta de una casa antigua.
+Every night, at three o'clock, he hears a noise. || Todas las noches, a las tres, oye un ruido.
+It's a long, strange noise, and it stops after two minutes. || Es un ruido largo y raro, y se para a los dos minutos.
+"It's the man upstairs," he thinks. "What does he do at three in the morning?" || «Es el vecino de arriba», piensa. «¿Qué hará a las tres de la mañana?».
+Felix is very polite, so he doesn't say anything. || Felix es muy educado, así que no dice nada.
+But after two weeks he's so tired that he goes upstairs in his socks. || Pero al cabo de dos semanas está tan cansado que sube en calcetines.
+The neighbour opens the door, and he's very tired too. || El vecino abre la puerta, y él también está muy cansado.
+"Thank goodness you're here!" he says. "What is that noise in your flat?" || «¡Menos mal que ha venido!», dice. «¿Qué es ese ruido que sale de su piso?».
+They go down to Felix's flat together and listen. || Bajan juntos al piso de Felix y escuchan.
+The noise is under the bed, in an old school bag. || El ruido está debajo de la cama, dentro de una mochila vieja.
+It's Felix's electric toothbrush. || Es el cepillo de dientes eléctrico de Felix.
+"Oh, good," says Felix. "There it is!" || «Ah, qué bien», dice Felix. «¡Ahí estaba!».
+gl: noise = ruido ; upstairs = arriba ; polite = educado ; socks = calcetines ; Thank goodness = menos mal ; school bag = mochila del colegio ; toothbrush = cepillo de dientes
+q: When does Felix hear the noise? | At midnight | *At three in the morning | At seven in the morning
+q: Why doesn't Felix say anything at first? | *Because he's polite | Because he's scared | Because he likes the noise
+q: Where does the noise come from? | The flat upstairs | The street | *Felix's flat
+q: What is the noise? | A phone | *A toothbrush | A clock
+
+@@ story st-a1-5 | A1 | Biscuit Takes the Train | Biscuit coge el tren | bf_emma
+Biscuit is a small white dog, and he lives near a village station. || Biscuit es un perrito blanco y vive cerca de la estación de un pueblo.
+Every Tuesday morning, he leaves the house on his own. || Todos los martes por la mañana sale de casa él solo.
+He walks to the station and waits on the platform with the other passengers. || Va andando a la estación y espera en el andén con los demás pasajeros.
+At half past nine, he gets on the train and sits by the window. || A las nueve y media se sube al tren y se sienta junto a la ventanilla.
+Nobody asks him for a ticket. || Nadie le pide el billete.
+He gets off at Moreton, because there's a big market there on Tuesdays. || Se baja en Moreton, porque los martes hay allí un gran mercado.
+He goes to the sausage stall, sits down and looks very sad. || Va al puesto de las salchichas, se sienta y pone cara de pena.
+"Oh, poor thing!" says the woman. "Are you hungry?" || «¡Ay, pobrecito!», dice la mujer. «¿Tienes hambre?».
+She gives him three sausages, and Biscuit takes the next train home. || Le da tres salchichas, y Biscuit coge el siguiente tren a casa.
+At noon, his owner opens the door. || A mediodía, su dueño abre la puerta.
+"Hello, boy! You never go out and you never eat," he says. "Are you ill?" || «¡Hola, chico! Nunca sales y nunca comes», le dice. «¿Estás malo?».
+gl: on his own = él solo ; platform = andén ; passengers = pasajeros ; gets off = se baja ; sausage = salchicha ; stall = puesto ; poor thing = pobrecito ; owner = dueño ; ill = enfermo, malo
+q: When does Biscuit take the train? | Every day | *On Tuesdays | At the weekend
+q: Why does he go to Moreton? | *Because there's a market | Because his owner lives there | Because he's lost
+q: How many sausages does he get? | One | Two | *Three
+q: What does his owner think? | Biscuit eats a lot | *Biscuit is ill | Biscuit likes trains
+
+@@ story st-a1-6 | A1 | The Best Cake in Worcester | La mejor tarta de Worcester | bm_george
+There's a cake competition in Worcester today, and Mr Okafor wants to win. || Hoy hay un concurso de tartas en Worcester y el señor Okafor quiere ganar.
+There's only one problem: he can't cook. || Solo hay un problema: no sabe cocinar.
+So he goes to the supermarket and buys a chocolate cake for six pounds. || Así que va al supermercado y compra una tarta de chocolate de seis libras.
+At home, he takes it out of the box and puts some strawberries on top. || En casa la saca de la caja y le pone unas fresas por encima.
+"Perfect," he says. "Now it's my cake." || «Perfecto», dice. «Ahora es mi tarta».
+There are fifteen cakes on the table, and the judge tries them all. || En la mesa hay quince tartas, y la jueza las prueba todas.
+"Second prize goes to Mr Okafor!" she says, and everybody claps. || «¡El segundo premio es para el señor Okafor!», dice, y todo el mundo aplaude.
+"And first prize goes to Mrs Bell!" || «¡Y el primer premio es para la señora Bell!».
+Mrs Bell's cake is chocolate too, with strawberries and some cream. || La tarta de la señora Bell también es de chocolate, con fresas y un poco de nata.
+Mr Okafor looks at it for a long time. He knows that cake. || El señor Okafor la mira un buen rato. Conoce esa tarta.
+Mrs Bell smiles and says very quietly, "Next year, buy some cream." || La señora Bell sonríe y le dice en voz muy baja: «El año que viene, compra nata».
+gl: competition = concurso ; to win = ganar ; on top = encima ; judge = juez, jueza ; prize = premio ; claps = aplaude ; cream = nata ; smiles = sonríe
+q: What is Mr Okafor's problem? | He hasn't got any money | *He can't cook | He doesn't like cake
+q: What does he put on the cake? | Cream | Chocolate | *Strawberries
+q: Who wins first prize? | *Mrs Bell | Mr Okafor | The judge
+q: Where is Mrs Bell's cake from? | Her kitchen | *The supermarket | A café in Worcester
+
+@@ story st-a1-7 | A1 | Two Very Polite People | Dos personas muy educadas | bf_isabella
+Inés is in London on holiday, and she can't find her hotel. || Inés está en Londres de vacaciones y no encuentra su hotel.
+There's a tall man at the bus stop with a map in his hand. || En la parada del autobús hay un hombre alto con un mapa en la mano.
+"Excuse me," she says slowly. "Do you know where the Park Hotel is, please?" || «Disculpe», dice despacio. «¿Sabe dónde está el Park Hotel, por favor?».
+"Yes, of course," says the man, very slowly too. "Go straight on and turn left." || «Sí, claro», dice el hombre, también muy despacio. «Siga recto y gire a la izquierda».
+"Thank you very much. You are very kind," says Inés. || «Muchas gracias. Es usted muy amable», dice Inés.
+"His English is very good," she thinks. "He's a real English gentleman." || «Habla muy buen inglés», piensa. «Es todo un caballero inglés».
+"You're welcome," says the man. "The weather is nice today, isn't it?" || «De nada», dice el hombre. «Hoy hace buen tiempo, ¿verdad?».
+"Yes, it is very nice," says Inés. || «Sí, muy bueno», dice Inés.
+They smile, and then the man's phone rings. || Se sonríen, y entonces al hombre le suena el móvil.
+"Hola, mamá," he says, very fast. || «Hola, mamá», dice, muy deprisa.
+Inés looks at him, and he looks at Inés. || Inés lo mira, y él mira a Inés.
+"Which part of Spain are you from?" they both ask, in Spanish. || «¿De qué parte de España eres?», se preguntan los dos, en español.
+gl: on holiday = de vacaciones ; slowly = despacio ; straight on = todo recto ; kind = amable ; gentleman = caballero ; You're welcome = de nada ; rings = suena ; both = los dos
+q: What is Inés's problem? | She hasn't got a phone | *She can't find her hotel | She doesn't like London
+q: Where is the man? | *At the bus stop | In the hotel | At the station
+q: Who phones the man? | His wife | His boss | *His mother
+q: Where is the man from? | England | *Spain | Italy
+
+@@ story st-a1-8 | A1 | The Painter on the Bridge | El pintor del puente | bm_lewis
+Every Sunday, a man with a white beard paints on a bridge in Reading. || Todos los domingos, un hombre de barba blanca pinta en un puente de Reading.
+It's January, and it's grey, wet and very cold. || Es enero, y el día está gris, lluvioso y muy frío.
+A young woman stops next to him and looks at the river, the boats and the old factory. || Una mujer joven se para a su lado y mira el río, los barcos y la fábrica vieja.
+Then she looks at the painting. || Luego mira el cuadro.
+There isn't a river, and there aren't any boats. || No hay río ni barcos.
+There's a beach with a blue sea, a big sun and two green chairs. || Hay una playa con el mar azul, un sol enorme y dos sillas verdes.
+"That's not Reading!" she says. || «¡Eso no es Reading!», dice.
+"No, it isn't," says the painter. "I live in Reading. I don't need a picture of it." || «No, no lo es», dice el pintor. «Yo vivo en Reading. No necesito un cuadro de esto».
+"And why do you paint here, in the cold?" || «¿Y por qué pinta aquí, con el frío que hace?».
+"Because here I really want to be on that beach." || «Porque aquí tengo muchas ganas de estar en esa playa».
+The woman thinks for a minute and puts her umbrella down. || La mujer se lo piensa un momento y deja el paraguas en el suelo.
+"I see. And is that second chair free?" || «Ya veo. ¿Y esa segunda silla está libre?».
+gl: beard = barba ; bridge = puente ; wet = lluvioso, mojado ; boats = barcos ; factory = fábrica ; painting = cuadro ; beach = playa ; umbrella = paraguas ; free = libre
+q: What's the weather like in Reading? | Hot and sunny | *Cold and wet | Warm and windy
+q: What is in the painting? | *A beach | A bridge | A factory
+q: Why does the man paint on the bridge? | Because he likes the river | Because it's near his house | *Because the cold makes him think of the beach
+q: What does the woman want? | To buy an umbrella | *To be on the beach too | To paint the river
+
+@@ podcast meet | A1 | New in class | Conocerse en clase de inglés | Pódcast | Kasia/bf_emma, Bruno/bm_lewis
+scene: Kasia y Bruno llegan pronto a su primera clase de inglés en Londres. Se sientan juntos y empiezan a hablar.
+0: Hi! Is this the English class? || ¡Hola! ¿Es esta la clase de inglés?
+1: Yes, I think so. Room twelve, seven o'clock. But the teacher isn't here. || Sí, creo que sí. Aula doce, a las siete. Pero el profesor no está.
+0: Oh, good, I'm not late! Is this chair free? || ¡Ah, bien, no llego tarde! ¿Está libre esta silla?
+1: Yes, of course. Sit down. I'm Bruno. || Sí, claro. Siéntate. Soy Bruno.
+0: Nice to meet you, Bruno. My name's Kasia, with a K. || Encantada, Bruno. Me llamo Kasia, con ka.
+1: Nice to meet you too. Where are you from, Kasia? || Igualmente. ¿De dónde eres, Kasia?
+0: I'm from Poland, from a small town near Krakow. And you? || Soy de Polonia, de un pueblo cerca de Cracovia. ¿Y tú?
+1: I'm Portuguese. I'm from Porto. || Soy portugués. Soy de Oporto.
+0: Oh, I love Porto! The food, the river, the sun. So why are you here, in the rain? || ¡Ay, me encanta Oporto! La comida, el río, el sol. ¿Y por qué estás aquí, con esta lluvia?
+1: Good question! Well, my girlfriend's English, and her parents don't speak Portuguese. We have lunch at their house every Sunday. || ¡Buena pregunta! Bueno, mi novia es inglesa y sus padres no hablan portugués. Comemos en su casa todos los domingos.
+0: Ah, so the class is for her parents! || ¡Ah, o sea que la clase es por sus padres!
+1: Right! Her dad's very nice, but I never understand him. He speaks very fast. I just smile and say yes. || ¡Eso es! Su padre es muy majo, pero nunca lo entiendo. Habla muy deprisa. Yo sonrío y digo que sí.
+0: Oh no, that's dangerous! || ¡Ay, no, eso es peligroso!
+1: It is! Now I've got a ticket for a cricket match. Five days, Kasia. Five days! || ¡Ya lo creo! Ahora tengo una entrada para un partido de críquet. Cinco días, Kasia. ¡Cinco días!
+0: Ha! That's a very long match. And do you like cricket? || ¡Ja! Es un partido larguísimo. ¿Y te gusta el críquet?
+1: I don't know! I don't understand it. And you? What do you do? || ¡No lo sé! No lo entiendo. ¿Y tú? ¿A qué te dedicas?
+0: I'm a baker. I work in a bakery in Camden, so I get up at four in the morning. || Soy panadera. Trabajo en una panadería de Camden, así que me levanto a las cuatro de la mañana.
+1: Four? Are you OK? || ¿A las cuatro? ¿Y estás bien?
+0: I'm tired all the time! On Sundays I sleep until eleven. But I like my job, and there's always free bread. || ¡Estoy siempre cansada! Los domingos duermo hasta las once. Pero me gusta mi trabajo, y siempre hay pan gratis.
+1: Free bread? Kasia, we're friends now. || ¿Pan gratis? Kasia, ya somos amigos.
+0: OK, no problem! I can bring some on Thursday. What's your favourite? || ¡Vale, sin problema! Puedo traer el jueves. ¿Cuál es tu favorito?
+1: Anything with chocolate. Oh, look, there's a woman with a lot of books. || Cualquiera que lleve chocolate. Anda, mira, hay una mujer con un montón de libros.
+0: That's our teacher, I think. She looks nice. || Es nuestra profesora, creo. Parece maja.
+1: Yes. But that's a very big grammar book. || Sí. Pero ese libro de gramática es muy gordo.
+0: Don't worry. Just smile and say yes! || Tú tranquilo. ¡Sonríe y di que sí!
+ideas:
+- Di cómo te llamas, de dónde eres y dónde vives: *I'm from… but I live in…*
+- Cuenta en qué trabajas o qué estudias, sin olvidarte del artículo: *I'm a baker*, *I'm a student*.
+- Explica por qué estudias inglés: *for work*, *for my holidays*, *because my girlfriend is English*.
+- Di qué te gusta y qué no te gusta de una clase: *I like speaking*, *I don't like tests*.
+- Piensa en algo que no entiendes en inglés y di qué haces: *I smile and say yes*.
+phrases:
+Is this chair free? = ¿Está libre esta silla?
+Nice to meet you too. = Igualmente.
+What do you do? = ¿A qué te dedicas?
+I think so. = Creo que sí.
+I never understand him. = Nunca lo entiendo.
+I'm tired all the time. = Estoy siempre cansado.
+What's your favourite? = ¿Cuál es tu favorito?
+She looks nice. = Parece maja.
+questions:
+Where are you from? || I'm from Spain, from a town near Madrid. It's not very big, but it's nice. My parents live there too. || Soy de España, de una ciudad cerca de Madrid. No es muy grande, pero está bien. Mis padres también viven allí.
+What do you do? || I'm a student. I study in Madrid and I go to class by train. In the evening I work in a café. || Soy estudiante. Estudio en Madrid y voy a clase en tren. Por la tarde trabajo en una cafetería.
+Why do you study English? || I need English for my job, and I love British music. I also want to visit London. || Necesito el inglés para el trabajo y me encanta la música británica. También quiero visitar Londres.
+What are your friends like? || My best friend is Carla. She's very funny and she's always late. We're neighbours, so I see her every day. || Mi mejor amiga es Carla. Es muy graciosa y siempre llega tarde. Somos vecinos, así que la veo todos los días.
+inter: Es el primer día de clase. Uno llega y pregunta si la silla está libre; el otro ya está sentado. Presentaos, preguntad de dónde es el otro, a qué se dedica y por qué estudia inglés. Buscad una cosa que tengáis en común.
+
+@@ podcast myday | A1 | A normal day | Un día normal | Llamada | Zoe/bf_isabella, Harry/bm_george
+scene: Zoe es enfermera y trabaja por las noches. Su hermano Harry trabaja desde casa y la llama a las cuatro de la tarde.
+0: Hello? || ¿Diga?
+1: Hi, Zoe! It's Harry. Are you busy? || ¡Hola, Zoe! Soy Harry. ¿Estás ocupada?
+0: Harry, it's four o'clock. I'm in bed. || Harry, son las cuatro. Estoy en la cama.
+1: In bed? In the afternoon? Are you ill? || ¿En la cama? ¿Por la tarde? ¿Estás mala?
+0: No, I'm a nurse! I work at night, remember? || No, ¡soy enfermera! Trabajo de noche, ¿te acuerdas?
+1: Oh, sorry! I always forget. I'm a terrible brother. So what time do you get up? || ¡Ay, perdona! Siempre se me olvida. Soy un hermano horrible. ¿Y a qué hora te levantas?
+0: At five. I have a shower, I get dressed, and then I have breakfast. || A las cinco. Me ducho, me visto y luego desayuno.
+1: Breakfast at five in the afternoon? What do you have? || ¿Desayunas a las cinco de la tarde? ¿Y qué tomas?
+0: Toast and a big coffee. My flatmate has her dinner, and I have my breakfast. It's funny. || Una tostada y un café grande. Mi compañera de piso cena y yo desayuno. Tiene gracia.
+1: And when do you start work? || ¿Y cuándo entras a trabajar?
+0: At eight. I walk to the hospital, because it's only ten minutes from here. || A las ocho. Voy andando al hospital, porque está a solo diez minutos de aquí.
+1: Do you like it? || ¿Te gusta?
+0: Yes, I do. The nights are long, but it's usually quiet, and the people are lovely. We drink a lot of tea! || Sí. Las noches son largas, pero suelen ser tranquilas, y la gente es encantadora. ¡Bebemos muchísimo té!
+1: And what time do you finish? || ¿Y a qué hora terminas?
+0: At eight in the morning. I'm home by half past, and I go to bed at nine. I've got very dark curtains! And what about you? || A las ocho de la mañana. A y media estoy en casa y me acuesto a las nueve. ¡Tengo unas cortinas muy oscuras! ¿Y tú qué?
+1: Well, I work from home, so my life is very easy. I get up at five to nine. || Bueno, yo trabajo desde casa, así que mi vida es muy fácil. Me levanto a las nueve menos cinco.
+0: And what time do you start work? || ¿Y a qué hora empiezas a trabajar?
+1: At nine. || A las nueve.
+0: Harry! Five minutes? Do you have a shower? || ¡Harry! ¿Cinco minutos? ¿Te duchas?
+1: Sometimes! I put on a nice shirt for the video calls. But I never wear trousers. || ¡A veces! Me pongo una camisa buena para las videollamadas. Pero nunca llevo pantalones.
+0: Oh, Harry. That's terrible! || Ay, Harry. ¡Qué horror!
+1: No, it's fine. They only see my head. Nobody knows! || No pasa nada. Solo me ven la cabeza. ¡Nadie lo sabe!
+0: Well, now I know. So, why are you on the phone? || Pues ahora lo sé yo. Bueno, ¿y por qué me llamas?
+1: Ah, yes. Do you want to have lunch on Sunday? At one o'clock? || Ah, sí. ¿Quieres que comamos juntos el domingo? ¿A la una?
+0: Lunch at one? Harry, that's the middle of the night! || ¿Comer a la una? ¡Harry, eso para mí es plena madrugada!
+1: OK, OK. Breakfast at six, then. And don't worry, I've got clean trousers! || Vale, vale. Pues un desayuno a las seis. Y tranquila, ¡que tengo pantalones limpios!
+ideas:
+- Cuenta tu mañana en orden con horas: *I get up at…*, *then I have breakfast*, *I leave home at…*
+- Di qué haces siempre, a veces y nunca: *always*, *sometimes*, *never*, delante del verbo.
+- Compara los horarios de España y de Inglaterra: *In Spain we have dinner at…*
+- Habla de alguien de tu familia y su rutina, con cuidado con la *-s*: *My mum starts work at…*
+- Describe tu domingo ideal: *I don't get up early*, *I have lunch with…*
+phrases:
+Are you busy? = ¿Estás ocupada?
+I always forget. = Siempre se me olvida.
+What time do you get up? = ¿A qué hora te levantas?
+I work from home. = Trabajo desde casa.
+And what about you? = ¿Y tú qué?
+It's only ten minutes from here. = Está a solo diez minutos de aquí.
+Nobody knows! = ¡Nadie lo sabe!
+That's the middle of the night! = ¡Eso es plena madrugada!
+questions:
+What time do you get up? || I usually get up at half past seven. I have a shower and a quick coffee, and I leave home at eight. At the weekend I get up at ten. || Normalmente me levanto a las siete y media. Me ducho, me tomo un café rápido y salgo de casa a las ocho. El fin de semana me levanto a las diez.
+How do you get to work or class? || I go by train. It takes forty minutes, so I listen to music or read. Sometimes I sleep! || Voy en tren. Tarda cuarenta minutos, así que escucho música o leo. ¡A veces me duermo!
+What do you do in the evening? || I have dinner at half past nine, and then I watch a series. I never go to bed before midnight. || Ceno a las nueve y media y luego veo una serie. Nunca me acuesto antes de medianoche.
+Do you like your routine? || Yes, but I don't like mornings. My favourite part of the day is after dinner, because it's quiet. || Sí, pero no me gustan las mañanas. Mi momento favorito del día es después de cenar, porque hay tranquilidad.
+inter: Uno trabaja de noche y el otro de día. Hablad por teléfono, comparad vuestros horarios (levantarse, comer, trabajar, dormir) y buscad un momento de la semana en el que los dos podáis quedar. No es fácil.

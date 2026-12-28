@@ -1,0 +1,700 @@
+the | art | el, la, los, las | The kettle is on the left. | El hervidor está a la izquierda.
+be | v | ser / estar | I want to be a nurse one day. | Quiero ser enfermera algún día.
+a | art | un, una | There's a bakery next to the station. | Hay una panadería al lado de la estación.
+to | prep | a, hacia / para (+ infinitivo) | We're going to Cardiff by train. | Vamos a Cardiff en tren.
+and | conj | y, e | I'd like fish and chips, please. | Quiero pescado con patatas fritas, por favor.
+of | prep | de (parte, contenido) | Would you like a glass of water? | ¿Quieres un vaso de agua?
+in | prep | en, dentro de | The milk is in the fridge. | La leche está en la nevera.
+I | pron | yo | Megan and I share a flat. | Megan y yo compartimos piso.
+that | det | ese, esa, eso / que | Is that your umbrella? | ¿Es ese tu paraguas?
+for | prep | para / durante, por | This parcel is for Mrs Patel. | Este paquete es para la señora Patel.
+have | v | tener / haber (auxiliar) | We have two cats and a rabbit. | Tenemos dos gatos y un conejo.
+you | pron | tú, vosotros, usted / te, os | Are you ready, Tom? | ¿Estás listo, Tom?
+it | pron | ello, eso / lo, la (cosas) | I like this jacket, but it's too small. | Me gusta esta chaqueta, pero es demasiado pequeña.
+on | prep | en, sobre, encima de | Your keys are on the table. | Tus llaves están en la mesa.
+this | det | este, esta, esto | This soup is delicious. | Esta sopa está riquísima.
+with | prep | con | I live with my sister in Leeds. | Vivo con mi hermana en Leeds.
+at | prep | en (un punto) / a (una hora) | Let's meet at the bus stop. | Quedamos en la parada del autobús.
+he | pron | él (sujeto) | He works in a chemist's in Derby. | Trabaja en una farmacia de Derby.
+not | adv | no (para negar un verbo) | I'm not hungry yet. | Todavía no tengo hambre.
+by | prep | por, en (medio) / junto a | Do you go to work by bus? | ¿Vas al trabajo en autobús?
+but | conj | pero | The room is small but very bright. | La habitación es pequeña pero muy luminosa.
+from | prep | de, desde (origen) | Olivia is from a village near Bath. | Olivia es de un pueblo cerca de Bath.
+my | det | mi, mis | My train leaves at ten past six. | Mi tren sale a las seis y diez.
+do | v | hacer (tareas) / auxiliar en preguntas | I'll do the washing-up after dinner. | Yo friego los platos después de cenar.
+or | conj | o, u | Would you like tea or coffee? | ¿Quieres té o café?
+we | pron | nosotros, nosotras | We usually have lunch at one. | Solemos comer a la una.
+your | det | tu, tus / vuestro, su | Don't forget your scarf. | No te olvides la bufanda.
+all | det | todo, toda, todos (en conjunto) | All the shops are closed today. | Todas las tiendas están cerradas hoy.
+so | conj | así que / tan (+ adjetivo) | It was raining, so we stayed in. | Estaba lloviendo, así que nos quedamos en casa.
+get | v | conseguir, recibir / llegar, ponerse | Where can I get a sandwich round here? | ¿Dónde puedo conseguir un sándwich por aquí?
+his | det | su, sus (de él) | Jack can't find his glasses. | Jack no encuentra sus gafas.
+they | pron | ellos, ellas | They moved to Norwich last spring. | Se mudaron a Norwich la primavera pasada.
+one | num | uno, una | Only one ticket left! | ¡Solo queda una entrada!
+me | pron | me, a mí | Can you pass me the salt? | ¿Me pasas la sal?
+if | conj | si (condición) | Call me if you miss the bus. | Llámame si pierdes el autobús.
+can | v | poder, saber (hacer algo) | My daughter can swim very well. | Mi hija sabe nadar muy bien.
+will | v | auxiliar de futuro (-ré, -rá) | It will be sunny on Sunday. | El domingo hará sol.
+like | v | gustar / como (parecido a) | Do you like spicy food? | ¿Te gusta la comida picante?
+just | adv | solo / acabar de | I've just finished my homework. | Acabo de terminar los deberes.
+make | v | hacer (crear, preparar) | Shall I make a cup of tea? | ¿Hago un té?
+go | v | ir, irse | We go to the coast every August. | Vamos a la costa todos los agostos.
+about | prep | sobre, acerca de / alrededor de | It's a book about birds. | Es un libro sobre pájaros.
+up | adv | arriba, hacia arriba | Look up! There's a squirrel. | ¡Mira arriba! Hay una ardilla.
+out | adv | fuera, hacia fuera | She's out, but she'll be back at five. | Está fuera, pero volverá a las cinco.
+what | pron | qué / lo que | What did you have for lunch? | ¿Qué has comido hoy?
+good | adj | bueno, buena | That's a good idea, Priya. | Es una buena idea, Priya.
+when | adv | cuándo / cuando | When does the museum open? | ¿Cuándo abre el museo?
+say | v | decir (algo) | How do you say this in English? | ¿Cómo se dice esto en inglés?
+time | s | tiempo / hora, vez | What time is it? | ¿Qué hora es?
+more | det | más | Could I have some more gravy? | ¿Me pones un poco más de salsa?
+no | int | no (respuesta) / ningún, ninguna | No, thanks, I'm full. | No, gracias, estoy lleno.
+who | pron | quién / que (personas) | Who left the window open? | ¿Quién ha dejado la ventana abierta?
+their | det | su, sus (de ellos, de ellas) | The twins love their new bikes. | A los gemelos les encantan sus bicis nuevas.
+there | adv | allí, ahí / haber (there is) | Put the boxes over there. | Pon las cajas allí.
+her | det | su, sus (de ella) / la, a ella | Lucy is walking her dog. | Lucy está paseando a su perro.
+which | pron | cuál, qué / que, el cual | Which platform is it, please? | ¿Qué andén es, por favor?
+would | v | condicional (-ría) | I would love a hot chocolate. | Me encantaría un chocolate caliente.
+know | v | saber / conocer | Do you know Ben's address? | ¿Sabes la dirección de Ben?
+year | s | año | We got married three years ago. | Nos casamos hace tres años.
+she | pron | ella (sujeto) | She plays the cello in an orchestra. | Toca el violonchelo en una orquesta.
+people | s | gente, personas | There were a lot of people at the market. | Había mucha gente en el mercado.
+new | adj | nuevo, nueva | How's your new job going? | ¿Qué tal te va en el trabajo nuevo?
+take | v | coger, tomar / llevar, tardar | Take an umbrella, it's going to rain. | Coge un paraguas, que va a llover.
+how | adv | cómo | How do you make this cake? | ¿Cómo se hace esta tarta?
+see | v | ver | I can see the sea from here! | ¡Veo el mar desde aquí!
+other | det | otro, otra, otros (los demás) | The other sock is under the bed. | El otro calcetín está debajo de la cama.
+some | det | algo de, un poco de / algunos | We need some eggs and some flour. | Necesitamos unos huevos y un poco de harina.
+also | adv | también, además (más formal) | He speaks French and also a bit of Greek. | Habla francés y también un poco de griego.
+them | pron | los, las, les / ellos (objeto) | These biscuits are great. Try them! | Estas galletas están buenísimas. ¡Pruébalas!
+work | v | trabajar / funcionar | My brother works at the hospital. | Mi hermano trabaja en el hospital.
+want | v | querer (algo) | Do you want sugar in your tea? | ¿Quieres azúcar en el té?
+now | adv | ahora, ya | The shower is free now. | La ducha ya está libre.
+think | v | pensar / creer, opinar | I think we should book a table. | Creo que deberíamos reservar mesa.
+come | v | venir | Are you coming to the barbecue? | ¿Vienes a la barbacoa?
+its | det | su, sus (de una cosa o animal) | The dog is wagging its tail. | El perro está moviendo la cola.
+our | det | nuestro, nuestra, nuestros | Our neighbours are very friendly. | Nuestros vecinos son muy simpáticos.
+look | v | mirar / parecer, tener aspecto | Look at that rainbow! | ¡Mira ese arcoíris!
+than | conj | que, de (en comparaciones) | The tube is faster than the bus. | El metro es más rápido que el autobús.
+need | v | necesitar / hacer falta | I need a new pair of boots. | Necesito unas botas nuevas.
+only | adv | solo, solamente / único | It's only five minutes from here. | Está a solo cinco minutos de aquí.
+day | s | día | What a lovely day! | ¡Qué día tan bonito!
+after | prep | después de, tras | Shall we go for a walk after lunch? | ¿Damos un paseo después de comer?
+him | pron | lo, le, a él | I called him but he didn't answer. | Lo llamé, pero no contestó.
+into | prep | en, adentro de (movimiento) | She put the letter into the envelope. | Metió la carta en el sobre.
+two | num | dos | Two returns to Oxford, please. | Dos billetes de ida y vuelta a Oxford, por favor.
+over | prep | por encima de / más de | The cat jumped over the fence. | El gato saltó por encima de la valla.
+give | v | dar / regalar | Give me a minute, please. | Dame un minuto, por favor.
+any | det | algún, alguna / cualquier | Have you got any stamps? | ¿Tienes algún sello?
+then | adv | entonces / luego, después | Turn left, then go straight on. | Gira a la izquierda y luego sigue recto.
+could | v | podía, pudo / podría | Could you speak more slowly, please? | ¿Podría hablar más despacio, por favor?
+back | adv | de vuelta, atrás / espalda (s) | I'll be back in ten minutes. | Vuelvo en diez minutos.
+way | s | camino / manera, forma | Is this the way to the castle? | ¿Es este el camino al castillo?
+us | pron | nos, a nosotros | Grandad told us a funny story. | El abuelo nos contó una historia divertida.
+thing | s | cosa | What's that thing on the roof? | ¿Qué es esa cosa del tejado?
+because | conj | porque | I'm tired because I got up at five. | Estoy cansada porque me levanté a las cinco.
+right | adj | correcto / derecho, derecha | You're right, it's on Tuesday. | Tienes razón, es el martes.
+use | v | usar, utilizar | Can I use your phone charger? | ¿Puedo usar tu cargador del móvil?
+state | s | estado (situación o territorio) | The kitchen is in a terrible state. | La cocina está en un estado lamentable.
+most | det | la mayoría de / el más, la más | Most children like ice cream. | A la mayoría de los niños les gusta el helado.
+much | det | mucho, mucha (no contable) | There isn't much milk left. | No queda mucha leche.
+very | adv | muy | The tea is very hot, be careful. | El té está muy caliente, ten cuidado.
+where | adv | dónde / donde | Where are the toilets, please? | ¿Dónde están los servicios, por favor?
+man | s | hombre | The man in the blue coat is my uncle. | El hombre del abrigo azul es mi tío.
+even | adv | incluso, hasta / ni siquiera | Even my gran has a mobile now. | Hasta mi abuela tiene móvil ya.
+should | v | debería, deberías… (consejo) | You should see a dentist. | Deberías ir al dentista.
+may | v | puede que / poder (permiso formal) | May I sit here? | ¿Puedo sentarme aquí?
+here | adv | aquí | Can you sign here, please? | ¿Puede firmar aquí, por favor?
+really | adv | de verdad, realmente / muy | I'm really sorry I'm late. | Siento mucho llegar tarde.
+life | s | vida | Life in the village is very quiet. | La vida en el pueblo es muy tranquila.
+being | v | siendo / ser, estar (forma -ing) | I love being near the sea. | Me encanta estar cerca del mar.
+great | adj | genial, estupendo / gran | We had a great time in Wales. | Lo pasamos genial en Gales.
+too | adv | demasiado / también (al final) | This bag is too heavy. | Esta bolsa pesa demasiado.
+call | v | llamar | I'll call the plumber this afternoon. | Llamaré al fontanero esta tarde.
+play | v | jugar / tocar (un instrumento) | The children are playing in the garden. | Los niños están jugando en el jardín.
+show | v | mostrar, enseñar / espectáculo (s) | Show me your holiday photos. | Enséñame las fotos de las vacaciones.
+before | prep | antes de | Wash your hands before dinner. | Lávate las manos antes de cenar.
+off | adv | apagado / fuera, quitado | Is the oven off? | ¿Está apagado el horno?
+why | adv | por qué | Why are you laughing? | ¿Por qué te ríes?
+love | v | querer, amar / encantar | I love walking in the rain. | Me encanta caminar bajo la lluvia.
+still | adv | todavía, aún (sigue pasando) | Are you still in bed? | ¿Todavía estás en la cama?
+many | det | muchos, muchas (contable) | How many cousins have you got? | ¿Cuántos primos tienes?
+never | adv | nunca, jamás | I've never been to Scotland. | Nunca he estado en Escocia.
+long | adj | largo, larga | It was a long journey to Inverness. | Fue un viaje largo hasta Inverness.
+game | s | juego / partido | Shall we play a board game? | ¿Jugamos a un juego de mesa?
+world | s | mundo | She wants to travel round the world. | Quiere viajar por todo el mundo.
+start | v | empezar / poner en marcha | The film starts at half past eight. | La película empieza a las ocho y media.
+try | v | intentar / probar | Try the lemon cake, it's lovely. | Prueba la tarta de limón, está muy rica.
+high | adj | alto, elevado (cosas, precios) | The shelf is too high for me. | La estantería está demasiado alta para mí.
+down | adv | abajo, hacia abajo | Come down, breakfast is ready! | ¡Baja, el desayuno está listo!
+last | adj | último / pasado | We missed the last train. | Perdimos el último tren.
+help | v | ayudar | Can you help me with these bags? | ¿Me ayudas con estas bolsas?
+through | prep | a través de, por | We walked through the woods. | Caminamos por el bosque.
+while | conj | mientras / rato (s) | I read while the baby sleeps. | Leo mientras el bebé duerme.
+part | s | parte | The best part was the music. | La mejor parte fue la música.
+place | s | lugar, sitio | This is a nice place for a picnic. | Este es un buen sitio para un pícnic.
+home | s | casa, hogar (donde vives) | I'm tired, let's go home. | Estoy cansado, vámonos a casa.
+best | adj | el mejor, la mejor | Harry is my best friend. | Harry es mi mejor amigo.
+such | det | tan, tal (such a + sustantivo) | It's such a pretty garden! | ¡Es un jardín tan bonito!
+find | v | encontrar | I can't find my left glove. | No encuentro mi guante izquierdo.
+old | adj | viejo, antiguo / mayor | They live in an old farmhouse. | Viven en una casa de campo antigua.
+keep | v | guardar, quedarse / seguir (+ -ing) | Keep the receipt, just in case. | Guarda el recibo, por si acaso.
+end | s | final, fin | The bank is at the end of the road. | El banco está al final de la calle.
+change | v | cambiar / cambio (s) | You need to change at Crewe. | Tienes que hacer transbordo en Crewe.
+something | pron | algo | There's something in my shoe. | Tengo algo en el zapato.
+same | adj | mismo, igual | We were born on the same day. | Nacimos el mismo día.
+used | adj | usado / solía (used to) | He bought a used car from a neighbour. | Le compró un coche usado a un vecino.
+school | s | colegio, escuela | The children walk to school together. | Los niños van juntos andando al colegio.
+house | s | casa (edificio) | Their house has a red door. | Su casa tiene la puerta roja.
+own | adj | propio, propia | She has her own flower shop. | Tiene su propia floristería.
+run | v | correr / dirigir, llevar | I run by the river every morning. | Corro junto al río todas las mañanas.
+both | det | ambos, los dos | Both my parents are teachers. | Mis padres son los dos profesores.
+every | det | cada, todos los (uno por uno) | We eat fish every Friday. | Comemos pescado todos los viernes.
+big | adj | grande | That's a big suitcase for one night! | ¡Menuda maleta más grande para una noche!
+three | num | tres | The hotel has three floors. | El hotel tiene tres plantas.
+woman | s | mujer | The woman next door grows tomatoes. | La mujer de al lado cultiva tomates.
+around | prep | alrededor de, por | We sat around the fire and sang. | Nos sentamos alrededor del fuego y cantamos.
+between | prep | entre (dos) | The café is between the bank and the church. | La cafetería está entre el banco y la iglesia.
+name | s | nombre | What's your cat's name? | ¿Cómo se llama tu gato?
+always | adv | siempre | Dad always burns the toast. | Papá siempre quema las tostadas.
+better | adj | mejor (que otro) | My cold is better today, thanks. | Hoy estoy mejor del resfriado, gracias.
+thank | v | dar las gracias, agradecer | I must thank Emma for the flowers. | Tengo que darle las gracias a Emma por las flores.
+put | v | poner, meter | Put your coat on, it's freezing. | Ponte el abrigo, que hace un frío que pela.
+little | adj | pequeño / poco (a little: un poco) | They have a little cottage in Cornwall. | Tienen una casita en Cornualles.
+since | prep | desde (un momento) / ya que | I've lived here since March. | Vivo aquí desde marzo.
+point | s | punto / sentido, idea clave | That's a good point, Daniel. | Buen punto, Daniel.
+team | s | equipo (de personas) | Our team plays on Sunday mornings. | Nuestro equipo juega los domingos por la mañana.
+another | det | otro más, otra más | Would you like another biscuit? | ¿Quieres otra galleta?
+does | v | hace / auxiliar con he, she, it | Does this bus go to the beach? | ¿Este autobús va a la playa?
+yes | int | sí | Yes, we're open until nine. | Sí, abrimos hasta las nueve.
+company | s | empresa / compañía | She works for a small paper company. | Trabaja en una pequeña empresa de papel.
+win | v | ganar (un partido, un premio) | Did you win the pub quiz? | ¿Ganasteis el concurso del pub?
+feel | v | sentir, sentirse | I feel much better after that nap. | Me siento mucho mejor después de esa siesta.
+family | s | familia | My family comes from Swansea. | Mi familia es de Swansea.
+talk | v | hablar, charlar | We talked for hours on the phone. | Hablamos durante horas por teléfono.
+ask | v | preguntar / pedir | Ask the driver where to get off. | Pregúntale al conductor dónde hay que bajarse.
+under | prep | debajo de, bajo | Your slippers are under the sofa. | Tus zapatillas están debajo del sofá.
+during | prep | durante (+ sustantivo) | Please don't talk during the concert. | Por favor, no habléis durante el concierto.
+become | v | convertirse en, hacerse | Sam wants to become a vet. | Sam quiere hacerse veterinario.
+found | v | encontré, encontró… (pasado de find) | I found a pound coin in the street. | Encontré una moneda de una libra en la calle.
+week | s | semana | I go to the gym twice a week. | Voy al gimnasio dos veces por semana.
+service | s | servicio | The service in this café is excellent. | El servicio de esta cafetería es excelente.
+number | s | número | What's your room number? | ¿Cuál es tu número de habitación?
+guy | s | tío, tipo (informal) | Who's that guy with the beard? | ¿Quién es ese tío de la barba?
+group | s | grupo | A group of tourists got off the bus. | Un grupo de turistas se bajó del autobús.
+friend | s | amigo, amiga | I'm having dinner with a friend tonight. | Esta noche ceno con una amiga.
+again | adv | otra vez, de nuevo | Can you say that again, please? | ¿Puedes repetirlo, por favor?
+next | adj | próximo, siguiente | We get off at the next stop. | Nos bajamos en la próxima parada.
+mean | v | significar / querer decir | What does this sign mean? | ¿Qué significa este cartel?
+child | s | niño, niña / hijo, hija | Every child gets a balloon. | Cada niño recibe un globo.
+each | det | cada, cada uno | The tickets cost ten pounds each. | Las entradas cuestan diez libras cada una.
+without | prep | sin | I can't read this without my glasses. | No puedo leer esto sin las gafas.
+open | v | abrir / abierto (adj) | Could you open the window a little? | ¿Podrías abrir un poco la ventana?
+lot | s | montón, mucho (a lot of) | We've got a lot of apples this year. | Este año tenemos un montón de manzanas.
+tell | v | decir (a alguien) / contar | Tell me about your weekend. | Cuéntame qué tal el fin de semana.
+system | s | sistema | The heating system is very old. | El sistema de calefacción es muy antiguo.
+against | prep | contra, en contra de | He left his bike against the wall. | Dejó la bici apoyada contra la pared.
+must | v | deber, tener que (obligación) | You must wear a helmet here. | Aquí hay que llevar casco.
+city | s | ciudad (grande) | York is a beautiful old city. | York es una ciudad antigua preciosa.
+move | v | mover, moverse / mudarse | We're moving to a bigger flat in May. | En mayo nos mudamos a un piso más grande.
+sure | adj | seguro (convencido) / claro | Are you sure this is the right road? | ¿Seguro que esta es la carretera correcta?
+happen | v | pasar, ocurrir | What happened to your knee? | ¿Qué te ha pasado en la rodilla?
+case | s | caso / funda, estuche | In that case, let's go tomorrow. | En ese caso, vamos mañana.
+support | v | apoyar / ser de (un equipo) | Which team do you support? | ¿De qué equipo eres?
+let | v | dejar, permitir (let me go) | Let me carry that for you. | Déjame que te lleve eso.
+pay | v | pagar | Can I pay by card? | ¿Puedo pagar con tarjeta?
+ever | adv | alguna vez / nunca | Have you ever tried haggis? | ¿Has probado alguna vez el haggis?
+might | v | puede que, quizá (menos seguro) | It might snow tonight. | Puede que nieve esta noche.
+please | int | por favor | A table for two, please. | Una mesa para dos, por favor.
+base | s | base | The base of the lamp is broken. | La base de la lámpara está rota.
+hold | v | sujetar, tener en la mano | Can you hold my ice cream for a second? | ¿Me sujetas el helado un segundo?
+thought | v | pensé, creía… (pasado de think) | I thought today was Thursday. | Creía que hoy era jueves.
+stop | v | parar, dejar de / parada (s) | Does this train stop at Reading? | ¿Este tren para en Reading?
+turn | v | girar / turno (s) | Turn right at the traffic lights. | Gira a la derecha en el semáforo.
+set | v | poner, fijar / juego, conjunto (s) | I set the alarm for seven o'clock. | Puse el despertador a las siete.
+live | v | vivir | Where do your grandparents live? | ¿Dónde viven tus abuelos?
+money | s | dinero | I left my money at home. | Me he dejado el dinero en casa.
+country | s | país / campo | Portugal is a small country. | Portugal es un país pequeño.
+night | s | noche | The baby cried all night. | El bebé lloró toda la noche.
+head | s | cabeza | Mind your head, the door is low. | Cuidado con la cabeza, la puerta es baja.
+free | adj | libre / gratis | Entry is free on Sundays. | La entrada es gratis los domingos.
+post | s | correo / publicación (en redes) | Is there any post for me? | ¿Hay correo para mí?
+area | s | zona, área | It's a quiet area with lots of trees. | Es una zona tranquila con muchos árboles.
+book | s | libro / reservar (v) | I'm reading a book about gardens. | Estoy leyendo un libro sobre jardines.
+hand | s | mano | Put your hand up if you know. | Levanta la mano si lo sabes.
+order | v | pedir (en un bar) / orden (s) | Are you ready to order? | ¿Ya saben qué van a pedir?
+someone | pron | alguien | Someone is knocking at the door. | Alguien está llamando a la puerta.
+plan | s | plan / planear (v) | What's the plan for Saturday? | ¿Cuál es el plan para el sábado?
+report | s | informe / informar (v) | I have to finish a report today. | Hoy tengo que terminar un informe.
+bring | v | traer | Bring a jumper, it gets cold later. | Trae un jersey, que luego refresca.
+hear | v | oír | Can you hear the owl? | ¿Oyes el búho?
+believe | v | creer | I can't believe it's already Friday. | No me puedo creer que ya sea viernes.
+few | det | pocos / unos pocos (a few) | I need a few things from the shop. | Necesito unas cuantas cosas de la tienda.
+line | s | línea / cola, fila | Draw a line under the title. | Traza una línea debajo del título.
+away | adv | lejos, fuera / a (distancia) | The station is two miles away. | La estación está a dos millas.
+left | adj | izquierdo / que queda (be left) | I write with my left hand. | Escribo con la mano izquierda.
+care | v | importar / cuidado (s) | He cares about his garden. | Le importa mucho su jardín.
+close | v | cerrar / cercano (adj) | Close the gate or the sheep will get out. | Cierra la verja o se escaparán las ovejas.
+job | s | trabajo, empleo (un puesto) | Anna has a new job in Bristol. | Anna tiene un trabajo nuevo en Bristol.
+business | s | negocio, negocios | They run a small family business. | Llevan un pequeño negocio familiar.
+until | prep | hasta (un momento) | The library is open until eight. | La biblioteca está abierta hasta las ocho.
+problem | s | problema | There's a problem with the lift. | Hay un problema con el ascensor.
+hour | s | hora (sesenta minutos) | The flight takes about an hour. | El vuelo dura más o menos una hora.
+month | s | mes | We pay the rent every month. | Pagamos el alquiler todos los meses.
+government | s | gobierno | She has a government job in Edinburgh. | Trabaja para el gobierno en Edimburgo.
+power | s | poder / energía, luz (eléctrica) | The storm cut the power for an hour. | La tormenta nos dejó sin luz una hora.
+real | adj | real, verdadero | Are those flowers real? | ¿Esas flores son de verdad?
+small | adj | pequeño (de tamaño) | Have you got this in a small size? | ¿Tienen esto en una talla pequeña?
+god | s | dios | Neptune was the Roman god of the sea. | Neptuno era el dios romano del mar.
+top | s | parte de arriba, cima | We had a snack at the top of the hill. | Tomamos algo en lo alto de la colina.
+large | adj | grande (tamaño, talla) | A large white coffee, please. | Un café con leche grande, por favor.
+watch | v | ver, mirar (con atención) / reloj (s) | We're watching a film tonight. | Esta noche vamos a ver una película.
+different | adj | diferente, distinto | My brothers are very different. | Mis hermanos son muy diferentes.
+hard | adj | difícil / duro | The maths exam was really hard. | El examen de mates fue dificilísimo.
+girl | s | niña, chica | The little girl lost her teddy. | La niña pequeña perdió su osito.
+kill | v | matar | The frost killed my tomato plants. | La helada mató mis tomateras.
+party | s | fiesta / partido (político) | Are you coming to Rosie's party? | ¿Vienes a la fiesta de Rosie?
+question | s | pregunta / cuestión | Does anyone have a question? | ¿Alguien tiene alguna pregunta?
+face | s | cara / afrontar (v) | There's chocolate on your face. | Tienes chocolate en la cara.
+person | s | persona | She's the kindest person I know. | Es la persona más amable que conozco.
+break | v | romper / descanso (s) | Be careful or you'll break the vase. | Ten cuidado o romperás el jarrón.
+done | v | hecho, terminado (participio de do) | Have you done the shopping? | ¿Has hecho la compra?
+however | adv | sin embargo | It's a small flat. However, it's very cosy. | Es un piso pequeño. Sin embargo, es muy acogedor.
+issue | s | problema, asunto / número (revista) | There's an issue with your booking. | Hay un problema con su reserva.
+side | s | lado | We live on the other side of the park. | Vivimos al otro lado del parque.
+early | adv | temprano, pronto | I have to get up early tomorrow. | Mañana tengo que madrugar.
+cause | v | causar / causa (s) | The snow caused long delays. | La nieve causó grandes retrasos.
+member | s | miembro, socio | Are you a member of the library? | ¿Eres socio de la biblioteca?
+result | s | resultado | I'm waiting for my exam results. | Estoy esperando los resultados del examen.
+public | adj | público | Is there any public transport here? | ¿Hay transporte público aquí?
+story | s | historia, cuento | Read me a story, Mum! | ¡Léeme un cuento, mamá!
+hope | v | esperar (tener esperanza) | I hope you feel better soon. | Espero que te mejores pronto.
+law | s | ley / derecho (carrera) | My cousin is studying law in Durham. | Mi prima estudia Derecho en Durham.
+read | v | leer | Grandpa reads the paper after breakfast. | El abuelo lee el periódico después de desayunar.
+write | v | escribir | Write your name at the top. | Escribe tu nombre arriba.
+provide | v | proporcionar, dar | The hotel provides clean towels. | El hotel proporciona toallas limpias.
+include | v | incluir | Does the price include breakfast? | ¿El precio incluye el desayuno?
+seem | v | parecer (dar la impresión) | You seem a bit tired today. | Pareces un poco cansado hoy.
+word | s | palabra | How do you spell that word? | ¿Cómo se escribe esa palabra?
+car | s | coche | We parked the car behind the church. | Aparcamos el coche detrás de la iglesia.
+water | s | agua | Could we have some tap water? | ¿Nos pone agua del grifo?
+wait | v | esperar (a que llegue algo) | Wait for me at the entrance. | Espérame en la entrada.
+buy | v | comprar | I need to buy a birthday card. | Tengo que comprar una tarjeta de cumpleaños.
+already | adv | ya (antes de lo esperado) | I've already seen that film. | Ya he visto esa película.
+anything | pron | algo (en preguntas) / nada | Do you need anything from the baker's? | ¿Necesitas algo de la panadería?
+nothing | pron | nada | There's nothing in the fridge. | No hay nada en la nevera.
+today | adv | hoy | It's my sister's birthday today. | Hoy es el cumpleaños de mi hermana.
+player | s | jugador, jugadora | Each player gets seven cards. | Cada jugador recibe siete cartas.
+understand | v | entender, comprender | Sorry, I don't understand the question. | Perdón, no entiendo la pregunta.
+level | s | nivel | What level is your Spanish? | ¿Qué nivel de español tienes?
+force | v | obligar, forzar / fuerza (s) | Don't force the key, it'll break. | No fuerces la llave, que se rompe.
+enough | det | bastante, suficiente | Have we got enough chairs? | ¿Tenemos sillas suficientes?
+everything | pron | todo, todas las cosas | Everything is ready for the picnic. | Todo está listo para el pícnic.
+full | adj | lleno / completo | The car park is full. | El aparcamiento está lleno.
+told | v | dije, contó… (pasado de tell) | Nina told me a secret. | Nina me contó un secreto.
+yet | adv | todavía no / ya (en preguntas) | The post hasn't arrived yet. | El correo no ha llegado todavía.
+die | v | morir, morirse | My plants always die in winter. | Mis plantas siempre se mueren en invierno.
+bad | adj | malo, mala | The weather was bad all weekend. | Hizo mal tiempo todo el fin de semana.
+four | num | cuatro | There are four of us for dinner. | Somos cuatro para cenar.
+once | adv | una vez / en cuanto (conj) | I water the plants once a week. | Riego las plantas una vez por semana.
+add | v | añadir / sumar | Add a pinch of salt. | Añade una pizca de sal.
+white | adj | blanco, blanca | He's wearing a white shirt. | Lleva una camisa blanca.
+season | s | estación (del año) / temporada | Autumn is my favourite season. | El otoño es mi estación favorita.
+study | v | estudiar | I'm studying for my driving test. | Estoy estudiando para el examen de conducir.
+national | adj | nacional | We visited a national park in Wales. | Visitamos un parque nacional en Gales.
+meet | v | conocer / quedar, reunirse | Nice to meet you, Mr Shaw. | Encantado de conocerle, señor Shaw.
+lead | v | dirigir, guiar / llevar a | This path leads to the lake. | Este sendero lleva al lago.
+including | prep | incluido, incluyendo | There were six of us, including the baby. | Éramos seis, incluido el bebé.
+music | s | música | What kind of music do you like? | ¿Qué tipo de música te gusta?
+video | s | vídeo | He sent me a video of his puppy. | Me mandó un vídeo de su cachorro.
+control | v | controlar / control (s) | This button controls the temperature. | Este botón controla la temperatura.
+young | adj | joven | My aunt looks very young. | Mi tía parece muy joven.
+act | v | actuar / acto (s) | My niece wants to act in films. | Mi sobrina quiere actuar en el cine.
+send | v | enviar, mandar | I'll send you the address. | Te mando la dirección.
+war | s | guerra | My great-grandad was born during the war. | Mi bisabuelo nació durante la guerra.
+far | adv | lejos | Is it far from here? | ¿Está lejos de aquí?
+form | s | formulario / forma, tipo | Please fill in this form. | Rellene este formulario, por favor.
+record | s | récord, registro / disco | He has a big collection of jazz records. | Tiene una gran colección de discos de jazz.
+though | conj | aunque (= although, más informal) | I like him, though he talks too much. | Me cae bien, aunque habla demasiado.
+follow | v | seguir (ir detrás) | Follow the signs to the harbour. | Sigue las señales hacia el puerto.
+leave | v | irse, salir / dejar | What time do you leave work? | ¿A qué hora sales del trabajo?
+kind | s | tipo, clase / amable (adj) | What kind of bread is this? | ¿Qué tipo de pan es este?
+fact | s | hecho, dato | Here's a fun fact about penguins. | Un dato curioso sobre los pingüinos.
+learn | v | aprender | I'm learning to play the piano. | Estoy aprendiendo a tocar el piano.
+actually | adv | en realidad, de hecho | Actually, I'm from Bristol, not London. | En realidad soy de Bristol, no de Londres.
+American | adj | estadounidense, americano | We have an American student at home. | Tenemos en casa a una estudiante estadounidense.
+later | adv | más tarde, luego | See you later, Joe! | ¡Hasta luego, Joe!
+less | det | menos (no contable) | I'm trying to eat less sugar. | Intento comer menos azúcar.
+hit | v | golpear, darle a / éxito (s) | The ball hit the window. | La pelota dio en la ventana.
+kid | s | crío, niño (informal) | The kids are at my mum's. | Los niños están en casa de mi madre.
+reason | s | razón, motivo | There's no reason to worry. | No hay motivo para preocuparse.
+course | s | curso / plato (primero, segundo…) | I'm doing a pottery course this term. | Este trimestre hago un curso de cerámica.
+deal | s | trato, acuerdo / oferta | It's a deal! You cook, I'll wash up. | ¡Trato hecho! Tú cocinas y yo friego.
+continue | v | continuar, seguir | The rain will continue all day. | La lluvia seguirá todo el día.
+black | adj | negro, negra | I take my coffee black. | Tomo el café solo.
+stay | v | quedarse / alojarse | We stayed at a little hotel in Whitby. | Nos alojamos en un hotelito de Whitby.
+body | s | cuerpo | My whole body hurts after the gym. | Me duele todo el cuerpo después del gimnasio.
+fight | v | pelear, luchar / pelea (s) | The two cats fight every night. | Los dos gatos se pelean todas las noches.
+minute | s | minuto | The next tram is in one minute. | El próximo tranvía pasa en un minuto.
+mind | v | importar, molestar / mente (s) | Do you mind if I open the door? | ¿Te importa si abro la puerta?
+idea | s | idea | I have no idea where my phone is. | No tengo ni idea de dónde está mi móvil.
+allow | v | permitir (más formal que let) | Dogs are not allowed in here. | Aquí no se permiten perros.
+term | s | trimestre (escolar) / término | The summer term starts on Monday. | El trimestre de verano empieza el lunes.
+everyone | pron | todos, todo el mundo | Everyone sang "Happy Birthday". | Todo el mundo cantó el "Cumpleaños feliz".
+general | adj | general | It's a book of general knowledge. | Es un libro de cultura general.
+united | adj | unido, unida | The neighbours were united against the noise. | Los vecinos estaban unidos contra el ruido.
+president | s | presidente, presidenta | She's the president of the chess club. | Es la presidenta del club de ajedrez.
+light | s | luz / ligero (adj) | Turn off the light, please. | Apaga la luz, por favor.
+matter | v | importar, tener importancia | Don't worry, it doesn't matter. | No te preocupes, no importa.
+return | v | volver, regresar / devolver | I need to return these shoes. | Tengo que devolver estos zapatos.
+share | v | compartir | Let's share a dessert. | Vamos a compartir un postre.
+drive | v | conducir / llevar en coche | I can drive you to the airport. | Puedo llevarte en coche al aeropuerto.
+shoot | v | disparar / rodar (una película) | They're shooting a film in our street. | Están rodando una película en nuestra calle.
+stand | v | estar de pie / soportar | We had to stand on the train. | Tuvimos que ir de pie en el tren.
+following | adj | siguiente (que viene después) | We left the following morning. | Nos fuimos a la mañana siguiente.
+together | adv | juntos, juntas | Let's have breakfast together. | Desayunemos juntos.
+whole | adj | entero, completo | He ate the whole pie! | ¡Se comió la empanada entera!
+class | s | clase | My yoga class starts at seven. | Mi clase de yoga empieza a las siete.
+check | v | comprobar, revisar | Check the date on the milk. | Mira la fecha de la leche.
+court | s | tribunal, juzgado / pista (tenis) | Shall I book a tennis court? | ¿Reservo una pista de tenis?
+age | s | edad | We're the same age. | Tenemos la misma edad.
+create | v | crear | You need to create a password. | Tienes que crear una contraseña.
+list | s | lista | Eggs aren't on the shopping list. | Los huevos no están en la lista de la compra.
+death | s | muerte | He was sad after the death of his dog. | Estaba triste tras la muerte de su perro.
+single | adj | solo, único / soltero, individual | I'd like a single room, please. | Quería una habitación individual, por favor.
+speak | v | hablar (un idioma, con alguien) | Do you speak Spanish? | ¿Hablas español?
+student | s | estudiante | My nephew is a music student. | Mi sobrino es estudiante de música.
+five | num | cinco | The bus comes every five minutes. | El autobús pasa cada cinco minutos.
+maybe | adv | quizá, a lo mejor | Maybe we should take a taxi. | A lo mejor deberíamos coger un taxi.
+per | prep | por (cada) | It's twenty pounds per person. | Son veinte libras por persona.
+room | s | habitación / sitio, espacio | My room looks onto the garden. | Mi habitación da al jardín.
+office | s | oficina, despacho | I left my laptop at the office. | Me dejé el portátil en la oficina.
+offer | v | ofrecer / oferta (s) | She offered me a slice of cake. | Me ofreció un trozo de tarta.
+local | adj | local, de la zona | We buy our honey from a local farm. | Compramos la miel en una granja de la zona.
+test | s | prueba, examen | I passed my driving test! | ¡He aprobado el examen de conducir!
+remember | v | recordar, acordarse de | Remember to lock the back door. | Acuérdate de cerrar con llave la puerta de atrás.
+increase | v | aumentar, subir / aumento (s) | They've increased the price of parking. | Han subido el precio del aparcamiento.
+grow | v | crecer / cultivar | My dad grows carrots and onions. | Mi padre cultiva zanahorias y cebollas.
+food | s | comida, alimentos | The food at the wedding was lovely. | La comida de la boda estaba buenísima.
+eye | s | ojo | He's got blue eyes like his mum. | Tiene los ojos azules como su madre.
+fire | s | fuego, incendio / chimenea | Come and sit by the fire. | Ven a sentarte junto al fuego.
+health | s | salud | Swimming is good for your health. | Nadar es bueno para la salud.
+important | adj | importante | I've got an important meeting at ten. | Tengo una reunión importante a las diez.
+least | det | menos / al menos (at least) | It'll take at least two hours. | Tardará al menos dos horas.
+means | v | significa / medio (s) | This light means the oven is ready. | Esta luz significa que el horno está listo.
+news | s | noticia, noticias | I've got some good news! | ¡Tengo buenas noticias!
+within | prep | dentro de, en menos de | We'll reply within two days. | Responderemos en menos de dos días.
+consider | v | considerar, plantearse | We're considering a holiday in Ireland. | Nos estamos planteando unas vacaciones en Irlanda.
+event | s | acontecimiento, evento | The flower show is a big event here. | La feria de flores es todo un acontecimiento aquí.
+design | s | diseño / diseñar (v) | I love the design of this chair. | Me encanta el diseño de esta silla.
+community | s | comunidad | The whole community helped with the garden. | Toda la comunidad ayudó con el jardín.
+date | s | fecha / cita | What's the date today? | ¿A qué fecha estamos hoy?
+receive | v | recibir (más formal que get) | Did you receive my postcard? | ¿Recibiste mi postal?
+release | v | publicar, estrenar / soltar | The band released a new song today. | El grupo ha publicado hoy una canción nueva.
+able | adj | capaz (be able to: poder) | I won't be able to come tonight. | No podré ir esta noche.
+information | s | información | I need some information about trains. | Necesito información sobre los trenes.
+oh | int | oh, ah, ay | Oh, I didn't see you there! | ¡Ay, no te había visto!
+university | s | universidad | Zoe is at university in Glasgow. | Zoe está en la universidad en Glasgow.
+sign | s | cartel, señal / firmar (v) | The sign says "No swimming". | El cartel dice "Prohibido bañarse".
+price | s | precio | What's the price of this lamp? | ¿Qué precio tiene esta lámpara?
+pass | v | pasar / aprobar | Pass me the butter, please. | Pásame la mantequilla, por favor.
+sell | v | vender | Do you sell stamps? | ¿Venden sellos?
+cost | v | costar / coste (s) | How much does this scarf cost? | ¿Cuánto cuesta esta bufanda?
+human | adj | humano, humana | The human body is mostly water. | El cuerpo humano es sobre todo agua.
+ago | adv | hace (tiempo atrás) | I arrived ten minutes ago. | He llegado hace diez minutos.
+social | adj | social | There's a social evening on Thursday. | El jueves hay una velada social.
+rate | s | tasa, índice / tarifa | What's the rate for a double room? | ¿Qué tarifa tiene la habitación doble?
+easy | adj | fácil | This recipe is really easy. | Esta receta es facilísima.
+walk | v | andar, caminar / paseo (s) | I walk to work when it's dry. | Voy andando al trabajo cuando no llueve.
+spend | v | gastar / pasar (tiempo) | We spent the afternoon at the park. | Pasamos la tarde en el parque.
+million | num | millón | Over a million people live here. | Aquí vive más de un millón de personas.
+half | s | mitad, medio | Cut the orange in half. | Corta la naranja por la mitad.
+often | adv | a menudo, con frecuencia | How often do you go swimming? | ¿Con qué frecuencia vas a nadar?
+type | s | tipo / escribir a teclado (v) | What type of cheese is this? | ¿Qué tipo de queso es este?
+vote | v | votar / voto (s) | Let's vote: pizza or curry? | Votemos: ¿pizza o curry?
+sound | s | sonido / sonar (v) | I love the sound of the waves. | Me encanta el sonido de las olas.
+view | s | vista / opinión | The view from the bridge is amazing. | La vista desde el puente es increíble.
+boy | s | niño, chico | The boy in the red cap is my son. | El niño de la gorra roja es mi hijo.
+okay | int | vale, de acuerdo / bien | Okay, see you at six. | Vale, nos vemos a las seis.
+song | s | canción | This song reminds me of school. | Esta canción me recuerda al colegio.
+south | s | sur | Brighton is in the south of England. | Brighton está en el sur de Inglaterra.
+true | adj | verdadero, cierto | Is it true that you're moving? | ¿Es verdad que te mudas?
+begin | v | empezar (más formal que start) | The show begins in ten minutes. | El espectáculo empieza en diez minutos.
+bit | s | poco, trocito (a bit: un poco) | It's a bit cold in here. | Hace un poco de frío aquí dentro.
+process | s | proceso | Making cider is a slow process. | Hacer sidra es un proceso lento.
+cover | v | cubrir, tapar / cubierta (s) | Cover the pan with a lid. | Tapa la cazuela.
+fall | v | caer, caerse | Be careful you don't fall! | ¡Cuidado, no te caigas!
+art | s | arte | There's an art exhibition in the town hall. | Hay una exposición de arte en el ayuntamiento.
+almost | adv | casi | Dinner is almost ready. | La cena está casi lista.
+history | s | historia (el pasado) | I loved history at school. | En el colegio me encantaba la historia.
+lost | adj | perdido / perdí, perdió (de lose) | Excuse me, I'm lost. | Perdone, me he perdido.
+research | s | investigación (científica) | She does research on bees. | Se dedica a la investigación sobre las abejas.
+several | det | varios, varias | I've read this novel several times. | He leído esta novela varias veces.
+wrong | adj | incorrecto, equivocado / mal | Sorry, you've got the wrong number. | Lo siento, se ha equivocado de número.
+present | s | regalo / presente | I bought a present for the teacher. | Compré un regalo para la profesora.
+action | s | acción | I prefer action films to comedies. | Prefiero las películas de acción a las comedias.
+building | s | edificio | That tall building is a hotel. | Ese edificio alto es un hotel.
+short | adj | corto / bajo (de estatura) | She's got short curly hair. | Tiene el pelo corto y rizado.
+rule | s | regla, norma | I don't know the rules of cricket. | No conozco las reglas del críquet.
+air | s | aire | I need some fresh air. | Necesito un poco de aire fresco.
+cut | v | cortar / corte (s) | Can you cut the bread, please? | ¿Puedes cortar el pan, por favor?
+miss | v | perder (un tren) / echar de menos | I miss my friends from Hull. | Echo de menos a mis amigos de Hull.
+project | s | proyecto | My next project is painting the hall. | Mi próximo proyecto es pintar el recibidor.
+along | prep | a lo largo de, por | We cycled along the canal. | Fuimos en bici a lo largo del canal.
+anyone | pron | alguien (en preguntas) / nadie | Does anyone want more potatoes? | ¿Alguien quiere más patatas?
+else | adv | más, otro (tras something, who…) | Would you like anything else? | ¿Desea algo más?
+pretty | adj | bonito, mono / bastante (adv) | What a pretty dress! | ¡Qué vestido tan bonito!
+low | adj | bajo (nivel, altura) | My battery is very low. | Tengo la batería muy baja.
+star | s | estrella | You can see lots of stars tonight. | Esta noche se ven muchas estrellas.
+note | s | nota / billete (de dinero) | I left you a note on the fridge. | Te dejé una nota en la nevera.
+street | s | calle (con casas o tiendas) | The chemist's is across the street. | La farmacia está al otro lado de la calle.
+build | v | construir | Swallows build their nests with mud. | Las golondrinas construyen sus nidos con barro.
+market | s | mercado | There's a farmers' market on Saturdays. | Los sábados hay un mercado de agricultores.
+happy | adj | feliz, contento | I'm so happy for you both! | ¡Me alegro muchísimo por los dos!
+save | v | ahorrar, guardar / salvar | I'm saving money for a new bike. | Estoy ahorrando para una bici nueva.
+account | s | cuenta (de banco, de usuario) | I'd like to open a bank account. | Quisiera abrir una cuenta bancaria.
+nice | adj | agradable, simpático / bonito | Your parents are really nice. | Tus padres son muy simpáticos.
+probably | adv | probablemente, seguramente | I'll probably stay at home tonight. | Seguramente me quede en casa esta noche.
+experience | s | experiencia | Do you have any experience with children? | ¿Tienes experiencia con niños?
+land | s | tierra, terreno / aterrizar (v) | They bought some land near the river. | Compraron un terreno cerca del río.
+heart | s | corazón | My heart was beating fast. | El corazón me latía deprisa.
+international | adj | internacional | It's a small international airport. | Es un aeropuerto internacional pequeño.
+past | s | pasado / pasadas, y (en la hora) | In the past, this pub was a school. | En el pasado, este pub era una escuela.
+possible | adj | posible | Is it possible to change my ticket? | ¿Es posible cambiar mi billete?
+example | s | ejemplo | Can you give me an example? | ¿Me puedes dar un ejemplo?
+film | s | película | Have you seen any good films lately? | ¿Has visto alguna buena película últimamente?
+eat | v | comer | I don't eat meat. | No como carne.
+phone | s | teléfono, móvil | Your phone is ringing. | Te está sonando el móvil.
+expect | v | esperar (que ocurra), suponer | I expect the train will be late. | Supongo que el tren llegará con retraso.
+soon | adv | pronto, dentro de poco | Get well soon, Auntie Jean! | ¡Que te mejores pronto, tía Jean!
+claim | v | afirmar, asegurar / reclamar | He claims he can cook. | Asegura que sabe cocinar.
+require | v | requerir, exigir (formal) | This job requires a lot of patience. | Este trabajo requiere mucha paciencia.
+due | adj | previsto / debido a (due to) | The next train is due at noon. | El próximo tren tiene prevista la llegada a las doce.
+series | s | serie | We're watching a series about chefs. | Estamos viendo una serie sobre cocineros.
+attack | v | atacar / ataque (s) | A seagull attacked my sandwich! | ¡Una gaviota atacó mi bocadillo!
+son | s | hijo (varón) | Their son is learning to walk. | Su hijo está aprendiendo a andar.
+appear | v | aparecer / parecer (más formal) | A fox appeared in the garden. | Apareció un zorro en el jardín.
+site | s | sitio (web), lugar / obra | The picnic site is by a stream. | La zona de pícnic está junto a un arroyo.
+development | s | desarrollo | Sleep is important for a child's development. | Dormir es importante para el desarrollo de un niño.
+answer | s | respuesta / contestar (v) | I don't know the answer. | No sé la respuesta.
+final | adj | final, último | This is the final page. | Esta es la última página.
+data | s | datos | I've used all my mobile data. | He gastado todos los datos del móvil.
+late | adj | tarde, con retraso | Hurry up, we're late! | ¡Date prisa, que llegamos tarde!
+north | s | norte | Newcastle is in the north. | Newcastle está en el norte.
+saw | v | vi, vio… (pasado de see) | I saw a deer this morning. | Esta mañana he visto un ciervo.
+special | adj | especial | Today is a special day for Nan. | Hoy es un día especial para la abuela.
+picture | s | imagen, cuadro / foto | Who painted that picture? | ¿Quién pintó ese cuadro?
+pick | v | elegir / recoger, coger | Pick a card, any card. | Elige una carta, la que quieras.
+red | adj | rojo, roja | The red coat suits you. | El abrigo rojo te queda bien.
+bank | s | banco (de dinero) / orilla | The bank closes at half past four. | El banco cierra a las cuatro y media.
+moment | s | momento | Just a moment, I'll get my purse. | Un momento, voy a por el monedero.
+remain | v | permanecer, quedar (formal) | Please remain in your seats. | Por favor, permanezcan en sus asientos.
+strong | adj | fuerte | The wind is very strong today. | El viento es muy fuerte hoy.
+chance | s | oportunidad / posibilidad | There's a good chance of rain. | Hay bastantes posibilidades de lluvia.
+step | s | paso / escalón | Mind the step by the door! | ¡Cuidado con el escalón de la puerta!
+either | adv | tampoco / o (either… or) | I don't like olives either. | A mí tampoco me gustan las aceitunas.
+future | s | futuro | What are your plans for the future? | ¿Qué planes tienes para el futuro?
+morning | s | mañana (parte del día) | I feel sleepy in the morning. | Por la mañana tengo sueño.
+police | s | policía (cuerpo) | The police found her handbag. | La policía encontró su bolso.
+field | s | campo, prado / ámbito | There are three horses in the field. | Hay tres caballos en el prado.
+yourself | pron | te, tú mismo, ti mismo | Did you make this yourself? | ¿Lo has hecho tú mismo?
+decide | v | decidir | I can't decide what to wear. | No consigo decidir qué ponerme.
+sit | v | sentarse, estar sentado | Can I sit next to you? | ¿Puedo sentarme a tu lado?
+baby | s | bebé | The baby has two teeth already. | El bebé ya tiene dos dientes.
+source | s | fuente, origen | Beans are a good source of protein. | Las alubias son una buena fuente de proteínas.
+road | s | carretera / calle (con tráfico) | Look both ways before crossing the road. | Mira a ambos lados antes de cruzar la calle.
+charge | v | cobrar / cargar (batería) | I forgot to charge my phone. | Se me olvidó cargar el móvil.
+rather | adv | bastante, más bien / preferir | It's rather chilly this evening. | Hace bastante fresco esta tarde.
+whether | conj | si (duda entre opciones) | I don't know whether to laugh or cry. | No sé si reír o llorar.
+feature | s | característica, función | My favourite feature is the big screen. | La característica que más me gusta es la pantalla grande.
+near | prep | cerca de | Is there a cash machine near here? | ¿Hay un cajero cerca de aquí?
+drink | v | beber / bebida (s) | I drink a lot of water in summer. | Bebo mucha agua en verano.
+movie | s | película (más americano que film) | It's a perfect movie for a rainy day. | Es una peli perfecta para un día de lluvia.
+character | s | personaje / carácter | My favourite character is the grandmother. | Mi personaje favorito es la abuela.
+clear | adj | claro / despejado | The instructions weren't very clear. | Las instrucciones no estaban muy claras.
+position | s | posición, postura / puesto | I can't sleep in this position. | No puedo dormir en esta postura.
+goal | s | gol / objetivo, meta | She scored two goals on Saturday. | Marcó dos goles el sábado.
+among | prep | entre (varios) | There was a letter among the bills. | Había una carta entre las facturas.
+further | adv | más lejos, más allá | How much further is it to the lake? | ¿Cuánto falta para llegar al lago?
+myself | pron | me, yo mismo, mí mismo | I cut myself with a kitchen knife. | Me corté con un cuchillo de cocina.
+college | s | instituto superior, centro de FP | He's studying cookery at college. | Estudia cocina en un centro de FP.
+lose | v | perder | I always lose my gloves. | Siempre pierdo los guantes.
+wear | v | llevar puesto, ponerse | Do you wear glasses? | ¿Llevas gafas?
+board | s | tablero, tabla, pizarra | Write the answer on the board. | Escribe la respuesta en la pizarra.
+sale | s | venta / rebajas | Is this painting for sale? | ¿Está en venta este cuadro?
+serve | v | servir / atender | They serve breakfast until eleven. | Sirven el desayuno hasta las once.
+reach | v | llegar a, alcanzar | I can't reach the top shelf. | No llego al estante de arriba.
+although | conj | aunque (más formal que though) | Although it was cold, we ate outside. | Aunque hacía frío, comimos fuera.
+fun | s | diversión (be fun: ser divertido) | The water slide was great fun! | ¡El tobogán de agua fue divertidísimo!
+living | s | vida, sustento (ganarse la vida) | What do you do for a living? | ¿A qué te dedicas?
+major | adj | importante, principal, grave | There are major roadworks near Luton. | Hay obras importantes en la carretera cerca de Luton.
+media | s | medios de comunicación | She's studying media in Salford. | Estudia medios de comunicación en Salford.
+trade | s | comercio / oficio | The town grew rich from the wool trade. | El pueblo se enriqueció con el comercio de la lana.
+value | s | valor | This old clock has no real value. | Este reloj antiguo no tiene ningún valor real.
+policy | s | política, normas (de una entidad) | What is the shop's returns policy? | ¿Cuál es la política de devoluciones de la tienda?
+parent | s | padre o madre | A parent must sign this form. | El padre o la madre debe firmar este formulario.
+product | s | producto | We only sell natural products. | Solo vendemos productos naturales.
+develop | v | desarrollar, desarrollarse | Puppies develop very quickly. | Los cachorros se desarrollan muy deprisa.
+model | s | modelo / maqueta | He's building a model of a ship. | Está haciendo una maqueta de un barco.
+town | s | ciudad (pequeña), pueblo grande | I'm going into town to buy some shoes. | Voy al centro a comprar unos zapatos.
+enjoy | v | disfrutar, pasarlo bien | Did you enjoy the show? | ¿Disfrutaste del espectáculo?
+match | s | partido / cerilla | The match finished two all. | El partido acabó empate a dos.
+complete | v | completar / completo (adj) | It took me a week to complete the puzzle. | Tardé una semana en completar el puzle.
+finish | v | terminar, acabar | What time do you finish work? | ¿A qué hora terminas de trabajar?
+fast | adj | rápido (también adv) | That's a very fast bike. | Es una bici muy rápida.
+review | s | reseña, crítica / revisión | The restaurant has excellent reviews. | El restaurante tiene unas reseñas excelentes.
+figure | s | cifra / figura | Write the total figure in this box. | Escribe la cifra total en esta casilla.
+behind | prep | detrás de | There's a small yard behind the shop. | Hay un patio pequeño detrás de la tienda.
+political | adj | político, política | This map shows the political borders of Europe. | Este mapa muestra las fronteras políticas de Europa.
+quite | adv | bastante | The soup is quite salty. | La sopa está bastante salada.
+six | num | seis | We bought six eggs from the farm. | Compramos seis huevos en la granja.
+west | s | oeste | The sun sets in the west. | El sol se pone por el oeste.
+mother | s | madre | My mother was born in Dublin. | Mi madre nació en Dublín.
+carry | v | llevar (en brazos, a cuestas) | He carried the baby up the stairs. | Subió al bebé en brazos por las escaleras.
+join | v | unirse a, apuntarse a | I've joined a choir. | Me he apuntado a un coro.
+drop | v | dejar caer, caerse(le) / gota (s) | I dropped my phone in the bath. | Se me cayó el móvil en la bañera.
+link | s | enlace / vínculo | Click on the link in the email. | Haz clic en el enlace del correo.
+father | s | padre | Her father is a baker. | Su padre es panadero.
+interest | s | interés | He has no interest in fishing. | No tiene ningún interés por la pesca.
+wish | v | desear / ojalá (I wish) | I wish I had a garden. | Ojalá tuviera jardín.
+forget | v | olvidar, olvidarse de | Don't forget to feed the fish. | No te olvides de dar de comer a los peces.
+according | prep | según (according to) | According to the map, it's this way. | Según el mapa, es por aquí.
+available | adj | disponible, libre | Is this table available? | ¿Está libre esta mesa?
+education | s | educación, enseñanza | Good education starts at home. | La buena educación empieza en casa.
+former | adj | antiguo, ex- | The hotel is a former railway station. | El hotel es una antigua estación de tren.
+front | s | parte delantera, frente | Shall we sit at the front? | ¿Nos sentamos delante?
+ready | adj | listo, preparado | Are the scones ready? | ¿Están listos los scones?
+sometimes | adv | a veces | Sometimes I have cereal for dinner. | A veces ceno cereales.
+club | s | club | He plays at the village cricket club. | Juega en el club de críquet del pueblo.
+fan | s | aficionado, fan / ventilador | She's a big fan of old musicals. | Es muy fan de los musicales antiguos.
+space | s | espacio, sitio | There's no space in my suitcase. | No hay sitio en mi maleta.
+visit | v | visitar / visita (s) | We visited a castle in Kent. | Visitamos un castillo en Kent.
+relationship | s | relación | I have a good relationship with my boss. | Tengo buena relación con mi jefa.
+feeling | s | sentimiento, sensación | It's a wonderful feeling! | ¡Es una sensación maravillosa!
+couple | s | pareja / par (a couple of) | I'll stay for a couple of days. | Me quedaré un par de días.
+current | adj | actual | My current flat is near the canal. | Mi piso actual está cerca del canal.
+hungry | adj | hambriento (be hungry: tener hambre) | I'm hungry. When's lunch? | Tengo hambre. ¿Cuándo comemos?
+lie | v | mentir / tumbarse, estar tumbado | Don't lie to me, who ate the cake? | No me mientas, ¿quién se ha comido la tarta?
+official | adj | oficial | Welsh is an official language in Wales. | El galés es lengua oficial en Gales.
+department | s | departamento, sección | The toy department is on the third floor. | La sección de juguetes está en la tercera planta.
+dog | s | perro | The dog is asleep by the door. | El perro está dormido junto a la puerta.
+fine | adj | bien, estupendo / multa (s) | I'm fine, thanks. And you? | Estoy bien, gracias. ¿Y tú?
+mark | s | nota (escolar) / marca, mancha | She got a good mark in French. | Ha sacado buena nota en Francés.
+period | s | período, época / regla | It was a happy period of my life. | Fue una época feliz de mi vida.
+tax | s | impuesto | Does this price include tax? | ¿Este precio incluye impuestos?
+effect | s | efecto | Coffee has no effect on me. | El café no me hace ningún efecto.
+March | s | marzo | The daffodils come out in March. | Los narcisos salen en marzo.
+wife | s | mujer, esposa | His wife is a lorry driver. | Su mujer es camionera.
+industry | s | industria, sector | Tourism is the main industry on the island. | El turismo es la industria principal de la isla.
+officer | s | agente / oficial | A police officer showed us the way. | Un agente de policía nos indicó el camino.
+describe | v | describir | Can you describe your bag? | ¿Puede describir su bolso?
+produce | v | producir | This farm produces cheese and butter. | Esta granja produce queso y mantequilla.
+across | prep | al otro lado de, de un lado a otro | We swam across the river. | Cruzamos el río a nado.
+himself | pron | se, él mismo, sí mismo | Leo hurt himself playing rugby. | Leo se hizo daño jugando al rugby.
+outside | adv | fuera, en la calle | It's freezing outside this morning! | ¡Esta mañana hace un frío tremendo fuera!
+self | s | uno mismo, (propio) ser | He was back to his old self on Monday. | El lunes volvía a ser el mismo de siempre.
+brother | s | hermano | My older brother lives in Canada. | Mi hermano mayor vive en Canadá.
+catch | v | coger (el bus), atrapar, pillar | I need to catch the early ferry. | Tengo que coger el primer ferri de la mañana.
+rest | s | resto / descanso | You can have the rest of my chips. | Puedes comerte el resto de mis patatas.
+listen | v | escuchar | I listen to podcasts in the car. | Escucho pódcast en el coche.
+choose | v | elegir, escoger | Choose any seat you like. | Elige el asiento que quieras.
+condition | s | condición, estado | The car is old but in good condition. | El coche es viejo, pero está en buen estado.
+race | s | carrera / raza | She won the hundred-metre race. | Ganó la carrera de los cien metros.
+decision | s | decisión | Take your time, it's a big decision. | Tómate tu tiempo, es una decisión importante.
+security | s | seguridad (vigilancia) | We waited an hour at airport security. | Esperamos una hora en el control de seguridad.
+park | s | parque / aparcar (v) | Let's feed the ducks in the park. | Vamos a dar de comer a los patos del parque.
+focus | v | concentrarse, centrarse | I can't focus with all this noise. | No puedo concentrarme con tanto ruido.
+agree | v | estar de acuerdo | I agree with you, it's too expensive. | Estoy de acuerdo contigo, es demasiado caro.
+article | s | artículo | I read an article about sleep. | Leí un artículo sobre el sueño.
+bill | s | cuenta (en un bar), factura | Could we have the bill, please? | ¿Nos trae la cuenta, por favor?
+instead | adv | en su lugar, en vez de eso | There was no tea, so I had juice instead. | No había té, así que tomé zumo en su lugar.
+main | adj | principal | The main entrance is round the corner. | La entrada principal está a la vuelta de la esquina.
+king | s | rey | The king lived in this palace. | El rey vivía en este palacio.
+page | s | página | Open your books at page ten. | Abrid los libros por la página diez.
+property | s | propiedad, inmueble | This beach is private property. | Esta playa es propiedad privada.
+role | s | papel, función | She got the main role in the play. | Consiguió el papel principal en la obra.
+county | s | condado | Devon is a very green county. | Devon es un condado muy verde.
+common | adj | común, frecuente | Smith is a very common surname. | Smith es un apellido muy común.
+foot | s | pie | I've got a stone under my foot. | Tengo una piedra debajo del pie.
+meeting | s | reunión | The meeting lasted two hours. | La reunión duró dos horas.
+press | v | pulsar, apretar / prensa (s) | Press the green button to start. | Pulsa el botón verde para empezar.
+energy | s | energía | I have no energy after work. | No me queda energía después del trabajo.
+summer | s | verano | We go camping every summer. | Vamos de acampada todos los veranos.
+director | s | director, directora | The director of the film is Scottish. | El director de la película es escocés.
+size | s | tamaño / talla | What size shoes do you take? | ¿Qué número de zapatos usas?
+ground | s | suelo (exterior), tierra | The ground is wet after the storm. | El suelo está mojado después de la tormenta.
+round | adj | redondo / ronda (s) | We need a round table for six. | Necesitamos una mesa redonda para seis.
+card | s | tarjeta / carta, naipe | I sent her a card for her birthday. | Le mandé una tarjeta por su cumpleaños.
+standard | adj | normal, estándar / nivel (s) | A standard ticket costs nine pounds. | La entrada normal cuesta nueve libras.
+beautiful | adj | precioso, hermoso | The Lake District is beautiful in autumn. | El Distrito de los Lagos está precioso en otoño.
+election | s | elecciones | The school council election is on Friday. | Las elecciones al consejo escolar son el viernes.
+travel | v | viajar | I love travelling by train. | Me encanta viajar en tren.
+individual | adj | individual / individuo (s) | We made individual apple pies. | Hicimos tartas de manzana individuales.
+performance | s | actuación, función / rendimiento | The evening performance starts at eight. | La función de noche empieza a las ocho.
+ship | s | barco (grande) | The ship leaves from Southampton. | El barco sale de Southampton.
+title | s | título | I can't remember the title of the song. | No me acuerdo del título de la canción.
+church | s | iglesia | They got married in a tiny church. | Se casaron en una iglesia diminuta.
+raise | v | levantar, subir / recaudar | We raised money for the animal shelter. | Recaudamos dinero para el refugio de animales.
+sleep | v | dormir / sueño (s) | Did you sleep well? | ¿Has dormido bien?
+sense | s | sentido | This sentence makes no sense. | Esta frase no tiene sentido.
+store | s | tienda, almacén / guardar (v) | There's a big furniture store in Croydon. | Hay una tienda de muebles grande en Croydon.
+piece | s | trozo, pieza | One piece of the jigsaw is missing. | Falta una pieza del rompecabezas.
+especially | adv | sobre todo, especialmente | I like fruit, especially cherries. | Me gusta la fruta, sobre todo las cerezas.
+June | s | junio | Our anniversary is in June. | Nuestro aniversario es en junio.
+similar | adj | parecido, similar | Your jacket is similar to mine. | Tu chaqueta es parecida a la mía.
+total | s | total | The total comes to thirty pounds. | El total asciende a treinta libras.
+comment | s | comentario / comentar (v) | The teacher wrote a kind comment. | La profesora escribió un comentario amable.
+beat | v | ganar a (un rival) / batir | My gran always beats me at cards. | Mi abuela siempre me gana a las cartas.
+cool | adj | fresco / guay | Keep the wine in a cool place. | Guarda el vino en un lugar fresco.
+mine | pron | mío, mía, míos | That blue towel is mine. | Esa toalla azul es mía.
+photo | s | foto | Can you take a photo of us? | ¿Nos haces una foto?
+amount | s | cantidad (de algo no contable) | Use a small amount of oil. | Usa una pequeña cantidad de aceite.
+practice | s | práctica, entrenamiento | It takes a lot of practice. | Requiere mucha práctica.
+score | s | puntuación, marcador / marcar (v) | What was the final score? | ¿Cuál fue el marcador final?
+society | s | sociedad / asociación | Dad belongs to a history society. | Papá es miembro de una asociación de historia.
+track | s | pista, camino / canción | Follow the track through the forest. | Sigue el camino que cruza el bosque.
+explain | v | explicar | Can you explain that again? | ¿Puedes explicar eso otra vez?
+hate | v | odiar | I hate getting up in the dark. | Odio levantarme a oscuras.
+range | s | gama, variedad / alcance | They have a wide range of teas. | Tienen una gran variedad de tés.
+arm | s | brazo | She fell and broke her arm. | Se cayó y se rompió el brazo.
+throw | v | tirar, lanzar | Throw the ball to me! | ¡Tírame la pelota!
+above | prep | encima de, por encima de | We live above a bookshop. | Vivimos encima de una librería.
+likely | adj | probable | It's likely to rain this afternoon. | Es probable que llueva esta tarde.
+military | adj | militar | There's an old military museum in town. | Hay un viejo museo militar en la ciudad.
+perfect | adj | perfecto, perfecta | These jeans are perfect for you. | Estos vaqueros son perfectos para ti.
+personal | adj | personal | May I ask you a personal question? | ¿Puedo hacerte una pregunta personal?
+paper | s | papel / periódico | I need a sheet of paper. | Necesito una hoja de papel.
+operation | s | operación | His knee operation went well. | La operación de rodilla le fue bien.
+blue | adj | azul | The sky is so blue today. | El cielo está muy azul hoy.
+guess | v | adivinar / suponer | Guess who I saw at the market! | ¡Adivina a quién vi en el mercado!
+key | s | llave / clave, tecla | I can't open the door without a key. | No puedo abrir la puerta sin llave.
+science | s | ciencia, ciencias | Science is my favourite subject. | Ciencias es mi asignatura favorita.
+teach | v | enseñar, dar clase | My aunt teaches maths in Exeter. | Mi tía da clase de matemáticas en Exeter.
+sport | s | deporte | Do you play any sport? | ¿Practicas algún deporte?
+April | s | abril | It often rains in April. | En abril llueve a menudo.
+dead | adj | muerto, muerta | The roses are dead already. | Las rosas ya están muertas.
+English | adj | inglés, inglesa | An English breakfast is very filling. | El desayuno inglés llena mucho.
+inside | prep | dentro de, en el interior de | What's inside the box? | ¿Qué hay dentro de la caja?
+online | adv | en línea, por internet | I bought the tickets online. | Compré las entradas por internet.
+private | adj | privado, particular | The cottage has a private garden. | La casita tiene jardín privado.
+door | s | puerta | Someone left the front door open. | Alguien se dejó abierta la puerta de la calle.
+leader | s | líder, jefe | Who's the leader of your team? | ¿Quién es el líder de vuestro equipo?
+activity | s | actividad | There are lots of activities for children. | Hay muchas actividades para niños.
+enter | v | entrar en (más formal que go in) | Please knock before you enter the room. | Por favor, llame antes de entrar en la sala.
+style | s | estilo | I like your style of painting. | Me gusta tu estilo de pintar.
+hot | adj | caliente, caluroso / picante | Careful, the plate is hot! | ¡Cuidado, el plato está caliente!
+stage | s | escenario / etapa | There were ten dancers on the stage. | Había diez bailarines en el escenario.
+suggest | v | sugerir, proponer | Can you suggest a good restaurant? | ¿Puedes sugerirme un buen restaurante?
+situation | s | situación | What a funny situation! | ¡Qué situación tan graciosa!
+hello | int | hola / ¿diga? (al teléfono) | Hello, is that Mr Evans? | Hola, ¿es usted el señor Evans?
+language | s | idioma, lengua, lenguaje | How many languages do you speak? | ¿Cuántos idiomas hablas?
+average | adj | medio, normal / media (s) | The average temperature in July is mild. | La temperatura media en julio es suave.
+image | s | imagen | The image on the screen isn't very sharp. | La imagen de la pantalla no es muy nítida.
+wall | s | pared, muro | We painted the kitchen walls yellow. | Pintamos de amarillo las paredes de la cocina.
+cross | v | cruzar / cruz (s) | Cross the road at the zebra crossing. | Cruza la calle por el paso de cebra.
+British | adj | británico, británica | British summers can be very wet. | Los veranos británicos pueden ser muy lluviosos.
+middle | s | medio, centro | There's a pond in the middle of the park. | Hay un estanque en medio del parque.
+sorry | int | perdón, lo siento | Sorry, is this seat taken? | Perdón, ¿está ocupado este asiento?
+training | s | formación / entrenamiento | We have football training on Wednesdays. | Los miércoles tenemos entrenamiento de fútbol.
+trust | v | confiar en / confianza (s) | You can trust Alice with your secret. | Puedes confiarle tu secreto a Alice.
+award | s | premio, galardón | Our local baker won an award. | Nuestro panadero ganó un premio.

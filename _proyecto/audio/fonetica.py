@@ -1,0 +1,60 @@
+"""Corrige la fonética que da espeak para que suene a británico del sur y natural: formas débiles (of, can, was…),
+la «a» larga de ask, bath o class, y palabras sueltas que se escriben igual pero se dicen distinto (live, use, read…)."""
+import re, pathlib
+from kokoro_onnx.tokenizer import Tokenizer
+from .textos import audio_text
+T = Tokenizer()
+BATH = """ask asks asked asking castle castles class classes classroom classmate classmates glass glasses grass pass passed passes passing passport past last lasts lasted fast faster fastest bath baths bathroom bathrooms path paths
+after afternoon afternoons afterwards laugh laughs laughed laughing dance dances danced dancing dancer chance chances answer answers answered answering plant plants planted branch branches photograph photographs example examples basket baskets
+master task tasks mask masks nasty rather staff craft crafts draft graph advance advanced demand demands command France sample samples plaster plasters disaster disasters vast cast broadcast forecast contrast grant granted advantage advantages glance castaway
+paragraph paragraphs lasting ghastly grasp grasped pastor flask cask slant chant enhance giraffe overpass broadcasts blast rafters raft shaft brass breakfast-no hourglass outcast telegraph autograph autographs""".split()
+SUELTAS = {"live": "lˈɪv", "use": "jˈuːz", "read": "ɹˈiːd", "lead": "lˈiːd", "close": "klˈəʊz", "wind": "wˈɪnd", "tear": "tˈeə", "to tear": "tə tˈeə", "excuse": "ɛkskjˈuːz", "abuse": "ɐbjˈuːz", "separate": "sˈɛpɹət", "minute": "mˈɪnɪt", "record": "ɹˈɛkɔːd", "present": "pɹˈɛzənt",
+  "to record": "tə ɹɪkˈɔːd", "to live": "tə lˈɪv", "to use": "tə jˈuːz", "to close": "tə klˈəʊz", "to lead": "tə lˈiːd", "to read": "tə ɹˈiːd", "increase": "ɪŋkɹˈiːs", "object": "ˈɒbdʒɛkt", "content": "kˈɒntɛnt", "row": "ɹˈəʊ", "bow": "bˈəʊ", "polish": "pˈɒlɪʃ", "Polish": "pˈəʊlɪʃ", "a": "ə", "the": "ðə", "vegetables": "vˈɛdʒtəbəlz", "a vegetable": "ə vˈɛdʒtəbəl"}
+PASADO = set()   # frases con «read» en pasado que la regla no detecta
+def _raw(t): return T.phonemize(t, "en-gb").strip()
+_B = {}
+for w in BATH:
+    p = _raw(w); q = re.sub(r"([ˈˌ]?)a(?![ɪʊː])", r"\1ɑː", p, count=1) if w not in ("advantage", "advantages", "advance", "advanced", "paragraph", "paragraphs", "photograph", "photographs", "telegraph", "autograph", "autographs", "giraffe") else re.sub(r"^(.*)a(?![ɪʊː])", r"\1ɑː", p)
+    if q != p: _B[p.replace("ˈ", "").replace("ˌ", "")] = q.replace("ˈ", "").replace("ˌ", "")
+def ipa_propio():
+    """Las palabras del apartado de pronunciación llevan su AFI escrito a mano: se usa ese."""
+    out = {}
+    f = pathlib.Path(__file__).parent.parent / "contenido/pronunciacion.txt"
+    for l in f.read_text(encoding="utf8").split("\n"):
+        it = [[y.strip() for y in x.split("=")] for x in l[3:].split("; ")] if l.startswith("w: ") else [x.split(", ", 2) for x in l[3:].split("; ")] if l.startswith("p: ") else []
+        for x in it:
+            if len(x) == 3 and x[1]:
+                p = x[1].replace("r", "ɹ").replace("æ", "a"); p = re.sub(r"e(?![ɪə])", "ɛ", p); p = p.replace("ɪə", "iə")
+                p = re.sub(r"([ˈˌ])([^aeiouɑɒɔəɛɪʊʌɜ]+)", r"\2\1", p)     # espeak pone el acento junto a la vocal
+                if not re.search(r"[ˈˌ]", p): p = re.sub(r"([aeiouɑɒɔəɛɪʊʌɜ])", r"ˈ\1", p, count=1)
+                out[audio_text(x[0])] = p + (x[0][-1] if x[0][-1] in ".?!" else "")
+    return out
+PROPIO = ipa_propio()
+def fonemas(t):
+    t = audio_text(t)
+    if t in PROPIO: return PROPIO[t]
+    if t in SUELTAS: return SUELTAS[t]
+    if t.lower() in SUELTAS and " " not in t: return SUELTAS[t.lower()]
+    p = _raw(t).split(" "); out = []
+    for i, w in enumerate(p):
+        m = re.match(r"^([^\wˈˌ]*)(.*?)([^\wː]*)$", w); a, k, z = m.groups(); fin = i == len(p) - 1 or bool(z); nx = p[i + 1] if i + 1 < len(p) else ""
+        b = k.replace("ˈ", "").replace("ˌ", "")
+        if not fin:
+            k = {"ɒv": "əv", "kan": "kən", "wɒz": "wəz", "and": "ənd", "at": "ət", "fɹɒm": "fɹəm", "ðan": "ðən", "az": "əz", "ɒvðə": "əvðə"}.get(k, k)
+            if k == "fɔː": k = "fə"
+            elif k == "fɔːɹ": k = "fəɹ"
+        for s, l in (("s", "s"), ("ɪz", "ɪz"), ("", "")):
+            if b in _B:
+                q = _B[b]; pos = [j for j, c in enumerate(b) if c == "a"]
+                j = b.rfind("a") if q.rfind("ɑː") == b.rfind("a") else b.find("a")
+                cnt = -1; kk = ""
+                for c in k:
+                    if c not in "ˈˌ": cnt += 1
+                    kk += "ɑː" if c == "a" and cnt == j else c
+                k = kk; break
+        out.append(a + k + z)
+    s = " ".join(out)
+    if re.search(r"\baunt", t, re.I): s = re.sub(r"(?<![\wˈˌ])([ˈˌ]?)ant(?=[is]|\b)", r"\1ɑːnt", s)
+    # «read» en pasado o participio suena /red/
+    if re.search(r"\bread\b", t) and (t in PASADO or re.search(r"\b(yesterday|last|ago|have|has|had|haven't|hasn't|I've|you've|we've|they've|was|were|been|being|be|just|ever)\b(?!.*\bto read\b)", t)): s = s.replace("ɹˈiːd", "ɹˈɛd").replace("ɹˌiːd", "ɹˈɛd")
+    return s

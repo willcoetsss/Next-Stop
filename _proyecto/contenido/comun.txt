@@ -1,0 +1,64 @@
+@@ deck falsefriends | B1 | Falsos amigos
+actually | en realidad (no «actualmente») | Actually, I don't like coffee. | En realidad no me gusta el café.
+currently | actualmente, ahora mismo | She's currently living in Leeds. | Actualmente vive en Leeds.
+eventually | al final, con el tiempo (no «eventualmente») | We eventually found the hotel. | Al final encontramos el hotel.
+embarrassed | avergonzado (no «embarazada») | I was so embarrassed when I fell over. | Me dio muchísima vergüenza cuando me caí.
+pregnant | embarazada | My sister is six months pregnant. | Mi hermana está embarazada de seis meses.
+a carpet | una moqueta, una alfombra (no «carpeta») | We've got a carpet in the bedroom. | Tenemos moqueta en el dormitorio.
+a folder | una carpeta | Put the papers in the blue folder. | Mete los papeles en la carpeta azul.
+a library | una biblioteca (no «librería») | You can borrow books from the library. | Puedes sacar libros de la biblioteca.
+a bookshop | una librería (tienda) | There's a lovely bookshop near the bridge. | Hay una librería preciosa cerca del puente.
+sensible | sensato (no «sensible») | Wear sensible shoes: it's a long walk. | Ponte zapatos cómodos: es una caminata larga.
+sensitive | sensible | My skin is very sensitive to the sun. | Tengo la piel muy sensible al sol.
+to assist | ayudar (no «asistir») | Can anyone assist me with these bags? | ¿Puede ayudarme alguien con estas bolsas?
+to attend | asistir a (no «atender») | Fifty people attended the meeting. | Cincuenta personas asistieron a la reunión.
+to realise | darse cuenta de (no «realizar») | I didn't realise it was so late. | No me había dado cuenta de que era tan tarde.
+to carry out | realizar, llevar a cabo | They're carrying out repairs on the line. | Están realizando reparaciones en la vía.
+to support | apoyar (no «soportar») | My parents always support me. | Mis padres siempre me apoyan.
+to stand / to bear | soportar, aguantar | I can't stand the noise. | No soporto el ruido.
+to pretend | fingir (no «pretender») | He pretended to be asleep. | Fingió estar dormido.
+to intend | pretender, tener la intención de | I intend to finish this today. | Pretendo terminar esto hoy.
+to remove | quitar (no «remover») | Please remove your shoes. | Quítate los zapatos, por favor.
+to stir | remover | Stir the soup from time to time. | Remueve la sopa de vez en cuando.
+to resume | reanudar (no «resumir») | The show will resume after the break. | La función se reanudará tras el descanso.
+to record | grabar (no «recordar») | Did you record the interview? | ¿Grabaste la entrevista?
+to remind | recordar (algo a alguien) | Remind me to buy milk. | Recuérdame que compre leche.
+to discuss | hablar de, debatir (no «discutir») | We need to discuss the plan. | Tenemos que hablar del plan.
+to argue | discutir | They argue about money all the time. | Discuten por dinero todo el rato.
+to molest | abusar sexualmente de (no «molestar») | He was arrested for molesting a passenger. | Lo detuvieron por abusar de una pasajera.
+to bother / to disturb | molestar | Sorry to bother you, is this seat free? | Perdone que le moleste, ¿está libre este asiento?
+to move house | mudarse (no «mover la casa») | We're moving house next month. | Nos mudamos el mes que viene.
+constipated | estreñido (no «constipado») | Eat more fruit if you're constipated. | Come más fruta si estás estreñido.
+to have a cold | estar constipado | I've got a cold, so I'm staying in. | Estoy constipado, así que me quedo en casa.
+an exit | una salida (no «éxito») | Where is the exit, please? | ¿Dónde está la salida, por favor?
+a success | un éxito | The party was a great success. | La fiesta fue un gran éxito.
+an event | un acontecimiento, un acto (no «algo eventual») | It's the biggest event of the year. | Es el acontecimiento más grande del año.
+a career | una trayectoria profesional (no «carrera universitaria») | She had a long career in teaching. | Tuvo una larga trayectoria en la enseñanza.
+a degree | una carrera, un grado | He has a degree in architecture. | Tiene la carrera de Arquitectura.
+a subject | una asignatura, un tema (no «sujeto») | History was my favourite subject. | Historia era mi asignatura favorita.
+a topic | un tema (no «tópico») | Let's choose a topic for the talk. | Elijamos un tema para la charla.
+a cliche | un tópico | It's a cliche, but it does rain a lot. | Es un tópico, pero es verdad que llueve mucho.
+a lecture | una conferencia, una clase (no «lectura») | The lecture starts at ten. | La clase empieza a las diez.
+a reading | una lectura | We went to a poetry reading. | Fuimos a una lectura de poesía.
+a parent | un padre o una madre (no «pariente») | Both my parents are retired. | Mis padres están los dos jubilados.
+a relative | un pariente | I've got relatives in Bristol. | Tengo parientes en Bristol.
+sympathetic | comprensivo (no «simpático») | My boss was very sympathetic. | Mi jefa fue muy comprensiva.
+friendly | simpático | The neighbours are really friendly. | Los vecinos son muy simpáticos.
+large | grande (no «largo») | A large coffee, please. | Un café grande, por favor.
+long | largo | It's a long journey to Penzance. | Es un viaje largo hasta Penzance.
+a rope | una cuerda (no «ropa») | Tie the boat with a rope. | Ata la barca con una cuerda.
+clothes | ropa | I need some warm clothes. | Necesito ropa de abrigo.
+soap | jabón (no «sopa») | There's no soap in the bathroom. | No hay jabón en el baño.
+a mark | una nota, una marca (no «marco») | I got a good mark in English. | Saqué buena nota en Inglés.
+a notice | un aviso, un cartel (no «noticia») | There's a notice on the door. | Hay un aviso en la puerta.
+the news | las noticias (en singular) | The news is good. | Las noticias son buenas.
+a policy | una política, una póliza (no «policía») | The shop has a no-refund policy. | La tienda tiene una política de no devolver el dinero.
+an advertisement | un anuncio (no «advertencia») | I saw the advertisement on the bus. | Vi el anuncio en el autobús.
+a warning | una advertencia | There's a weather warning for tomorrow. | Hay aviso por mal tiempo para mañana.
+a commodity | una materia prima, un producto (no «comodidad») | Coffee is a valuable commodity. | El café es una materia prima valiosa.
+casual | informal (no «casual») | You can wear casual clothes. | Puedes ir con ropa informal.
+preservatives | conservantes (no «preservativos») | This jam has no preservatives. | Esta mermelada no lleva conservantes.
+a compromise | un acuerdo en el que ambos ceden (no «compromiso») | We reached a compromise in the end. | Al final llegamos a un acuerdo.
+an idiom | un modismo (no «idioma») | English is full of idioms. | El inglés está lleno de modismos.
+terrific | estupendo (no «terrorífico») | You did a terrific job. | Hiciste un trabajo estupendo.
+bizarre | raro, extraño (no «bizarro» de valiente) | I had a bizarre dream last night. | Anoche tuve un sueño rarísimo.

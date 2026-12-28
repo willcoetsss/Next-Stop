@@ -1,0 +1,4 @@
+__pycache__/
+node_modules/
+_proyecto/audio/tiempos-*.json
+_proyecto/logo/inner.txt.bak

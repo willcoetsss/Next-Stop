@@ -1,0 +1,778 @@
+@@ deck house | A2 | La casa
+a kettle | un hervidor | Put the kettle on and I'll get the cups. | Pon agua a hervir y yo saco las tazas.
+a tap | un grifo | The hot tap is on the left. | El grifo del agua caliente es el de la izquierda.
+a sink | un fregadero | The sink is full of dirty plates again. | El fregadero está otra vez lleno de platos sucios.
+a carpet | una moqueta | Please take your shoes off, the carpet is new. | Quítate los zapatos, por favor, que la moqueta es nueva.
+the curtains | las cortinas | Can you close the curtains? The sun's in my eyes. | ¿Puedes correr las cortinas? Me da el sol en los ojos.
+a duvet | un edredón nórdico | In winter I sleep under a really thick duvet. | En invierno duermo con un edredón muy gordo.
+a pillow | una almohada | This pillow is too hard for me. | Esta almohada es demasiado dura para mí.
+a wardrobe | un armario (para la ropa) | My coat's in the wardrobe, behind the door. | Mi abrigo está en el armario, detrás de la puerta.
+a cupboard | un armario (de cocina) | The glasses are in the cupboard above the sink. | Los vasos están en el armario de encima del fregadero.
+a chest of drawers | una cómoda | Your socks are in the chest of drawers. | Tus calcetines están en la cómoda.
+the heating | la calefacción | It's freezing in here. Is the heating on? | Aquí hace un frío que pela. ¿Está puesta la calefacción?
+a washing machine | una lavadora | In many British homes the washing machine is in the kitchen. | En muchas casas británicas la lavadora está en la cocina.
+a socket / a plug socket | un enchufe (de la pared) | Is there a socket near the bed? I need to charge my phone. | ¿Hay algún enchufe cerca de la cama? Tengo que cargar el móvil.
+the ground floor | la planta baja | We live on the ground floor, so we've got a little garden. | Vivimos en la planta baja, así que tenemos un jardincito.
+the rent | el alquiler | How much is the rent, and does it include bills? | ¿Cuánto es el alquiler? ¿Incluye los gastos?
+a landlady | una casera | My landlady lives next door. | Mi casera vive en la puerta de al lado.
+
+@@ deck leisure | A2 | Tiempo libre
+to go for a walk | dar un paseo | Shall we go for a walk by the harbour? | ¿Damos un paseo por el puerto?
+a flea market | un rastro, un mercadillo | I found this lamp at a flea market. | Encontré esta lámpara en un mercadillo.
+a charity shop | una tienda benéfica de segunda mano | She buys most of her clothes in charity shops. | Se compra casi toda la ropa en tiendas benéficas.
+to hang out | pasar el rato (con amigos) | We usually hang out at Kwame's house on Fridays. | Los viernes solemos pasar el rato en casa de Kwame.
+a gig | un concierto (de un grupo) | There's a gig at the pub tonight. | Esta noche hay un concierto en el pub.
+to have a lie-in | quedarse en la cama hasta tarde | On Sundays I like to have a lie-in. | Los domingos me gusta quedarme en la cama hasta tarde.
+a board game | un juego de mesa | Let's stay at home and play a board game. | Quedémonos en casa y juguemos a un juego de mesa.
+to bake | hacer bizcochos, pan… | My flatmate loves to bake when it rains. | A mi compañero de piso le encanta hacer bizcochos cuando llueve.
+an exhibition | una exposición | The exhibition was free, so we went twice. | La exposición era gratis, así que fuimos dos veces.
+to stay in | quedarse en casa, no salir | I'm tired. I want to stay in tonight. | Estoy cansada. Esta noche quiero quedarme en casa.
+to go out | salir (de fiesta) | We don't go out much in winter. | En invierno no salimos mucho.
+to meet up | quedar | Do you want to meet up after work? | ¿Quieres que quedemos después del trabajo?
+to go climbing | ir a escalar | They go climbing every Tuesday. | Van a escalar todos los martes.
+to join | apuntarse a (un club, un grupo) | I'm going to join a running club. | Me voy a apuntar a un club de corredores.
+a quiz night | una noche de concurso (en el pub) | Our team came last at the quiz night. | Nuestro equipo quedó el último en la noche de concurso.
+a takeaway | comida para llevar | Let's get a takeaway and watch a film. | Pidamos algo para llevar y veamos una peli.
+
+@@ deck travel | A2 | Viajar en tren y avión
+a single / a single ticket | un billete de ida | Two singles to Exeter, please. | Dos billetes de ida a Exeter, por favor.
+a return / a return ticket | un billete de ida y vuelta | A return is often cheaper than two singles. | Un billete de ida y vuelta suele ser más barato que dos de ida.
+a platform | un andén | Our train leaves from platform four. | Nuestro tren sale del andén cuatro.
+a timetable | un horario (de trenes, de clases) | The timetable changes on Sundays. | El horario cambia los domingos.
+a delay | un retraso | There's a delay because of the snow. | Hay un retraso por la nieve.
+to change trains | hacer transbordo | You have to change trains at Bristol. | Tienes que hacer transbordo en Bristol.
+to miss | perder (un tren, un vuelo) | Hurry up or we're going to miss the train! | ¡Date prisa o vamos a perder el tren!
+to get on | subirse (a un tren, un autobús) | People usually queue to get on the bus. | La gente suele hacer cola para subirse al autobús.
+to get off | bajarse (de un tren, un autobús) | We need to get off at the next stop. | Tenemos que bajarnos en la próxima parada.
+an aisle seat | un asiento de pasillo | I prefer an aisle seat because I've got long legs. | Prefiero un asiento de pasillo porque tengo las piernas largas.
+hand luggage | equipaje de mano | I only travel with hand luggage. | Solo viajo con equipaje de mano.
+a suitcase | una maleta | My suitcase is the blue one with the broken wheel. | Mi maleta es la azul con la rueda rota.
+a boarding pass | una tarjeta de embarque | Can I see your boarding pass, please? | ¿Me enseña la tarjeta de embarque, por favor?
+a gate | una puerta de embarque | Our flight leaves from gate twelve. | Nuestro vuelo sale de la puerta doce.
+a coach | un autocar | The coach is slower than the train, but it's cheaper. | El autocar es más lento que el tren, pero más barato.
+a railcard | una tarjeta de descuento para el tren | With a railcard, you pay less for your tickets. | Con una tarjeta de descuento pagas menos por los billetes.
+
+@@ deck places | A2 | Lugares y paisajes
+a harbour | un puerto (de barcos pequeños) | The boats come back to the harbour in the afternoon. | Los barcos vuelven al puerto por la tarde.
+a lighthouse | un faro | You can see the lighthouse from our window. | Desde nuestra ventana se ve el faro.
+a cliff | un acantilado | Don't stand so close to the edge of the cliff! | ¡No te pongas tan cerca del borde del acantilado!
+the coast | la costa | We drove along the coast to Cornwall. | Fuimos en coche por la costa hasta Cornualles.
+an island | una isla | You can walk to the island at low tide. | Se puede ir andando a la isla con la marea baja.
+a hill | una colina, una cuesta | The church is at the top of the hill. | La iglesia está en lo alto de la colina.
+a valley | un valle | There's a small river at the bottom of the valley. | Hay un río pequeño en el fondo del valle.
+a field | un campo, un prado | There are sheep in every field here. | Aquí hay ovejas en todos los prados.
+a wood / the woods | un bosque | We went for a walk in the woods. | Dimos un paseo por el bosque.
+a path | un camino, un sendero | Follow this path and you'll see the sea. | Sigue este camino y verás el mar.
+a village | un pueblo | The village has one pub and no shops. | El pueblo tiene un pub y ninguna tienda.
+a square | una plaza | There's a market in the square on Thursdays. | Los jueves hay mercado en la plaza.
+the view | las vistas | The view from the castle is amazing. | Las vistas desde el castillo son increíbles.
+crowded | abarrotado | The beach is less crowded in June. | En junio la playa está menos abarrotada.
+peaceful | tranquilo (un lugar) | It's a peaceful place, far from the main road. | Es un lugar tranquilo, lejos de la carretera principal.
+steep | empinado | The street is so steep that nobody cycles up it. | La calle es tan empinada que nadie la sube en bici.
+
+@@ deck weather | A2 | El tiempo y las estaciones
+a shower | un chubasco | It's only a shower, it'll stop soon. | Es solo un chubasco, parará pronto.
+drizzle | la llovizna | It isn't real rain, it's just drizzle. | No es lluvia de verdad, es solo llovizna.
+to pour | llover a cántaros | It's going to pour in a minute. Run! | Va a ponerse a llover a cántaros en un minuto. ¡Corre!
+foggy | con niebla | It was so foggy that we couldn't see the sea. | Había tanta niebla que no veíamos el mar.
+a breeze | una brisa | There's always a breeze on the beach. | En la playa siempre corre la brisa.
+a heatwave | una ola de calor | We had a heatwave in July and nobody could sleep. | En julio tuvimos una ola de calor y nadie podía dormir.
+boiling | con un calor horrible (informal) | It's boiling in here! Can you open a window? | ¡Aquí hace un calor horrible! ¿Puedes abrir una ventana?
+freezing | helado, con un frío que pela | The water is freezing, even in August. | El agua está helada, incluso en agosto.
+chilly | fresquito, frío | It gets chilly in the evening, so bring a jumper. | Por la noche refresca, así que tráete un jersey.
+the weather forecast / the forecast | el pronóstico del tiempo | The weather forecast says it'll be dry tomorrow. | El pronóstico dice que mañana no lloverá.
+sunny spells | ratos de sol | Tomorrow there will be cloud and some sunny spells. | Mañana habrá nubes y algunos ratos de sol.
+thunder | los truenos | My dog hates thunder and hides under the bed. | Mi perro odia los truenos y se esconde debajo de la cama.
+a rainbow | un arcoíris | Look, there's a rainbow over the harbour! | ¡Mira, hay un arcoíris encima del puerto!
+to get soaked | empaparse | Take an umbrella or you'll get soaked. | Llévate un paraguas o te vas a empapar.
+autumn | el otoño | The trees are beautiful in autumn. | Los árboles están preciosos en otoño.
+sun cream | crema solar | Put some sun cream on, even if it's cloudy. | Ponte crema solar, aunque esté nublado.
+
+@@ grammar a2-1 | A2 | Present continuous y present simple | Lo que haces ahora y lo que haces siempre
+El **present continuous** cuenta lo que pasa ahora mismo o en estos días. Se forma con *be* + verbo en *-ing*: *I'm cooking* = Estoy cocinando.
+
+|Persona|Afirmativa|Negativa|Pregunta
+|I|I'm working|I'm not working|Am I working?
+|he, she, it|she's working|she isn't working|Is she working?
+|you, we, they|they're working|they aren't working|Are they working?
+
+El **present simple** es para rutinas, costumbres y cosas que son verdad siempre: *I work in Bath* = Trabajo en Bath.
+
+En español decimos «¿Qué haces?» para las dos cosas. En inglés tienes que elegir:
+
+- *What are you doing?* = ¿Qué haces? (en este momento)
+- *What do you do?* = ¿A qué te dedicas?
+
+También usamos el continuo para situaciones temporales: *I'm living with my aunt this month* = Este mes vivo con mi tía.
+
+**Verbos de estado.** Algunos verbos no describen acciones, sino lo que sabes, quieres o sientes: *know, understand, want, need, like, love, believe, mean, belong*. Van en present simple aunque hables de ahora: *I need a towel* = Necesito una toalla.
+
+> *Have* y *think* cambian según el sentido. *I have a car* = Tengo un coche. *I'm having lunch* = Estoy comiendo. *I think it's nice* = Creo que es bonito. *I'm thinking about you* = Estoy pensando en ti.
+
+**Ortografía:** *make*, *making* (cae la -e); *sit*, *sitting* (se dobla la consonante); *lie*, *lying*.
+err:
+- «Llueve» (ahora) es *It's raining*. *It rains* significa que suele llover.
+- No digas *I'm wanting* ni *I'm knowing*: son verbos de estado, así que *I want*, *I know*.
+- No te comas el verbo be: *She is reading*, no *She reading*.
+- En las preguntas, el sujeto va después de *be*: *What are you doing?*, no *What you are doing?*
+ex:
+gap | I can't talk now. I ___ (drive). | 'm driving ; am driving | Está pasando ahora mismo: *be* + *-ing*.
+mc | Listen! Someone ___ the piano upstairs. | *is playing ; plays ; playing ; are playing | *Listen!* te sitúa en este momento, y *someone* es singular: *is playing*.
+table | La forma en -ing | Verbo, Forma en -ing | write = writing ; sit = sitting ; study = studying ; have = having ; run = running ; lie = lying | Cae la *-e* muda, se dobla la consonante en verbos cortos como *sit* y la *-y* se queda.
+gap | ___ you ___ (watch) this programme, or can I change the channel? | Are // watching | En las preguntas, *be* va antes del sujeto y el verbo lleva *-ing*.
+gap | They ___ (not sleep). I can hear them laughing. | aren't sleeping ; are not sleeping ; 're not sleeping | La negación va con *be*: *aren't* o *'re not*, nunca *don't sleeping*.
+order | ¿Qué está cocinando tu casera? | What is your landlady cooking? | *Be* se coloca antes del sujeto, aunque el sujeto tenga dos palabras.
+gap | I usually ___ (walk) to work, but this week I ___ (take) the bus because my foot hurts. | walk // 'm taking ; am taking | *Usually* marca la costumbre; *this week* marca algo temporal.
+mc | I ___ you. You're right. | am believing ; believing ; *believe ; believes | *Believe* es un verbo de estado y no va en continuo.
+gap | Sorry, what ___ this word ___ (mean)? | does // mean | *Mean* no lleva *-ing* y la pregunta en present simple necesita *does*.
+gap | Water ___ (boil) at a hundred degrees. | boils | Es una verdad general, así que present simple con *-s*.
+tr | No entiendo la pregunta. | I don't understand the question. ; I do not understand the question. | *Understand* es un verbo de estado: present simple aunque hables de ahora.
+mc | This soup ___ delicious! What's in it? | is tasting ; *tastes ; taste ; is taste | *Taste* con el sentido de «saber» describe un estado: *It tastes good*.
+gap | Nadia can't come to the phone. She ___ (have) a shower. | 's having ; is having | En *have a shower*, *have* es una acción y admite el continuo.
+gap | We ___ (have) two bathrooms in this house. | have ; have got ; 've got | Aquí *have* es «tener», un estado: nada de *we are having*.
+mc | ___ your flatmate eat meat? Yes, she eats everything. | Is ; Do ; *Does ; Has | Hablamos de una costumbre y el verbo está en infinitivo (*eat*): hace falta *does*.
+order | ¿A quién estás esperando? | Who are you waiting for? | La preposición *for* se queda al final, detrás del verbo.
+tr | Está lloviendo otra vez. | It's raining again. ; It is raining again. | El tiempo siempre lleva sujeto: *it*.
+gap | You look worried. What ___ you ___ (think) about? | are // thinking | *Think about* es estar dándole vueltas a algo: es una acción y va en continuo.
+gap | We ___ (paint) the kitchen this week, so we ___ (eat) in the living room for a few days. | 're painting ; are painting // 're eating ; are eating | Son situaciones temporales, solo de esta semana.
+mc | What ___? I'm a nurse. | *do you do ; are you doing ; you do ; are you do | Para preguntar por la profesión se dice *What do you do?*
+order | El agua caliente no funciona. | The hot water isn't working. | Es una avería de ahora, por eso va en continuo.
+tr | Mi hermano está viviendo con nosotros este mes. | My brother is living with us this month. ; My brother's living with us this month. ; My brother is staying with us this month. ; My brother's staying with us this month. ; This month my brother is living with us. ; This month my brother is staying with us. ; This month my brother's living with us. ; This month my brother's staying with us. | *This month* indica que es algo temporal.
+
+@@ grammar a2-2 | A2 | El pasado simple | Contar lo que hiciste ayer
+El **past simple** cuenta algo terminado: ayer, el sábado, en 2019. Sirve para «hice» y muchas veces también para «hacía».
+
+Es más fácil que en español, porque la forma es igual para todas las personas: *I worked, she worked, they worked*.
+
+|Tipo|Afirmativa|Negativa|Pregunta
+|Regular|I worked|I didn't work|Did you work?
+|Irregular|I went|I didn't go|Did you go?
+|be|I was, we were|I wasn't, we weren't|Were you?
+
+**Regulares:** añade *-ed*. *Play*, *played*; *like*, *liked*; *study*, *studied*; *stop*, *stopped*.
+
+**Irregulares:** hay que aprenderlos. Empieza por los más usados: *go*, *went*; *have*, *had*; *see*, *saw*; *buy*, *bought*; *take*, *took*; *come*, *came*.
+
+**Did lleva el pasado.** En negativas y preguntas, *did* ya dice que es pasado, así que el verbo vuelve a su forma base:
+
+- *Did you see it?* = ¿Lo viste?
+- *I didn't buy it.* = No lo compré.
+
+**Be no usa did:** *Were you at home?* = ¿Estabas en casa? *It wasn't cheap.* = No era barato.
+
+Cuando *who* o *what* es quien hace la acción, tampoco hay *did*: *Who called?* = ¿Quién llamó?
+
+> La terminación *-ed* casi nunca suena como «ed». *Worked* suena /wɜːkt/ y *played* suena /pleɪd/, con una sola sílaba. Solo se añade sílaba detrás de *t* o *d*: *wanted, needed*.
+err:
+- No marques el pasado dos veces: *I didn't go*, no *I didn't went*.
+- «¿Fuiste?» necesita *did*: *Did you go?*, no *You went?*
+- «Tenía 20 años» es *I was 20*, no *I had 20*.
+- «Nació» es *He was born*, con *be*, no *He born*.
+- No pronuncies *worked* como «güorked»: es una sola sílaba.
+ex:
+gap | We ___ (visit) an old ship on Saturday. | visited | Verbo regular: solo tienes que añadir *-ed*.
+mc | I ___ at home all weekend. | were ; *was ; be ; did | Con *I*, *he*, *she* e *it* se usa *was*.
+table | Verbos irregulares | Verbo, Pasado | go = went ; have = had ; see = saw ; buy = bought ; take = took ; think = thought ; write = wrote | Son irregulares muy frecuentes; apréndelos con una frase propia.
+gap | Where ___ you last night? I was at my cousin's. | were | Con *you* se usa *were*, y *be* hace la pregunta sin *did*.
+gap | I ___ (not see) Rhys at the party. | didn't see ; did not see | *Did* ya marca el pasado, así que el verbo es *see*, no *saw*.
+order | ¿Adónde fuisteis el sábado? | Where did you go on Saturday? | Palabra interrogativa + *did* + sujeto + verbo en forma base.
+mc | She ___ her keys in the pub. | *left ; leaved ; did left ; leaving | *Leave* es irregular: *left*. Sirve para «irse» y para «dejar».
+gap | ___ you ___ (enjoy) the gig? Yes, it was brilliant! | Did // enjoy | La respuesta está en pasado; la pregunta lleva *did* y el verbo en forma base.
+gap | I went to the exhibition yesterday, but it ___ (not be) very interesting. | wasn't ; was not | *Be* se niega solo, sin *didn't*.
+gap | The bus ___ (stop) and two people ___ (get) off. | stopped // got | *Stop* dobla la *p*; *get* es irregular.
+tr | Ayer no trabajé. | I didn't work yesterday. ; I did not work yesterday. ; Yesterday I didn't work. ; Yesterday I did not work. | *Didn't* + forma base: *didn't work*, no *didn't worked*.
+gap | We ___ (be) tired last night, so we ___ (stay) in and ___ (watch) a film. | were // stayed // watched | *Stay* conserva la *y* porque delante lleva vocal: *stayed*.
+mc | He ___ me a message at midnight. | sended ; did sent ; *sent ; was send | *Send* es irregular: *sent*.
+gap | How much ___ your jacket ___ (cost) when you bought it? | did // cost | *When you bought it* sitúa la pregunta en el pasado.
+order | No encontramos aparcamiento cerca del centro. | We didn't find a parking space near the centre. | «Aparcamiento» para un coche es *a parking space*; *a parking* no existe.
+gap | My grandad ___ (teach) me to play chess when I ___ (be) six. | taught // was | *Teach* es irregular, y la edad va siempre con *be*.
+mc | Who ___ this mural? I think it was Banksy. | did painted ; paint ; was paint ; *painted | *Who* es quien hace la acción, así que no hace falta *did*.
+gap | Yesterday I ___ (cut) my finger, so I ___ (put) a plaster on it. | cut // put | Algunos verbos cortos no cambian en pasado: *cut*, *put*, *hit*, *shut*.
+tr | ¿Compraste las entradas? | Did you buy the tickets? ; Did you get the tickets? | Las entradas y los billetes son *tickets*, y el verbo va en forma base.
+order | No supe qué decir. | I didn't know what to say. | «Qué decir» se traduce con *what to say*.
+mc | We ___ to the beach because it was raining. | didn't went ; *didn't go ; don't went ; weren't go | Después de *didn't* va la forma base: *go*.
+tr | Fuimos a una tienda benéfica y compré un abrigo. | We went to a charity shop and I bought a coat. ; We went to a charity shop, and I bought a coat. ; We went to a charity shop and I got a coat. | Repite *I*: si no, parece que el abrigo lo comprasteis entre todos.
+
+@@ grammar a2-3 | A2 | In, on, at | El «en» español en tres palabras
+Donde el español dice «en», el inglés elige entre *in*, *on* y *at*. La idea general: *in* es dentro, *on* es encima o tocando una superficie, y *at* es un punto concreto.
+
+|Preposición|Tiempo|Lugar
+|in|meses, años, estaciones, partes del día: *in May, in 2020, in the morning*|dentro, ciudades, países: *in the kitchen, in Exeter, in Spain*
+|on|días y fechas: *on Monday, on 5 June*|superficies y plantas: *on the table, on the second floor*
+|at|horas y momentos: *at six, at night, at the weekend*|puntos y sitios con una función: *at the door, at work, at the station*
+
+Ejemplos:
+
+- *The meeting is on Tuesday at ten.* = La reunión es el martes a las diez.
+- *She lives in Devon.* = Vive en Devon.
+- *I'm at the bus stop.* = Estoy en la parada.
+
+**Transportes.** En los que puedes caminar por dentro, *on*: *on the train, on the bus, on the plane*. En coche o taxi, *in*: *in the car, in a taxi*.
+
+**Arrive.** Se llega *in* a ciudades y países, y *at* a los demás sitios: *We arrived in Bath*, *We arrived at the airport*. Nunca *arrive to*.
+
+> No pongas preposición delante de *last, next, this* y *every*: *I saw her last Friday* = La vi el viernes pasado.
+
+En EE. UU. dicen *on the weekend*; en el Reino Unido, *at the weekend*.
+err:
+- «El lunes» lleva preposición: *on Monday*, no *the Monday* ni *in Monday*.
+- «Llegar a» no es *arrive to*: di *arrive in London* y *arrive at the station*.
+- «En el tren» es *on the train*; *in the train* te delata.
+- «Por la noche» es *at night*, pero «por la mañana» es *in the morning*.
+ex:
+gap | The train leaves ___ ten past nine. | at | Las horas van con *at*.
+gap | My English class is ___ Tuesdays. | on | Los días de la semana van con *on*.
+mc | My birthday is ___ August. | on ; at ; *in ; the | Con un mes solo, *in*. Con el día exacto cambia a *on*: *on 6 August*.
+table | ¿In, on o at? | Expresión, Preposición | the morning = in ; night = at ; Monday = on ; 7 May = on ; 2019 = in ; half past six = at ; summer = in | *At* para la hora, *on* para el día e *in* para periodos más largos. *At night* es la excepción.
+gap | I never drink coffee ___ night. | at | *At night* es una expresión fija, sin artículo.
+order | Tu billete está en la mesa. | Your ticket is on the table. | Está encima de una superficie: *on*.
+gap | She was born ___ 3 April ___ a small village. | on // in | Fecha con día, *on*; dentro de un pueblo o ciudad, *in*.
+mc | I'm waiting for you ___ the bus stop. | *at ; in ; on ; to | La parada es un punto donde esperas, no un sitio cerrado: *at*.
+gap | What do you usually do ___ the weekend? | at | En inglés británico, *at the weekend*. En EE. UU.: *on the weekend*.
+mc | I can't hear you very well. I'm ___ the train. | in ; *on ; at ; to | Trenes, autobuses y aviones van con *on*.
+gap | The toilets are ___ the first floor. | on | Las plantas de un edificio van con *on*. Ojo: *the first floor* es el primer piso, no la planta baja.
+tr | Estoy en casa. | I'm at home. ; I am at home. ; I'm home. ; I am home. | *At home* es una expresión fija: ni *the* ni *my*.
+gap | We went to the airport ___ a taxi. | in | En coches y taxis, *in*. Si quitas el artículo, es *by taxi*.
+gap | The museum opens ___ ten ___ Sundays. | at // on | La hora con *at* y el día con *on*.
+mc | When did you arrive ___ England? | *in ; to ; at ; on | *Arrive* no va nunca con *to*. Con países y ciudades, *in*.
+order | Hay mucha gente en la parada de autobús. | There are a lot of people at the bus stop. | *People* es plural: *there are*.
+gap | We arrived ___ the station five minutes late. | at | Se llega *at* a edificios y lugares concretos.
+tr | El concierto es el sábado por la noche. | The concert is on Saturday night. ; The gig is on Saturday night. ; The concert's on Saturday night. ; The gig's on Saturday night. ; The concert is on Saturday evening. ; The gig is on Saturday evening. ; The concert's on Saturday evening. ; The gig's on Saturday evening. | Al nombrar el día manda *on*: *on Saturday night*, aunque digamos *at night*.
+mc | I finished my exams ___ last Friday. | on ; in ; at ; *(nada) | Delante de *last*, *next*, *this* y *every* no va preposición.
+gap | There's a map of Devon ___ the wall and some flowers ___ a vase. | on // in | Lo que cuelga de la pared la toca: *on*. Las flores están dentro del jarrón: *in*.
+order | La vi en una foto antigua. | I saw her in an old photo. | En fotos y dibujos se dice *in*, no *on*.
+tr | Llegaron al hotel por la noche. | They arrived at the hotel at night. ; They got to the hotel at night. ; They reached the hotel at night. ; They arrived at the hotel in the evening. ; They got to the hotel in the evening. ; They reached the hotel in the evening. | *Arrive at*, pero *get to*. «Por la noche» puede ser *at night* o, si no es tarde, *in the evening*.
+
+@@ grammar a2-4 | A2 | Comparativos y superlativos | Más grande, mejor, el más bonito
+En español casi todo se compara con «más». En inglés depende de lo larga que sea la palabra.
+
+|Tipo|Adjetivo|Comparativo|Superlativo
+|Una sílaba|cheap|cheaper|the cheapest
+|Vocal + consonante|big|bigger|the biggest
+|Acabado en -y|easy|easier|the easiest
+|Dos o más sílabas|crowded|more crowded|the most crowded
+|Irregulares|good, bad, far|better, worse, further|the best, the worst, the furthest
+
+**«Que» es than:** *The bus is cheaper than the train* = El autobús es más barato que el tren.
+
+Después de *than*, en la lengua hablada, usa *me, him, her, us, them*: *She's older than me* = Es mayor que yo.
+
+**«Tan… como» es as… as:** *It's as cold as yesterday* = Hace tanto frío como ayer. En negativo es muy común: *It isn't as big as London* = No es tan grande como Londres.
+
+**«El más… de» un lugar es the…-est in:** *the best pub in Plymouth* = el mejor pub de Plymouth.
+
+**«Mucho más» es much:** *much better* = mucho mejor. *A bit* sirve para «un poco»: *a bit cheaper* = un poco más barato.
+
+> Para decir que algo aumenta poco a poco, repite el comparativo: *It's getting darker and darker* = Está cada vez más oscuro.
+
+También existe *less*, pero con adjetivos cortos suena mejor *not as… as*: *It isn't as hot as Seville* = Hace menos calor que en Sevilla.
+err:
+- No juntes *more* con *-er*: *cheaper*, no *more cheaper*.
+- «Más grande que» lleva *than*, no *that* ni *as*: *bigger than*.
+- «El mejor de la ciudad» es *the best in the city*, no *of the city*.
+- «Mucho mejor» es *much better*, no *very better*.
+- «Peor» es *worse* y «el peor», *the worst*. *More bad* no existe.
+ex:
+gap | Plymouth is ___ (big) than Exeter. | bigger | Una sílaba con vocal + consonante: se dobla la *g*.
+mc | This path is ___ than the other one. | more easy ; *easier ; easyer ; the easiest | Los adjetivos acabados en *-y* cambian a *-ier*.
+table | Tres grados | Adjetivo, Comparativo, Superlativo | nice = nicer , the nicest ; hot = hotter , the hottest ; busy = busier , the busiest ; good = better , the best ; bad = worse , the worst ; expensive = more expensive , the most expensive | Cortos con *-er* y *-est*, largos con *more* y *most*. *Good* y *bad* son irregulares.
+gap | Today is ___ (hot) than yesterday. | hotter | *Hot* dobla la *t*, igual que *big* dobla la *g*.
+gap | This is the ___ (old) pub in the village. | oldest | *The* y un grupo con el que comparar (*in the village*): superlativo.
+order | Este hotel es más caro que el nuestro. | This hotel is more expensive than ours. | *Expensive* es largo y lleva *more*. «El nuestro» es *ours*, sin *the*.
+mc | My room is ___ yours. | as big than ; so big than ; *as big as ; bigger that | «Tan… como» se dice con *as* las dos veces.
+gap | The weather here is ___ (bad) than in Málaga. | worse | *Bad* es irregular: *worse*, *the worst*.
+gap | It was the ___ (beautiful) beach of the whole trip. | most beautiful | *Beautiful* tiene tres sílabas, así que necesita *most*.
+tr | Mi hermano es más alto que yo. | My brother is taller than me. ; My brother's taller than me. ; My brother is taller than I am. ; My brother's taller than I am. | Lo normal al hablar es *than me*.
+gap | The bus isn't as fast ___ the train. | as | La pareja es *as… as*, también en negativo.
+mc | It's the best café ___ the village. | *in ; than ; that ; as | Con lugares, el «de» español del superlativo es *in*.
+gap | Which walk is ___ (easy), the coast path or this one? | easier | Comparas solo dos cosas: comparativo.
+gap | This village is much ___ (peaceful) than the city. | more peaceful | Dos sílabas y no acaba en *-y*: *more*.
+order | Es el peor café de la ciudad. | It's the worst coffee in the city. | «De la ciudad» es *in the city*.
+gap | You speak English much ___ (good) than last year. | better | Aquí modifica a un verbo, y «mejor» sigue siendo *better*.
+mc | The island is ___ quieter in winter. | very ; *much ; more ; most | Delante de un comparativo va *much*, nunca *very*. Y *quiet*, aunque tiene dos sílabas, hace *quieter*.
+tr | Es la playa más bonita de Devon. | It's the most beautiful beach in Devon. ; It is the most beautiful beach in Devon. ; It's the prettiest beach in Devon. ; It is the prettiest beach in Devon. ; It's the loveliest beach in Devon. ; It is the loveliest beach in Devon. ; It's the nicest beach in Devon. ; It is the nicest beach in Devon. | El superlativo va delante del nombre, y «de Devon» es *in Devon*.
+gap | It was cold at six, and now it's getting ___ and ___ (cold). | colder // colder | «Cada vez más» se dice repitiendo el comparativo.
+mc | There are three walks. Which one is ___? | the most short ; the more short ; *the shortest ; shortest than | Hay tres para elegir y *short* es corto: *the shortest*.
+order | Este camino no es tan empinado como el otro. | This path isn't as steep as the other one. | «Tan… como» es *as… as*, y «el otro» suele ser *the other one*, con *one* en lugar del nombre.
+tr | Este es el mejor sitio para ver el mar. | This is the best place to see the sea. ; This is the best spot to see the sea. ; This is the best place for seeing the sea. ; This is the best place to look at the sea. ; This is the best place to watch the sea. | *Best* ya es superlativo: nada de *most best*.
+
+@@ grammar a2-5 | A2 | El futuro | Going to, will y present continuous
+En español dices «mañana voy», «mañana iré» o «mañana voy a ir» casi sin pensar. En inglés hay tres formas principales, y cada una dice algo distinto.
+
+|Forma|Cuándo|Ejemplo
+|be going to + verbo|intenciones y cosas que ves venir|*I'm going to buy a tent* = Voy a comprar una tienda de campaña
+|present continuous|planes cerrados con alguien o con fecha|*I'm meeting Leah at six* = He quedado con Leah a las seis
+|will + verbo|decisiones del momento, promesas, opiniones|*I'll open the window* = Ya abro yo la ventana
+
+**Will** es igual para todas las personas. Casi siempre se contrae: *I'll, you'll, she'll, they'll*. En negativo, *won't*: *It won't rain* = No lloverá.
+
+**Going to** lleva el verbo *be*, que sí cambia: *I'm going to, she's going to, are you going to…?*
+
+Compara:
+
+- Suena el timbre. *I'll get it!* = ¡Voy yo! (lo decides ahora)
+- *I'm going to look for a new flat* = Voy a buscar otro piso (ya lo tenías pensado)
+- *We're flying to Bristol on Friday* = El viernes volamos a Bristol (tienes los billetes)
+
+Para ofrecerte a hacer algo, el español usa el presente («te ayudo»). El inglés usa *will*: *I'll help you*.
+
+> Con *I think* e *I don't think* suele ir *will*: *I think you'll like it* = Creo que te gustará. La negación va en *think*: *I don't think it'll rain* = Creo que no lloverá.
+err:
+- «Te llamo luego» es *I'll call you later*, no *I call you later*.
+- *Will* no lleva *to*: *I will go*, no *I will to go*.
+- No te dejes el *be*: *I'm going to buy it*, no *I going to buy it*.
+- «El sábado ceno con mis padres» es *I'm having dinner with my parents on Saturday*, no *I have dinner*.
+ex:
+gap | We ___ going to stay in Penzance for a week. | 're ; are | *Going to* necesita siempre el verbo *be* delante.
+mc | Don't get up, I ___ the door! | *'ll answer ; answer ; will to answer ; answering | Lo decides en ese momento: *I'll*. Y detrás de *will* no va *to*.
+table | Formas cortas | Forma larga, Forma corta | I will = I'll ; she will = she'll ; they will = they'll ; will not = won't ; I am going to = I'm going to ; it is going to = it's going to | Al hablar se usan casi siempre las formas cortas. *Won't* es la única que cambia de vocal.
+gap | What ___ you going to do next summer? | are | En la pregunta, *be* se adelanta al sujeto.
+gap | I promise I ___ (not tell) anyone. | won't tell ; will not tell ; 'm not going to tell ; am not going to tell | Para prometer, lo más natural es *will*: *I won't*.
+order | Vamos a alquilar una tabla de surf. | We're going to hire a surfboard. | Alquilar algo por un rato es *hire*; un piso se alquila con *rent*.
+gap | Look at those black clouds! It ___ (rain). | 's going to rain ; is going to rain | Ves la prueba delante: *going to*.
+mc | I ___ Jess tomorrow at six. It's in my diary. | meeting ; *'m meeting ; will to meet ; am meet | Una cita ya cerrada va en present continuous.
+gap | I think it ___ (be) sunny on Friday. | 'll be ; will be ; 's going to be ; is going to be | Después de *I think* lo habitual es *will*.
+gap | Wait for me! I ___ (be) there in five minutes. | 'll be ; will be | «Estoy ahí en cinco minutos» lleva *will*, no presente.
+tr | Voy a aprender a surfear. | I'm going to learn to surf. ; I am going to learn to surf. ; I'm going to learn how to surf. ; I am going to learn how to surf. | Es una intención: *going to*. *Surf* ya es un verbo.
+mc | That bag looks heavy. I ___ you. | help ; helping ; *'ll help ; will helping | «Te ayudo» es un ofrecimiento, y en inglés se ofrece con *will*.
+gap | We aren't ___ (go) away this year. It's too expensive. | going ; going to go | Con *go* se suele decir solo *going*, para no repetir *going to go*.
+gap | ___ you ___ (do) anything on Monday? If not, come to the beach with us. | Are // doing ; going to do | Preguntas por los planes de alguien: *Are you doing…?*
+order | Creo que hoy no va a llover. | I don't think it'll rain today. | El inglés pone la negación en *think*, no en el segundo verbo.
+gap | I'm tired. I think I ___ (go) to bed. | 'll go ; will go ; 'm going to go ; am going to go | Lo decides mientras hablas, así que lo más natural es *I'll go*.
+mc | You ___ love Cornwall! It's beautiful. | *'re going to ; going to ; will to ; are go to | *Going to* sin *be* está incompleto.
+gap | Don't worry, the water ___ (not be) very cold in August. | won't be ; will not be ; isn't going to be ; is not going to be ; 's not going to be | El negativo de *will* es *won't*.
+tr | Mañana ceno con Priya. | I'm having dinner with Priya tomorrow. ; I am having dinner with Priya tomorrow. ; Tomorrow I'm having dinner with Priya. ; Tomorrow I am having dinner with Priya. ; I'm going to have dinner with Priya tomorrow. ; I am going to have dinner with Priya tomorrow. ; Tomorrow I'm going to have dinner with Priya. ; I'm having supper with Priya tomorrow. | El presente español para planes cerrados es present continuous en inglés.
+order | ¿Vienes a la playa el lunes? | Are you coming to the beach on Monday? | Es un plan: *Are you coming…?*, no *Do you come…?*
+mc | What time ___ tomorrow? | you are leaving ; do you leaving ; *are you leaving ; will you to leave | En la pregunta, *are* va antes de *you*.
+tr | Te llamaré esta noche. | I'll call you tonight. ; I will call you tonight. ; I'll phone you tonight. ; I'll ring you tonight. ; I'll give you a call tonight. ; I'll give you a ring tonight. ; I'll call you this evening. ; I will phone you tonight. ; I will ring you tonight. ; I'll phone you this evening. ; I'll ring you this evening. ; I'm going to call you tonight. | Es una promesa: *will*. En inglés británico también se dice *ring*.
+
+@@ placement
+a2-1 | I ___ your landlady. Which house does she live in? | *don't know | 'm not knowing | not know | doesn't know
+a2-2 | We ___ to the market because it was closed. | didn't went | *didn't go | weren't go | not went
+a2-3 | The train arrives ___ Exeter ___ six o'clock. | to / at | at / in | *in / at | on / to
+a2-4 | This hotel is ___ than the one near the harbour. | more cheap | the cheapest | *cheaper | as cheap
+a2-5 | Your bag looks heavy. I ___ you with it. | help | *'ll help | going to help | will to help
+
+@@ culture u7 | Una casa llena de sorpresas
+En muchas casas inglesas te esperan moqueta por todas partes, dos grifos separados (uno hiela y el otro quema) y ventanas sin persianas: en verano amanece antes de las cinco, así que las cortinas importan. En el baño no hay enchufes normales, solo a veces uno para la maquinilla de afeitar, y la luz se enciende tirando de una cuerda o desde fuera. Y si un aparato no funciona, mira el enchufe: casi todos tienen su propio interruptor.
+
+@@ culture u8 | Banksy y las tiendas benéficas
+Bristol es la ciudad de Banksy, el artista callejero que nunca ha querido confirmar quién es. Empezó pintando aquí y varios de sus murales siguen en la calle, entre casas y oficinas. Otra afición muy británica no cuesta mucho: rebuscar en las *charity shops*. Venden ropa, libros y vajilla que dona la gente, y el dinero va a una causa, como la investigación del cáncer. Presumir de haber pagado poco está muy bien visto.
+
+@@ culture u9 | Sobrevivir al tren británico
+En la taquilla te preguntarán: *Single or return?* Un *return* puede costar casi lo mismo que un *single*, así que compara. Viajar *off-peak*, fuera de la hora punta, sale más barato, y con una *railcard* te ahorras un tercio en la mayoría de los billetes. Los retrasos son tema nacional de conversación. Y cuando oigas *Mind the gap*, mira al suelo: te avisan del hueco entre el tren y el andén.
+
+@@ culture u10 | La guerra de la nata y la mermelada
+Un *cream tea* no es té con nata: es una tetera acompañada de *scones*, mermelada de fresa y *clotted cream*, una nata tan espesa que se unta. Hasta aquí, todos de acuerdo. En Devon se pone primero la nata y encima la mermelada; en Cornualles, justo al revés. El río Tamar, junto a Plymouth, separa los dos bandos. Se discute medio en broma, pero fíjate bien en qué lado estás antes de untar.
+
+@@ culture u11 | Puentes de lunes, con lluvia o sin ella
+Los *bank holidays* son los festivos británicos. Se llaman así porque antiguamente ese día cerraban los bancos. Varios caen siempre en lunes, como el primero y el último de mayo y el último de agosto en Inglaterra, así que el puente viene ya montado. La tradición manda ir a la playa haga el tiempo que haga. Si ves a una familia comiendo sándwiches dentro del coche mientras diluvia, no les pasa nada: están de fiesta.
+
+@@ dialog landlady | A2 | Moving in | Mrs Whitcombe | casera | formal | bf_isabella
+desc: Acabas de llegar a Bath y te mudas a una habitación alquilada. Tu casera, la señora Whitcombe, te abre la puerta y te enseña la casa.
+vocab: to pour = llover a cántaros ; a carpet = una moqueta ; a cupboard = un armario de cocina ; a switch = un interruptor ; a cord = una cuerda ; a blanket = una manta
+phrases: Could you take your shoes off, please? = ¿Puedes quitarte los zapatos, por favor? ; Help yourself. = Sírvete tú mismo. ; Is your room warm enough? = ¿No pasas frío en la habitación? ; I'm starving! = ¡Me muero de hambre!
+n1: Hello, come in! Look at you, you're wet. Is it raining again? || ¡Hola, pasa! Mírate, estás empapado. ¿Está lloviendo otra vez?
++ Yes, it's pouring! Where can I leave my umbrella? || Sí, ¡está diluviando! ¿Dónde puedo dejar el paraguas? >> n2
++ Yes, and I haven't got an umbrella. Sorry about the water! || Sí, y no tengo paraguas. ¡Perdón por el agua! >> n2
+- Yes, it rains a lot now. || Sí, ahora llueve mucho. !! Está pasando en este momento, así que necesitas el continuo: *it's raining a lot*.
+n2: Don't worry, just leave your things here by the door. And could you take your shoes off, please? The carpet's new. || No te preocupes, deja tus cosas aquí, junto a la puerta. ¿Y puedes quitarte los zapatos, por favor? La moqueta es nueva.
+- Of course. I take off them now. || Claro. Me los quito ahora. !! El pronombre va en medio: *take them off*. Y como lo decides ahora: *I'll take them off now*.
++ Of course. It's a lovely carpet. || Claro. Es una moqueta muy bonita. >> n3
++ Yes, no problem. My socks are dry, at least! || Sí, sin problema. ¡Por lo menos tengo los calcetines secos! >> n3
+n3: Lovely, thank you. Now, this is the kitchen, and I'm just making some tea. Do you drink tea? || Estupendo, gracias. Bueno, esta es la cocina, y justo estoy haciendo té. ¿Tomas té?
++ Yes, I love it, but I drink it without milk. || Sí, me encanta, pero lo tomo sin leche. >> n4
+- Yes, I'm liking tea very much. || Sí, me gusta mucho el té. !! *Like* es un verbo de estado y no va en continuo: *I like tea very much*.
++ Not really. I usually drink coffee. || La verdad es que no. Normalmente tomo café. >> n4
+n4: Well, nobody's perfect! There's tea and coffee in this cupboard, so help yourself. Now, let's go upstairs. This is your room, and the bathroom's here. Any questions? || Bueno, ¡nadie es perfecto! En este armario hay té y café, así que sírvete. Ahora vamos arriba. Esta es tu habitación, y aquí está el baño. ¿Alguna pregunta?
++ Yes. How do I turn on the bathroom light? I can't see a switch. || Sí. ¿Cómo enciendo la luz del baño? No veo ningún interruptor. >> n5
++ Yes. Is there a socket in the bathroom? I need to dry my hair. || Sí. ¿Hay algún enchufe en el baño? Tengo que secarme el pelo. >> n6
+- Yes. How do I open the hot tap? || Sí. ¿Cómo abro el grifo del agua caliente? !! Los grifos no se abren con *open*: se dice *turn on the tap*.
+n5: Ah, you pull this cord. There, you see? It's safer near the water. Now, how's your room? Is it warm enough? || Ah, tiras de esta cuerda. Ya está, ¿ves? Es más seguro cerca del agua. Bueno, ¿qué tal tu habitación? ¿No hace frío?
++ It's perfect, thank you. And the view is beautiful. || Está perfecta, gracias. Y las vistas son preciosas. >> n7
+- I have a bit of cold, actually. || La verdad es que tengo un poco de frío. !! El frío va con *be*: *I'm a bit cold*. *I have a cold* significa «estoy resfriado».
++ I'm a bit cold, actually. Is the heating on? || La verdad es que tengo un poco de frío. ¿Está puesta la calefacción? >> n7
+n6: Oh no, not in the bathroom. It's dangerous near the water. Use the one next to your bed. And is the room warm enough for you? || Uy, no, en el baño no. Es peligroso cerca del agua. Usa el que está junto a la cama. ¿Y no hace frío en la habitación?
+- No, it makes cold in here. || No, aquí hace frío. !! «Hace frío» no se dice con *make*, sino con *it is*: *it's cold in here*.
++ Yes, it's fine, thanks. It's very cosy. || No, está bien, gracias. Es muy acogedora. >> n7
++ It's a bit cold in here, actually. || La verdad es que aquí hace un poco de frío. >> n7
+n7: Well, there's an extra blanket in the wardrobe, just in case. I'm cooking a shepherd's pie tonight. Would you like some? || Bueno, en el armario hay una manta de más, por si acaso. Esta noche voy a hacer un pastel de carne con puré. ¿Te apetece?
++ Yes, please! I'm starving. || ¡Sí, por favor! Me muero de hambre. >> n8
+- Yes, please! I have a lot of hunger. || ¡Sí, por favor! Tengo mucha hambre. !! El hambre también va con *be*: *I'm very hungry* o *I'm starving*.
++ That's very kind, but I'm meeting a friend for dinner. || Es usted muy amable, pero he quedado para cenar con un amigo. >> n8
+n8: All right, dear. Now, here are your keys. Welcome to Bath! || Muy bien, cielo. Toma, aquí tienes las llaves. ¡Bienvenido a Bath!
+
+@@ dialog weekend | A2 | How was your weekend? | Femi | compañero de trabajo | informal | bm_lewis
+desc: Es lunes por la mañana en una oficina de Bristol. Tu compañero Femi te pregunta por el fin de semana mientras espera el café.
+vocab: a record player = un tocadiscos ; a gig = un concierto ; a mural = un mural ; a climbing wall = un rocódromo ; a quiz night = una noche de concurso ; a flea market = un mercadillo
+phrases: How was your weekend? = ¿Qué tal el fin de semana? ; to be honest = la verdad ; Did you go on your own? = ¿Fuiste solo? ; Maybe next time. = Otra vez será.
+n1: Morning! How was your weekend? || ¡Buenas! ¿Qué tal el fin de semana?
++ Really good, thanks. How was yours? || Muy bien, gracias. ¿Y el tuyo? >> n2
++ A bit boring, to be honest. I stayed in on Saturday. || Un poco aburrido, la verdad. El sábado me quedé en casa. >> n3
+- Very good. I passed it very well. || Muy bien. Lo pasé muy bien. !! «Pasarlo bien» es *have a good time*: *I had a really good time*. *Pass* es aprobar o pasar por delante.
+n2: Mine was great! I found an old record player at a flea market. It doesn't work, but I love it. What did you do? || ¡El mío, genial! Encontré un tocadiscos viejo en un mercadillo. No funciona, pero me encanta. ¿Tú qué hiciste?
+- I went of shopping with my sister. || Me fui de compras con mi hermana. !! «Ir de compras» es *go shopping*, sin preposición: *I went shopping*.
++ I went on a street art tour. I saw some Banksys! || Hice una ruta de arte urbano. ¡Vi varios Banksys! >> n4
++ I went climbing with some friends. || Fui a escalar con unos amigos. >> n5
+n3: Oh no! I went to a gig on Saturday and it was brilliant. Did you do anything on Sunday? || ¡Vaya! Yo fui a un concierto el sábado y estuvo genial. ¿Hiciste algo el domingo?
++ Yes, I went for a walk and took photos of the murals. || Sí, di un paseo e hice fotos de los murales. >> n4
+- Yes, I did a walk by the harbour. || Sí, di un paseo por el puerto. !! «Dar un paseo» es *go for a walk*: *I went for a walk by the harbour*.
++ No, I just watched old comedies on the sofa. || No, solo estuve viendo comedias antiguas en el sofá. >> n6
+n4: Nice! My cousin lives opposite one of those murals. There are always tourists outside her door. Did you go on your own? || ¡Qué bien! Mi prima vive enfrente de uno de esos murales. Siempre hay turistas en su puerta. ¿Fuiste solo?
++ No, I went with someone from my English class. || No, fui con alguien de mi clase de inglés. >> n6
++ Yes, but I met some nice people. || Sí, pero conocí a gente maja. >> n6
+- Yes, but I knew some nice people. || Sí, pero conocí a gente maja. !! «Conocer» a alguien por primera vez es *meet*: *I met some nice people*. *I knew* significa que ya los conocías.
+n5: Wow, that's brave! I tried it once and I fell after ten seconds. Where did you go? || ¡Hala, qué valiente! Yo lo probé una vez y me caí a los diez segundos. ¿Adónde fuisteis?
+- We was in a climbing centre near the river. || Estuvimos en un centro de escalada cerca del río. !! Con *we* se usa *were*: *we were at a climbing centre*. O más natural: *we went to a climbing centre*.
++ To an indoor climbing wall near the centre. || A un rocódromo cubierto cerca del centro. >> n6
++ To a climbing centre in an old church. It was amazing! || A un centro de escalada en una iglesia antigua. ¡Fue increíble! >> n6
+n6: Sounds good to me! Listen, some of us are going to a quiz night on Thursday. Do you want to come? || ¡Buen plan! Oye, unos cuantos vamos a una noche de concurso el jueves. ¿Te apuntas?
++ Yes, I'd love to! What time does it start? || ¡Sí, me encantaría! ¿A qué hora empieza? >> n7
++ I'm busy on Thursday, sorry. Maybe next time? || El jueves no puedo, lo siento. ¿Otro día? >> n8
+- Yes! At what hour starts? || ¡Sí! ¿A qué hora empieza? !! «A qué hora» es *what time*, y la pregunta necesita *does*: *What time does it start?*
+n7: Half past seven, at the pub on the corner. We need you. Last time we didn't get one sports question right! || A las siete y media, en el pub de la esquina. Te necesitamos. ¡La última vez no acertamos ni una de deportes!
+n8: No problem, they do it every month. Right, the coffee's ready. Do you want one? || No pasa nada, lo hacen todos los meses. Bueno, ya está el café. ¿Quieres uno?
+
+@@ dialog station | A2 | At the ticket office | Derek | empleado de la taquilla | formal | bm_george
+desc: Estás en la estación de Exeter y quieres ir a Penzance. Te acercas a la taquilla y hablas con Derek, el empleado.
+vocab: a single = un billete de ida ; a return = un billete de ida y vuelta ; a railcard = una tarjeta de descuento ; a platform = un andén ; a receipt = un recibo ; direct = directo
+phrases: Could I have a return to Penzance, please? = ¿Me da uno de ida y vuelta a Penzance, por favor? ; Here you are. = Aquí tiene. ; Which platform is it? = ¿Qué andén es? ; The train is running late. = El tren va con retraso.
+n1: Good morning. How can I help you? || Buenos días. ¿En qué puedo ayudarle?
++ Good morning. I'd like a ticket to Penzance, please. || Buenos días. Quería un billete a Penzance, por favor. >> n2
+- Hello. I want a ticket of go and return to Penzance. || Hola. Quiero un billete de ida y vuelta a Penzance. !! «Ida y vuelta» es una sola palabra: *a return*. Y *I'd like* suena mucho más amable que *I want*.
++ Hello. Could I have a return to Penzance, please? || Hola. ¿Me da uno de ida y vuelta a Penzance, por favor? >> n3
+n2: Certainly. Single or return? || Por supuesto. ¿Solo ida, o ida y vuelta?
+- Only to go, please. || Solo de ida, por favor. !! «Solo ida» es *a single*: *Just a single, please*. *To go* suena a café para llevar.
++ A return, please. || Ida y vuelta, por favor. >> n3
++ Just a single, please. || Solo ida, por favor. >> n4
+n3: A return to Penzance. And when are you coming back? || Ida y vuelta a Penzance. ¿Y cuándo vuelve?
++ On Sunday evening. || El domingo por la tarde. >> n4
++ Tomorrow, at about six. || Mañana, sobre las seis. >> n4
+- The Sunday by the evening. || El domingo por la tarde. !! Los días van con *on* y sin artículo: *on Sunday evening*.
+n4: Right. Have you got a railcard? || Muy bien. ¿Tiene tarjeta de descuento?
+- Yes, take it. || Sí, tome. !! *Take it* suena a orden. Al dar algo se dice *Here you are*.
++ Yes, here you are. || Sí, aquí tiene. >> n5
++ No, I haven't. What is it? || No. ¿Qué es? >> n6
+n5: Lovely, that's a third off. Now, the next train is running about twenty minutes late, I'm afraid. || Estupendo, un tercio menos. A ver, me temo que el próximo tren lleva unos veinte minutos de retraso.
++ That's all right. Which platform is it? || No pasa nada. ¿Qué andén es? >> n7
+- That's all right. From what platform goes out? || No pasa nada. ¿De qué andén sale? !! Para un tren, «salir» es *leave*, y la pregunta necesita *does*: *Which platform does it leave from?*
++ OK. Do I have to change trains? || Vale. ¿Tengo que hacer transbordo? >> n7
+n6: It's a card that makes most tickets a third cheaper. You can buy one online for your next trip. And I'm afraid the next train is running twenty minutes late. || Es una tarjeta con la que la mayoría de los billetes cuestan un tercio menos. Puede comprarla por internet para el próximo viaje. Y me temo que el próximo tren lleva veinte minutos de retraso.
++ I see, thank you. Which platform does it leave from? || Entiendo, gracias. ¿De qué andén sale? >> n7
++ Never mind. Is it a direct train? || Da igual. ¿Es un tren directo? >> n7
+- No problem, I expect in the café. || Ningún problema, espero en la cafetería. !! «Esperar» un tren es *wait*: *I'll wait in the café*. *Expect* es contar con que algo pase.
+n7: Platform one, just through there. It's a direct train, so stay on until the last stop. Are you paying by card? || Andén uno, justo por ahí. Es directo, así que no se baje hasta la última parada. ¿Va a pagar con tarjeta?
++ Yes, please. Could I have a receipt? || Sí, por favor. ¿Me da un recibo? >> n8
+- Yes, with card. And can I have the ticket of the payment? || Sí, con tarjeta. ¿Y me da el tique del pago? !! El tique de compra es *a receipt*; *ticket* es el billete. Y se paga *by card*.
++ Yes. And thanks for your help. || Sí. Y gracias por su ayuda. >> n8
+n8: There we are. That's your ticket, and that's your receipt. Mind the gap, and have a good journey! || Ya está. Este es su billete y este, el recibo. Cuidado con el hueco al subir, ¡y buen viaje!
+
+@@ dialog tourist | A2 | The best cream tea | Bethan | turista galesa | informal | bf_emma
+desc: Llevas unos meses viviendo en Plymouth. Estás en el Hoe, el paseo con vistas al mar, y una turista galesa te pide consejo.
+vocab: a cream tea = té con scones, nata y mermelada ; the harbour = el puerto ; the view = las vistas ; a scone = un bollito para el té ; steep = empinado ; jam = mermelada
+phrases: It's the best in the city. = Es el mejor de la ciudad. ; It's not as expensive as the hotel. = No es tan caro como el hotel. ; on foot = a pie ; You're a star! = ¡Eres un sol!
+n1: Excuse me, are you from here? I'm looking for a nice place for a cream tea. || Perdona, ¿eres de aquí? Estoy buscando un sitio bonito para tomar un cream tea.
+- No, I'm not of here, but I know a good café. || No, no soy de aquí, pero conozco una buena cafetería. !! El origen va con *from*: *I'm not from here*.
++ No, but I live here, and I know a good café. || No, pero vivo aquí y conozco una buena cafetería. >> n2
++ Not exactly, but I know a few places. || No exactamente, pero conozco unos cuantos sitios. >> n2
+n2: Brilliant! So where should I go? || ¡Estupendo! ¿Y adónde voy?
++ Go to the little café by the harbour. It's the best in the city. || Ve a la cafetería pequeña que hay junto al puerto. Es la mejor de la ciudad. >> n3
+- The café of the harbour is the better of the city. || La cafetería del puerto es la mejor de la ciudad. !! «El mejor» es *the best*, y con lugares se usa *in*: *the best in the city*.
++ There are two by the harbour. The blue one is nicer, but it's more expensive. || Hay dos junto al puerto. La azul es más bonita, pero es más cara. >> n4
+n3: Lovely! Is it expensive? || ¡Qué bien! ¿Es cara?
++ A bit, but it's cheaper than the cafés on this street. || Un poco, pero es más barata que las cafeterías de esta calle. >> n5
++ Not really. It's not as expensive as the hotel. || No mucho. No es tan cara como el hotel. >> n5
+- No, it's more cheap than the others. || No, es más barata que las otras. !! *Cheap* es corto y lleva *-er*: *cheaper than the others*.
+n4: Hmm. And is the other one good too? || Mmm. ¿Y la otra también está bien?
+- Yes, but it's not so good than the blue one. || Sí, pero no es tan buena como la azul. !! «Tan… como» es *as… as*: *it's not as good as the blue one*.
++ Yes. The scones there are bigger, actually. || Sí. De hecho, los scones de allí son más grandes. >> n5
++ It's fine, but the view isn't as good. || Está bien, pero las vistas no son tan buenas. >> n5
+n5: Right, that helps a lot. Can I walk there from here? || Vale, me ayuda mucho. ¿Puedo ir andando desde aquí?
++ Yes, it's about ten minutes on foot. The bus isn't any faster. || Sí, son unos diez minutos a pie. El autobús no va más rápido. >> n6
+- Yes, it's more near than you think. || Sí, está más cerca de lo que crees. !! *Near* lleva *-er*: *nearer*. Aún más habitual es *closer*: *it's closer than you think*.
++ Yes, but be careful, the street is quite steep. || Sí, pero ten cuidado, la calle es bastante empinada. >> n6
+n6: That's fine, I've got good shoes. One last question, and it's an important one. Is it cream first or jam first here? || No hay problema, llevo buen calzado. Una última pregunta, y es importante. ¿Aquí va primero la nata o la mermelada?
++ In Devon, the cream goes first. || En Devon, primero va la nata. >> n7
++ Cream first! They put the jam first in Cornwall. || ¡Primero la nata! La mermelada la ponen primero en Cornualles. >> n7
+- Cream first. It's the most typic way. || Primero la nata. Es la forma más típica. !! *Typic* no existe: el adjetivo es *typical*. Aquí también vale *the traditional way*.
+n7: Ha! In Wales we just eat them. Thanks so much, you're a star! || ¡Ja! En Gales nos los comemos y ya está. Muchísimas gracias, ¡eres un sol!
+
+@@ dialog surf | A2 | A surf lesson | Jago | monitor de surf | informal | bm_lewis
+desc: Es el puente de finales de agosto y estás en una playa cerca de Penzance. Quieres apuntarte a una clase de surf y hablas con Jago, el monitor.
+vocab: a beginner = un principiante ; the forecast = el pronóstico ; a breeze = una brisa ; a wetsuit = un traje de neopreno ; a towel = una toalla ; the coast path = el sendero de la costa
+phrases: What's the weather going to be like? = ¿Qué tiempo va a hacer? ; Are you coming on your own? = ¿Vienes solo? ; I'll write it down for you. = Te lo escribo. ; Any plans? = ¿Algún plan?
+n1: All right? Are you here for a surf lesson? || ¿Qué tal? ¿Vienes para una clase de surf?
+- Yes, I want to make surf. || Sí, quiero hacer surf. !! «Hacer surf» es *go surfing* o simplemente *surf*: *I want to go surfing*.
++ Yes, but I'm a beginner. Is that OK? || Sí, pero soy principiante. ¿Pasa algo? >> n2
++ Yes! I'm going to learn this summer. || ¡Sí! Este verano voy a aprender. >> n2
+n2: Great, most people here are beginners! We've got space tomorrow morning and on Monday afternoon. When do you want to come? || Genial, ¡aquí casi todos son principiantes! Tenemos sitio mañana por la mañana y el lunes por la tarde. ¿Cuándo quieres venir?
++ Tomorrow morning, please. || Mañana por la mañana, por favor. >> n3
++ What's the weather going to be like on Monday? || ¿Qué tiempo va a hacer el lunes? >> n4
+- Tomorrow by the morning, please. || Mañana por la mañana, por favor. !! Se dice sin preposición ni artículo: *tomorrow morning*.
+n3: Cool. We start at nine, right here on the beach. Are you coming on your own? || Guay. Empezamos a las nueve, aquí mismo, en la playa. ¿Vienes solo?
++ No, I'm bringing a friend. She's a beginner too. || No, voy a traer a una amiga. También es principiante. >> n5
+- Yes, I'm going to come only. || Sí, voy a venir solo. !! «Solo», sin compañía, es *on my own* o *alone*: *I'm coming on my own*. *Only* es «solamente».
++ Yes, it's just me. || Sí, solo yo. >> n5
+n4: The forecast says a few showers and a strong breeze. But you're going to get wet anyway! || El pronóstico dice que habrá algún chubasco y bastante viento. ¡Pero te vas a mojar igual!
+- That's true! OK, I come on Monday. || ¡Es verdad! Vale, vengo el lunes. !! Lo decides en ese momento, así que va con *will*: *I'll come on Monday*.
++ That's true! OK, I'll come on Monday. || ¡Es verdad! Vale, vengo el lunes. >> n5
++ Hmm, I think I'll come tomorrow, then. || Mmm, entonces creo que vendré mañana. >> n5
+n5: Nice one. You'll need a wetsuit, because the water's cold. Do you want to borrow one? || Muy bien. Te hará falta un neopreno, porque el agua está fría. ¿Quieres que te preste uno?
++ Yes, please. I haven't got one. || Sí, por favor. No tengo. >> n6
++ Yes, please. Or maybe two! || Sí, por favor. ¡O mejor dos! >> n6
+- Yes, please, or I'm going to have cold. || Sí, por favor, o voy a tener frío. !! El frío va con *be*: *I'm going to be cold*.
+n6: No worries, we'll find you a good one. Now, what's your name? I'll put you on the list. || Tranqui, te buscamos uno bueno. A ver, ¿cómo te llamas? Te apunto en la lista.
+- It's a Spanish name. I write it for you. || Es un nombre español. Te lo escribo. !! Al ofrecerte a hacer algo se usa *will*: *I'll write it for you*.
++ It's {name}. Do I pay now? || Me llamo {name}. ¿Pago ahora? >> n7
++ It's a Spanish name. I'll write it down for you. || Es un nombre español. Te lo escribo. >> n7
+n7: Thanks. You can pay on the day, that's easier. So, any plans for the rest of the weekend? || Gracias. Puedes pagar el mismo día, es más fácil. Bueno, ¿algún plan para el resto del puente?
++ Yes, I'm going to walk along the coast path. || Sí, voy a andar por el sendero de la costa. >> n8
+- Yes, I go to visit a friend in Plymouth. || Sí, voy a visitar a un amigo en Plymouth. !! Para un plan, *I'm going to visit*. *I go to visit* habla de una costumbre.
++ I'm going to eat a pasty by the sea and do nothing. || Voy a comerme una empanada junto al mar y a no hacer nada. >> n8
+n8: Sounds lovely. But watch out for the seagulls, they steal food! Bring a towel, and I'll see you here on the beach. || Suena muy bien. Pero ojo con las gaviotas, ¡que roban comida! Tráete una toalla y nos vemos aquí en la playa.
+
+@@ dialog airport | A2 | Passport and a lost suitcase | Mrs Okafor | personal del aeropuerto | formal | bf_isabella
+desc: Aterrizas en un aeropuerto inglés muy pequeño, donde la misma empleada hace de todo. Primero te atiende en el control de pasaportes y luego, en el mostrador de equipaje perdido.
+vocab: a passport = un pasaporte ; a suitcase = una maleta ; luggage = equipaje ; a wheel = una rueda ; a flight = un vuelo ; an address = una dirección
+phrases: I'm here on holiday. = Estoy aquí de vacaciones. ; Enjoy your stay. = Disfrute de su estancia. ; My suitcase didn't arrive. = Mi maleta no ha llegado. ; What does it look like? = ¿Cómo es?
+n1: Good evening. Can I see your passport, please? || Buenas noches. ¿Me enseña el pasaporte, por favor?
++ Of course. Here you are. || Claro. Aquí tiene. >> n2
++ Yes, just a second. It's in my bag. Here it is. || Sí, un segundo. Está en la mochila. Aquí está. >> n2
+- Yes, of course. Take. || Sí, claro. Tome. !! Al entregar algo no se dice *take*, sino *Here you are*.
+n2: Thank you. Why are you visiting the UK? || Gracias. ¿Cuál es el motivo de su visita al Reino Unido?
++ I'm here on holiday. || Estoy de vacaciones. >> n3
+- I'm here of holidays. || Estoy de vacaciones. !! «De vacaciones» es *on holiday*, con *on* y en singular.
++ I'm visiting some friends. || Vengo a ver a unos amigos. >> n3
+n3: Very nice. And how long are you staying? || Muy bien. ¿Y cuánto tiempo se queda?
+- I stay during ten days. || Me quedo diez días. !! La duración va con *for*, no con *during*. Y es un plan: *I'm staying for ten days*.
++ For ten days. || Diez días. >> n4
++ Until the end of the month. || Hasta final de mes. >> n4
+n4: That's fine. Enjoy your stay! The luggage comes out just through that door. || Todo en orden. ¡Disfrute de su estancia! El equipaje sale justo pasando esa puerta.
++ Thank you very much. Good night! || Muchas gracias. ¡Buenas noches! >> n5
+- Thank you. I'm going to look for my luggages. || Gracias. Voy a por mis maletas. !! *Luggage* es incontable y no tiene plural. Además, «ir a por» es *get*: *I'm going to get my luggage*.
++ Great, thanks. Have a good evening! || Estupendo, gracias. ¡Que tenga buena noche! >> n5
+n5: Oh, hello again. Yes, I do the lost luggage desk too! What's the problem? || Ah, hola otra vez. Sí, ¡también llevo el equipaje perdido! ¿Qué ha pasado?
++ My suitcase didn't arrive. || Mi maleta no ha llegado. >> n6
++ I waited for forty minutes, but I can't find my suitcase. || He esperado cuarenta minutos, pero no encuentro mi maleta. >> n6
+- My suitcase didn't arrived. || Mi maleta no ha llegado. !! Después de *didn't* el verbo va en forma base: *didn't arrive*.
+n6: Oh dear, I'm sorry about that. What does it look like? || Vaya, lo siento. ¿Cómo es?
+- It's a suitcase green and very big. || Es una maleta verde y muy grande. !! Los adjetivos van delante del nombre: *a very big green suitcase*.
++ It's a big green suitcase with a broken wheel. || Es una maleta verde grande con una rueda rota. >> n7
++ It's small and black, with a red ribbon on it. || Es pequeña y negra, con una cinta roja. >> n7
+n7: Thank you, that's very clear. We'll send it to you. Where are you staying? || Gracias, queda muy claro. Se la enviaremos. ¿Dónde se aloja?
++ At a small hotel in the centre. Here's the address. || En un hotel pequeño del centro. Aquí tiene la dirección. >> n8
+- At a small hotel. This is the direction. || En un hotel pequeño. Esta es la dirección. !! La dirección postal es *address*. *Direction* es hacia dónde vas.
++ I'm staying with a friend. I'll write down the address. || Estoy en casa de una amiga. Le escribo la dirección. >> n8
+n8: Perfect. It's probably on the next flight, so we'll call you tomorrow. And don't worry, there are toothbrushes in the shop! || Perfecto. Seguramente venga en el próximo vuelo, así que mañana le llamamos. Y no se preocupe, ¡en la tienda hay cepillos de dientes!
+
+@@ story st-a2-1 | A2 | The Noise in the Kitchen | El ruido de la cocina | bf_isabella
+Last autumn, Mateo rented a room in an old house in Bath. || El otoño pasado, Mateo alquiló una habitación en una casa antigua de Bath.
+His landlady, Mrs Pargeter, was seventy-four and very quiet. || Su casera, la señora Pargeter, tenía setenta y cuatro años y era muy callada.
+She went to bed at nine, and she never listened to music. || Se acostaba a las nueve y nunca escuchaba música.
+But one night Mateo heard a strange noise downstairs. || Pero una noche Mateo oyó un ruido extraño en el piso de abajo.
+Tap, tap, tap. Then it stopped, and then it started again. || Tap, tap, tap. Luego paró y luego volvió a empezar.
+The next night, the noise came back, and it was louder. || La noche siguiente, el ruido volvió, y más fuerte.
+Mateo was scared, but he took his umbrella and went down in the dark. || Mateo tenía miedo, pero cogió el paraguas y bajó a oscuras.
+There was a light under the kitchen door. || Se veía luz por debajo de la puerta de la cocina.
+He opened it slowly and saw Mrs Pargeter in a red dress, with headphones on. || La abrió despacio y vio a la señora Pargeter con un vestido rojo y unos auriculares puestos.
+She was dancing flamenco on the kitchen floor! || ¡Estaba bailando flamenco en el suelo de la cocina!
+"Oh, Mateo!" she said. "I'm going to Seville in April, and I need to practise." || «¡Ay, Mateo!», dijo. «Me voy a Sevilla en abril y tengo que practicar».
+Then she looked at his umbrella. "Is it raining in your room?" || Luego miró el paraguas. «¿Está lloviendo en tu habitación?».
+Now they practise together every Thursday, and Mateo is worse than her. || Ahora practican juntos todos los jueves, y Mateo lo hace peor que ella.
+gl: rented = alquiló ; landlady = casera ; noise = ruido ; downstairs = en el piso de abajo ; louder = más fuerte ; scared = asustado ; headphones = auriculares ; floor = suelo ; worse = peor
+q: What did Mateo take to the kitchen? | A torch | *An umbrella | His headphones
+q: What was Mrs Pargeter doing? | Cooking dinner | Looking for a thief | *Dancing
+q: Why does she need to practise? | *Because she's going to Seville | Because she's a teacher | Because Mateo asked her
+q: Who dances better now? | Mateo | *Mrs Pargeter | They are the same
+
+@@ story st-a2-2 | A2 | Twelve Pounds | Doce libras | bm_george
+Harriet loved charity shops, and on Saturday she found something special in one in Bristol. || A Harriet le encantaban las tiendas benéficas, y el sábado encontró algo especial en una de Bristol.
+It was a small painting of a rat with a blue balloon. || Era un cuadro pequeño de una rata con un globo azul.
+The price was twelve pounds. || Costaba doce libras.
+"This is a Banksy," she thought, and her hands started to shake. || «Esto es un Banksy», pensó, y le empezaron a temblar las manos.
+She paid quickly, ran home and called three friends. || Pagó deprisa, se fue corriendo a casa y llamó a tres amigos.
+That night she didn't sleep, because she was planning her new life. || Esa noche no durmió, porque estaba planeando su nueva vida.
+She wanted a bigger house, a better car and a holiday in Japan. || Quería una casa más grande, un coche mejor y unas vacaciones en Japón.
+On Monday she took the painting to an expert. || El lunes le llevó el cuadro a un experto.
+He looked at it for a long time, and then he turned it over. || Él lo miró durante un buen rato y luego le dio la vuelta.
+On the back, in very small letters, it said: "To Grandma, from Billy. Age seven." || En la parte de atrás, en letra muy pequeña, ponía: «Para la abuela, de Billy. Siete años».
+Harriet felt silly, so she took it back to the shop. || Harriet se sintió ridícula, así que lo devolvió a la tienda.
+But the woman behind the counter started to cry. "My painting! I gave it away by mistake!" || Pero la mujer del mostrador se echó a llorar. «¡Mi cuadro! ¡Lo doné por error!».
+Now Harriet has a new friend and a painting of a green cat, by Billy, aged eight. || Ahora Harriet tiene una amiga nueva y un cuadro de un gato verde, obra de Billy, de ocho años.
+gl: charity shops = tiendas benéficas ; painting = cuadro ; rat = rata ; shake = temblar ; turned it over = le dio la vuelta ; silly = ridícula, tonta ; counter = mostrador ; gave it away = lo regalé, lo doné ; by mistake = por error
+q: How much did Harriet pay for the painting? | *Twelve pounds | Two pounds | Nothing
+q: Why didn't she sleep on Saturday? | She was ill. | Her friends were noisy. | *She was excited.
+q: Who painted the rat? | Banksy | *A child | The expert
+q: Who was Billy's grandmother? | Harriet | *The woman in the shop | Harriet's friend
+
+@@ story st-a2-3 | A2 | The Quiet Coach | El vagón del silencio | bm_lewis
+Mr Bellamy always travelled in the quiet coach, because he hated noise. || El señor Bellamy viajaba siempre en el vagón del silencio, porque odiaba el ruido.
+On Friday he got on the train at Exeter and sat down with his newspaper. || El viernes se subió al tren en Exeter y se sentó con su periódico.
+First, a boy opened a packet of crisps. "Excuse me," said Mr Bellamy, "this is the quiet coach." || Primero, un chico abrió una bolsa de patatas. «Perdona, este es el vagón del silencio», dijo el señor Bellamy.
+Then two women laughed at a photo, and he pointed at the sign on the window. || Luego dos mujeres se rieron de una foto, y él señaló el cartel de la ventana.
+Ten minutes later, a phone started to ring. || Diez minutos después empezó a sonar un móvil.
+It played a very loud song about a yellow duck. || Se oía a todo volumen una canción sobre un pato amarillo.
+Mr Bellamy stood up. "Whose phone is that?" he asked. || El señor Bellamy se levantó. «¿De quién es ese móvil?», preguntó.
+Nobody answered, and the duck didn't stop. || Nadie contestó, y el pato no paraba.
+The boy looked at the bag above Mr Bellamy's seat. "I think it's yours," he said. || El chico miró la bolsa que había encima del asiento del señor Bellamy. «Creo que es el suyo», dijo.
+Mr Bellamy went red, because his granddaughter often played with his phone. || El señor Bellamy se puso colorado, porque su nieta jugaba a menudo con su móvil.
+He answered it very quietly. "Hello, darling. Yes, I love the duck." || Contestó en voz muy baja. «Hola, cariño. Sí, me encanta el pato».
+The two women laughed again, and this time he laughed too. || Las dos mujeres se volvieron a reír, y esta vez él también se rio.
+Then the boy gave him a crisp, and Mr Bellamy ate it as quietly as possible. || Entonces el chico le ofreció una patata, y el señor Bellamy se la comió haciendo el menor ruido posible.
+gl: quiet = silencioso ; coach = vagón ; crisps = patatas fritas de bolsa ; pointed at = señaló ; sign = cartel ; loud = fuerte, a todo volumen ; duck = pato ; went red = se puso colorado ; granddaughter = nieta
+q: Why did Mr Bellamy choose the quiet coach? | It was cheaper. | *He didn't like noise. | He wanted to sleep.
+q: Where was the phone? | On the floor | In the boy's hand | *In Mr Bellamy's bag
+q: Who changed the song on the phone? | *Probably his granddaughter | The two women | The boy
+
+@@ story st-a2-4 | A2 | Cream or Jam? | ¿Nata o mermelada? | bf_emma
+My grandmother is from Devon and my grandfather is from Cornwall. || Mi abuela es de Devon y mi abuelo es de Cornualles.
+They got married fifty years ago, and they still have the same argument every Sunday. || Se casaron hace cincuenta años y todavía tienen la misma discusión todos los domingos.
+Gran puts the cream on her scone first, and then the jam. || La abuela pone primero la nata en el scone y luego la mermelada.
+"The jam goes first!" says Grandad. "Your way is the worst in the world." || «¡La mermelada va primero!», dice el abuelo. «Tu forma de hacerlo es la peor del mundo».
+Last month I visited them in Plymouth, and I arrived earlier than usual. || El mes pasado fui a verlos a Plymouth y llegué antes de lo normal.
+Gran was in the garden, and Grandad was alone in the kitchen. || La abuela estaba en el jardín y el abuelo estaba solo en la cocina.
+He had a scone in his hand, and the cream was under the jam! || Tenía un scone en la mano, ¡y la nata estaba debajo de la mermelada!
+"Please don't tell your grandmother," he said. "It tastes better this way." || «Por favor, no se lo digas a tu abuela», dijo. «Así está más rico».
+"When did you start?" I asked. "In nineteen eighty-two," he said. || «¿Cuándo empezaste?», le pregunté. «En mil novecientos ochenta y dos», dijo.
+Later, I helped Gran with the plates and she closed the kitchen door. || Más tarde ayudé a la abuela con los platos y ella cerró la puerta de la cocina.
+"I'm going to tell you a secret," she said. "I prefer the jam first." || «Voy a contarte un secreto», me dijo. «Yo prefiero la mermelada primero».
+"But don't tell your grandfather. He loves our argument." || «Pero no se lo digas a tu abuelo. Le encanta nuestra discusión».
+gl: argument = discusión ; cream = nata ; scone = bollito para el té ; jam = mermelada ; worst = peor ; earlier = antes, más temprano ; alone = solo ; tastes = sabe ; secret = secreto
+q: Where is the grandfather from? | Devon | *Cornwall | London
+q: What was Grandad's secret? | He didn't like scones. | He ate Gran's jam. | *He put the cream first.
+q: Who knows both secrets? | Gran | Grandad | *The person who tells the story
+q: Why does Gran say nothing? | *Because Grandad enjoys the argument | Because she's angry | Because she hates jam
+
+@@ story st-a2-5 | A2 | A Perfect Day for the Beach | Un día perfecto para la playa | bf_isabella
+It was the last Monday in August, so nobody in the Doyle family had to work. || Era el último lunes de agosto, así que nadie de la familia Doyle tenía que trabajar.
+"We're going to the beach," said Dad, "and we're going to have fun." || «Nos vamos a la playa y nos lo vamos a pasar bien», dijo papá.
+"Look at those clouds," said Niamh. "It's going to pour." || «Mirad esas nubes», dijo Niamh. «Va a caer una buena».
+"It'll be fine," said Dad. He says that every year. || «No pasará nada», dijo papá. Lo dice todos los años.
+They drove for two hours, and the rain started when they saw the sea. || Condujeron dos horas, y la lluvia empezó en cuanto vieron el mar.
+They ate their sandwiches in the car and looked at the grey water through the windows. || Se comieron los sándwiches en el coche, mirando el agua gris por las ventanillas.
+All the other families in the car park did exactly the same. || Todas las demás familias del aparcamiento hacían exactamente lo mismo.
+Then Grandma opened the car door. She was wearing her swimming costume under her coat. || Entonces la abuela abrió la puerta del coche. Llevaba el bañador debajo del abrigo.
+"I'm eighty," she said. "I'm not going to wait for the sun." || «Tengo ochenta años», dijo. «No voy a esperar a que salga el sol».
+She ran across the wet sand and jumped into the waves. || Cruzó corriendo la arena mojada y se tiró a las olas.
+The children followed her, then Dad, and then half of the car park. || Los niños la siguieron, luego papá y luego medio aparcamiento.
+They got colder and colder, and they laughed more and more. || Cada vez tenían más frío y cada vez se reían más.
+On Tuesday everyone went back to work, and the sky was blue all day. || El martes todos volvieron al trabajo, y el cielo estuvo azul todo el día.
+gl: to pour = llover a cántaros ; sandwiches = sándwiches ; car park = aparcamiento ; swimming costume = bañador ; wet = mojado ; sand = arena ; waves = olas ; followed = siguieron ; sky = cielo
+q: What did Dad think about the weather? | *It wasn't a problem. | It was going to snow. | It was too hot.
+q: Where did the family eat? | On the sand | *In the car | In a café
+q: Who went into the sea first? | Niamh | Dad | *Grandma
+q: What was the weather like on Tuesday? | *Sunny | Rainy | Foggy
+
+@@ story st-a2-6 | A2 | The Harbour Thief | El ladrón del puerto | bm_george
+Mrs Tregenza has a small shop near the harbour in Penzance. || La señora Tregenza tiene una tienda pequeña cerca del puerto de Penzance.
+Last June she had a problem: every morning, one packet of crisps disappeared. || El pasado junio tuvo un problema: todas las mañanas desaparecía una bolsa de patatas.
+It was always the same kind, cheese and onion. || Siempre era del mismo tipo: queso y cebolla.
+She watched the children from the school, but they only bought sweets. || Vigiló a los niños del colegio, pero solo compraban chuches.
+She watched the tourists, but they were too slow. || Vigiló a los turistas, pero eran demasiado lentos.
+So she put a small camera above the door. || Así que puso una cámara pequeña encima de la puerta.
+The next day, at five past nine, the thief walked in. || Al día siguiente, a las nueve y cinco, el ladrón entró tan tranquilo.
+He had yellow eyes, a white head and two pink feet. || Tenía los ojos amarillos, la cabeza blanca y dos patas rosas.
+It was a seagull! He took his crisps and left without paying. || ¡Era una gaviota! Cogió sus patatas y se fue sin pagar.
+Mrs Tregenza put the video on the internet, and a week later there was a queue outside. || La señora Tregenza subió el vídeo a internet, y una semana después había cola en la puerta.
+Everybody wanted to see the famous seagull, and everybody bought something. || Todo el mundo quería ver a la famosa gaviota, y todo el mundo compraba algo.
+"He's the best worker in the shop," she says now. || «Es el mejor empleado de la tienda», dice ella ahora.
+"And he's cheaper than my nephew." || «Y me sale más barato que mi sobrino».
+gl: harbour = puerto ; thief = ladrón ; packet of crisps = bolsa de patatas ; disappeared = desapareció ; sweets = chuches ; seagull = gaviota ; without paying = sin pagar ; queue = cola ; nephew = sobrino
+q: What disappeared every morning? | Some sweets | *A packet of crisps | Some money
+q: How did Mrs Tregenza find the thief? | A tourist told her. | The police helped her. | *She used a camera.
+q: Why did more people come to the shop? | *They wanted to see the seagull. | The crisps were free. | It was cheaper than before.
+
+@@ podcast flat | A2 | Finding a flat | Buscar piso | Llamada | Megan/bf_emma, Tariq/bm_george
+scene: Tariq empieza un trabajo nuevo en Bristol y busca habitación. Llama a su amiga Megan, que vive allí, para contarle las visitas de ayer.
+0: Hi, Tariq! How's the flat hunting going? || ¡Hola, Tariq! ¿Qué tal va la búsqueda de piso?
+1: Oh, don't ask. I start work in three weeks, and yesterday I looked at three places. They were all terrible. || Uf, ni me preguntes. Empiezo a trabajar dentro de tres semanas y ayer vi tres sitios. Eran todos horribles.
+0: Oh no! What was wrong with them? || ¡Vaya! ¿Qué les pasaba?
+1: Well, the first one was tiny. I mean, the fridge was in the bedroom. || Pues el primero era enano. O sea, la nevera estaba en el dormitorio.
+0: Actually, that's quite useful. Breakfast in bed! || Pues es bastante práctico. ¡Desayuno en la cama!
+1: Very funny. The second one was bigger, but the landlord lives there too, with four cats. || Muy graciosa. El segundo era más grande, pero el casero también vive allí, con cuatro gatos.
+0: And you're allergic to cats. || Y tú eres alérgico a los gatos.
+1: Exactly! I sneezed for an hour. And the third one was damp. There was a big black patch on the wall. || ¡Exacto! Estuve una hora estornudando. Y el tercero tenía humedad. Había una mancha negra enorme en la pared.
+0: Ugh, don't take that one. So what are you looking for exactly? || Puaj, ese no lo cojas. ¿Y qué buscas exactamente?
+1: Just a room in a shared house. Not too expensive, and close to the station. || Solo una habitación en una casa compartida. Que no sea muy cara y que esté cerca de la estación.
+0: Right. The station area is more expensive, but you don't need a car there. Do you want bills included? || Ya. La zona de la estación es más cara, pero allí no necesitas coche. ¿Quieres los gastos incluidos?
+1: Yes, please. It's easier. Oh, and I need a desk, because I work from home on Fridays. || Sí, por favor. Es más fácil. Ah, y necesito un escritorio, porque los viernes trabajo desde casa.
+0: Hang on. My friend Rosa is moving out of her room next month. || Espera. Mi amiga Rosa deja su habitación el mes que viene.
+1: Really? What's it like? || ¿En serio? ¿Cómo es?
+0: It's on the top floor, so it's quiet and it gets lots of light. The kitchen's a bit old, but it's clean. || Está en el último piso, así que es tranquila y tiene mucha luz. La cocina es un poco vieja, pero está limpia.
+1: That sounds perfect. What about the housemates? || Suena perfecto. ¿Y los compañeros de casa?
+0: There are two. One's a nurse and the other one's learning the drums. || Son dos. Una es enfermera y el otro está aprendiendo a tocar la batería.
+1: The drums? Megan! || ¿La batería? ¡Megan!
+0: I'm joking! He plays the guitar, and he's actually quite good. || ¡Es broma! Toca la guitarra, y la verdad es que es bastante bueno.
+1: OK, OK. How much is the rent? || Vale, vale. ¿Cuánto es el alquiler?
+0: I'm not sure, but it's cheaper than my place. I'll ask Rosa and I'll send you her number tonight. || No estoy segura, pero es más barato que lo mío. Le pregunto a Rosa y te mando su número esta noche.
+1: Brilliant. I'm coming to Bristol again on Saturday, so I can see it then. || Genial. El sábado vuelvo a Bristol, así que puedo verla entonces.
+0: Great. And afterwards you're buying me lunch. || Estupendo. Y luego me invitas a comer.
+1: Deal! || ¡Trato hecho!
+ideas:
+- En muchas ciudades inglesas lo normal es alquilar una habitación en *a shared house*, incluso con más de treinta años.
+- Antes de decidirte, pregunta si están incluidos los gastos (*bills*), que suelen ser luz, gas, agua e internet.
+- La humedad (*damp*) es un problema clásico de las casas antiguas: mira bien las paredes y detrás de los armarios.
+- Los que viven contigo son *flatmates* en un piso y *housemates* en una casa.
+- Compara con España: ¿es más fácil o más difícil encontrar piso en tu ciudad?
+phrases:
+How's it going? = ¿Qué tal va?
+Don't ask. = Mejor ni preguntes.
+What was wrong with them? = ¿Qué les pasaba?
+What are you looking for? = ¿Qué buscas?
+Are bills included? = ¿Están incluidos los gastos?
+What's it like? = ¿Cómo es?
+Hang on. = Espera un momento.
+Deal! = ¡Trato hecho!
+questions:
+What's your home like? || I live in a third-floor flat with my sister. It's quite small, but it's got a sunny balcony. The kitchen is my favourite room. || Vivo en un tercero con mi hermana. Es bastante pequeño, pero tiene un balcón soleado. La cocina es mi habitación favorita.
+Would you like to share a house with other people? || Yes, but only with two or three people. It's cheaper than living alone and it's more fun. But I can't live with noisy people! || Sí, pero solo con dos o tres personas. Es más barato que vivir solo y más divertido. ¡Pero no puedo vivir con gente ruidosa!
+What is important for you in a flat? || I need lots of light and a quiet street. I also want to be near a station, because I haven't got a car. A big kitchen isn't important. || Necesito mucha luz y una calle tranquila. También quiero estar cerca de una estación, porque no tengo coche. Una cocina grande no es importante.
+Tell me about a bad flat or room you saw or stayed in. || Two years ago I stayed in a very cheap room in Lisbon. The bed was broken and the shower was cold. We laughed a lot, but I didn't sleep! || Hace dos años me alojé en una habitación muy barata en Lisboa. La cama estaba rota y la ducha estaba fría. Nos reímos mucho, ¡pero no dormí!
+inter: Uno alquila una habitación en su casa de Bristol y el otro llama para informarse. El interesado pregunta por el precio, los gastos, los compañeros y el barrio. El dueño esconde un pequeño defecto y solo lo confiesa si se lo preguntan. Al final, quedad para una visita o buscad una excusa educada.
+
+@@ podcast holidays | A2 | Holidays | Vacaciones | Pódcast | Isla/bf_isabella, Owen/bm_lewis
+scene: Isla y Owen presentan un pódcast sobre la vida diaria. Hoy hablan de sus últimas vacaciones, que salieron muy distintas, y de sus planes para el verano.
+0: Hello and welcome! Today we're talking about holidays. Owen, you look tired. || ¡Hola y bienvenidos! Hoy hablamos de vacaciones. Owen, tienes cara de cansado.
+1: I am tired. I came back from my holiday last night. || Es que estoy cansado. Volví anoche de las vacaciones.
+0: Hang on, holidays are for relaxing! || ¡Espera, las vacaciones son para descansar!
+1: Not with my family. We went camping in Cornwall, and it rained for five days. || Con mi familia, no. Fuimos de camping a Cornualles y llovió cinco días.
+0: Oh, Owen. How many days were you there? || Ay, Owen. ¿Cuántos días estuvisteis?
+1: Five. || Cinco.
+0: I'm sorry, I shouldn't laugh. What did you do all day? || Perdona, no debería reírme. ¿Y qué hacíais todo el día?
+1: Well, we played cards in the tent. My dad lost every game, so he got angry and went to sleep in the car. || Pues jugábamos a las cartas en la tienda. Mi padre perdió todas las partidas, así que se enfadó y se fue a dormir al coche.
+0: That's my kind of holiday, to be honest. The car, I mean, not the tent. || Esas son mis vacaciones ideales, la verdad. Lo del coche, digo, no lo de la tienda.
+1: What about you? You went to Spain, right? || ¿Y tú? Fuiste a España, ¿no?
+0: Yes, I went to Valencia with my friend Dipa. We ate rice every day, and dinner was always at ten. || Sí, fui a Valencia con mi amiga Dipa. Comimos arroz todos los días y siempre cenábamos a las diez.
+1: At ten? I'm in bed at ten! || ¿A las diez? ¡Yo a las diez estoy en la cama!
+0: I know, but it was lovely. It's warmer there, so everyone is outside in the evening, even the children and the grandparents. || Ya, pero fue una maravilla. Allí hace más calor, así que por la noche todo el mundo está en la calle, hasta los niños y los abuelos.
+1: That sounds much better than my tent. Was it expensive? || Suena mucho mejor que mi tienda. ¿Fue caro?
+0: The flight was cheap, but I packed too much, so I paid more for my suitcase than for my seat! || El vuelo fue barato, pero metí demasiadas cosas, así que pagué más por la maleta que por el asiento.
+1: Ha! That's the worst feeling. || ¡Ja! No hay nada peor.
+0: So, what are you doing next summer? Camping again? || Bueno, ¿y qué haces el verano que viene? ¿Otra vez de camping?
+1: No way. I'm going to stay at home, turn off my phone and read in the garden. || Ni hablar. Me voy a quedar en casa, voy a apagar el móvil y a leer en el jardín.
+0: Lucky you! And if it rains? You know this country. || ¡Qué suerte! ¿Y si llueve? Ya conoces este país.
+1: Then I'll read in the kitchen. With a roof! What about you? || Pues leeré en la cocina. ¡Con techo! ¿Y tú?
+0: We're going to Scotland by train. I think it'll be cold, but the mountains are beautiful. || Nos vamos a Escocia en tren. Creo que hará frío, pero las montañas son preciosas.
+1: Take a good coat. And please, don't take a tent. || Llévate un buen abrigo. Y por favor, no te lleves una tienda.
+0: Don't worry, I'm never going to sleep in a tent. Now, listeners, tell us about your worst holiday! || Tranquilo, no pienso dormir en una tienda en mi vida. Y ahora, oyentes, ¡contadnos vuestras peores vacaciones!
+ideas:
+- En inglés británico, vacaciones es *holiday*; *vacation* es americano. «Estoy de vacaciones» es *I'm on holiday*.
+- Los británicos bromean mucho con la lluvia de sus veranos: *It rained every day* es casi un género literario.
+- Quedarse en casa o en el propio país se llama *a staycation*. ¿Te parece un buen plan?
+- Compara dos tipos de viaje con *cheaper*, *more relaxing* o *the most expensive*: camping y hotel, playa y montaña.
+- Usa el pasado para tu último viaje (*I went, we stayed*) y *going to* para el próximo.
+phrases:
+You look tired. = Tienes cara de cansado.
+We went camping. = Fuimos de camping.
+to be honest = la verdad, para ser sincero
+That's my kind of holiday. = Esas son las vacaciones que me gustan.
+No way! = ¡Ni hablar!
+What about you? = ¿Y tú?
+What are you doing next summer? = ¿Qué haces el verano que viene?
+I packed too much. = Metí demasiadas cosas en la maleta.
+questions:
+Where did you go on your last holiday? || I went to Asturias with my cousins. We stayed in a small village near the sea. It rained a bit, but the food was fantastic. || Fui a Asturias con mis primos. Nos alojamos en un pueblo pequeño cerca del mar. Llovió un poco, pero la comida era fantástica.
+Do you prefer the beach or the mountains? || I prefer the mountains, because they are quieter and cooler in summer. The beach is fun for one day, but then I get bored. || Prefiero la montaña, porque es más tranquila y más fresca en verano. La playa es divertida un día, pero luego me aburro.
+What are you going to do next summer? || I'm going to travel around England by train. First I'm visiting a friend in Bristol, and then I want to see Cornwall. I hope it doesn't rain much! || Voy a viajar por Inglaterra en tren. Primero voy a ver a una amiga en Bristol y luego quiero conocer Cornualles. ¡Espero que no llueva mucho!
+What was your worst holiday? || Three years ago I went to Rome and lost my wallet on the first day. My friend paid for everything. Now I always carry some money in my shoe! || Hace tres años fui a Roma y perdí la cartera el primer día. Mi amigo lo pagó todo. ¡Ahora siempre llevo algo de dinero en el zapato!
+inter: Dos amigos tenéis una semana libre y el mismo presupuesto, pero gustos opuestos: uno quiere camping en Cornualles y el otro, hotel en una ciudad. Contad cómo fueron vuestras últimas vacaciones, comparad los dos planes y llegad a un acuerdo con fechas, transporte y alojamiento.

@@ -1,0 +1,36 @@
+{
+ "name": "Next Stop",
+ "short_name": "Next Stop",
+ "description": "Inglés británico A1–B2: un viaje en tren por Inglaterra.",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "background_color": "#16191C",
+ "theme_color": "#16191C",
+ "lang": "es",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "dunno.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

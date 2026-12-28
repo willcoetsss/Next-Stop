@@ -1,0 +1,271 @@
+@@ vocales | iː | Vocales largas y cortas | ship y sheep, full y fool
+En español hay cinco vocales y todas duran más o menos lo mismo. En inglés hay parejas: una **larga y tensa** y otra **corta y relajada**. No es solo la duración: la corta se hace con la boca floja.
+
+|Larga|Corta
+|sheep /iː/: sonríe y estira|ship /ɪ/: entre la i y la e
+|pool /uː/: labios en beso|pull /ʊ/: labios flojos
+|heart /ɑː/: boca abierta, al fondo|hut /ʌ/: a corta y seca
+|short /ɔː/: o larga y redonda|shot /ɒ/: o corta y abierta
+
+> En inglés británico la *r* de *heart* o *short* no se pronuncia: solo alarga la vocal.
+tip: Fíjate en si la vocal suena larga y tensa o corta y relajada.
+w: cat = kæt = gato; cut = kʌt = cortar; cart = kɑːt = carro; bird = bɜːd = pájaro; bed = bed = cama; bad = bæd = malo
+p: ship, ʃɪp, barco; sheep, ʃiːp, oveja
+p: live, lɪv, vivir; leave, liːv, irse
+p: chip, tʃɪp, patata frita; cheap, tʃiːp, barato
+p: fill, fɪl, llenar; feel, fiːl, sentir
+p: sit, sɪt, sentarse; seat, siːt, asiento
+p: full, fʊl, lleno; fool, fuːl, tonto
+p: pull, pʊl, tirar de; pool, puːl, piscina
+p: hat, hæt, sombrero; hut, hʌt, cabaña
+p: cap, kæp, gorra; cup, kʌp, taza
+p: bad, bæd, malo; bed, bed, cama
+p: hut, hʌt, cabaña; heart, hɑːt, corazón
+p: shot, ʃɒt, disparo; short, ʃɔːt, corto
+q: ¿Qué palabra tiene la vocal larga? | seat ; sit ; ship | *Seat* lleva /iː/, larga. *Sit* y *ship* llevan la corta /ɪ/.
+q: ¿Cuál rima con *cup*? | up ; cap ; keep | *Cup* y *up* comparten la /ʌ/, una a corta. *Cap* lleva /æ/, más abierta.
+q: En inglés británico, la *r* de *car*… | no suena, alarga la vocal ; suena fuerte ; suena como la erre española | Solo se pronuncia la *r* si detrás viene una vocal: *car* /kɑː/, pero *the car is* enlaza con r.
+q: ¿Cuál tiene la misma vocal que *pull*? | put ; pool ; food | *Put* y *pull* llevan /ʊ/ corta. *Pool* y *food*, /uː/ larga.
+q: *Leave* y *live* se diferencian en que… | leave es más larga y tensa ; live termina en b ; suenan igual | *Leave* /liːv/ y *live* /lɪv/: cambia la vocal, no la consonante.
+q: ¿Qué has oído? | They live here. ; They leave here. | La vocal es corta: *live*, vivir. | They live here.
+
+@@ schwa | ə | La schwa | el sonido más frecuente del inglés
+Es la vocal vaga y cortísima de las **sílabas sin acento**: boca relajada, ni a ni e. Se escribe con cualquier vocal: *about*, *problem*, *police*, *support*. Un español tiende a pronunciar todas las vocales con claridad, y eso es lo que más delata el acento.
+
+|Se escribe|Suena
+|banana|bə-NAA-nə
+|teacher|TEE-chə
+|comfortable|KUMF-tə-bəl
+|photographer|fə-TO-grə-fə
+
+> Truco: di fuerte solo la sílaba acentuada y deja que las demás casi desaparezcan.
+w: about = əˈbaʊt = sobre, acerca de; banana = bəˈnɑːnə = plátano; teacher = ˈtiːtʃə = profesor; problem = ˈprɒbləm = problema; police = pəˈliːs = policía; comfortable = ˈkʌmftəbl = cómodo; London = ˈlʌndən = Londres; chocolate = ˈtʃɒklət = chocolate; today = təˈdeɪ = hoy; photographer = fəˈtɒɡrəfə = fotógrafo
+q: ¿Dónde aparece la schwa? | En sílabas sin acento ; En la sílaba acentuada ; Solo en palabras largas | Una sílaba con acento nunca lleva schwa.
+q: ¿Cuántas schwas hay en *banana*? | Dos ; Una ; Tres | La primera y la última: /bəˈnɑːnə/.
+q: ¿Cómo termina *teacher* en británico? | En schwa, sin r ; En «er» clara ; En «ar» | /ˈtiːtʃə/. La *r* final no suena.
+q: ¿Cuántas sílabas se oyen en *chocolate*? | Dos ; Cuatro ; Cinco | /ˈtʃɒklət/: choc-lət. | chocolate
+q: ¿Qué sílaba de *police* lleva la schwa? | La primera ; La segunda ; Ninguna | pə-LEES.
+q: *Comfortable* se dice con… | tres sílabas ; cuatro sílabas ; cinco sílabas | /ˈkʌmf-tə-bl/. La *or* desaparece. | comfortable
+
+@@ th | θ | La th | think y this
+Hay dos. La **sorda** /θ/ de *think* es casi la z de *zapato* en Castilla: la tienes gratis. La **sonora** /ð/ de *this* es la d suave de *nada*, con la lengua asomando entre los dientes.
+
+|/θ/ como «zapato»|/ð/ como «nada»
+|think, three, Thursday|this, that, the
+|bath, month, both|mother, weather, brother
+
+- Las palabras gramaticales (*the, this, they, then, there*) llevan siempre la suave.
+- *Tree* no es *three*, y *day* no es *they*.
+tip: En la th la lengua asoma entre los dientes; en t, d y s se queda dentro.
+w: think = θɪŋk = pensar; this = ðɪs = este; Thursday = ˈθɜːzdeɪ = jueves; mother = ˈmʌðə = madre; thirty-three = ˌθɜːti ˈθriː = treinta y tres; weather = ˈweðə = tiempo; birthday = ˈbɜːθdeɪ = cumpleaños; clothes = kləʊðz = ropa
+p: think, θɪŋk, pensar; sink, sɪŋk, fregadero
+p: three, θriː, tres; tree, triː, árbol
+p: they, ðeɪ, ellos; day, deɪ, día
+p: thin, θɪn, delgado; tin, tɪn, lata
+p: mouth, maʊθ, boca; mouse, maʊs, ratón
+p: then, ðen, entonces; den, den, guarida
+p: thick, θɪk, grueso; sick, sɪk, enfermo
+p: those, ðəʊz, esos; doze, dəʊz, dormitar
+p: thirst, θɜːst, sed; first, fɜːst, primero
+p: thought, θɔːt, pensó; taught, tɔːt, enseñó
+q: ¿Cuál lleva la th suave, como la d de «nada»? | mother ; think ; month | *Mother* /ˈmʌðə/. En *think* y *month* es sorda.
+q: ¿Cuál lleva la th de «zapato»? | three ; there ; brother | *Three* /θriː/.
+q: Las palabras *the, this, they, there* llevan… | la th suave (ð) ; la th fuerte (θ) ; una d normal | Todas las palabras gramaticales con th inicial llevan /ð/.
+q: ¿Cómo suena la th de *Thames* y *Thomas*? | Como una t ; Como la z de zapato ; Como la d de nada | Son excepciones: /temz/ y /ˈtɒməs/.
+q: ¿Qué has oído? | I think so. ; I sink so. | Con la lengua entre los dientes: *think*. | I think so.
+
+@@ ed | -ed | La terminación -ed | worked, lived, wanted
+El -ed del pasado tiene tres pronunciaciones, y solo en una se oye una sílaba más. Decir «wor-ked» o «li-ved» es de los errores más comunes entre españoles.
+
+|Suena|Cuándo|Ejemplos
+|/t/|tras sonido sordo: p, k, f, s, sh, ch|worked, stopped, watched
+|/d/|tras vocal o sonido sonoro|lived, played, called
+|/ɪd/|solo tras **t** o **d**|wanted, needed
+
+> *Worked* tiene una sola sílaba: «wérkt». *Wanted* tiene dos: «uón-tid».
+w: worked = wɜːkt = trabajó; stopped = stɒpt = paró; watched = wɒtʃt = vio; lived = lɪvd = vivió; played = pleɪd = jugó; called = kɔːld = llamó; wanted = ˈwɒntɪd = quiso; needed = ˈniːdɪd = necesitó; asked = ɑːskt = preguntó; decided = dɪˈsaɪdɪd = decidió
+q: ¿Cómo suena el final de *stopped*? | /t/ ; /d/ ; /ɪd/ | Tras la p, sorda, el -ed suena /t/. | stopped
+q: ¿Cómo suena el final de *needed*? | /ɪd/ ; /d/ ; /t/ | Tras d hace falta una sílaba más: need-id. | needed
+q: ¿Cómo suena el final de *played*? | /d/ ; /ɪd/ ; /t/ | Tras vocal, /d/. | played
+q: ¿Cuántas sílabas tiene *watched*? | Una ; Dos ; Tres | /wɒtʃt/. La e no suena. | watched
+q: ¿Cuántas sílabas tiene *decided*? | Tres ; Dos ; Cuatro | de-ci-ded: la raíz acaba en d. | decided
+q: ¿Cuál añade una sílaba con -ed? | visited ; cooked ; opened | *Visit* acaba en t: vis-it-id.
+q: ¿Cuál termina en /t/? | laughed ; loved ; started | La gh de *laugh* suena f, sorda: /lɑːft/.
+q: ¿Qué has oído? | We walked home. ; We walk home. | Se oye una t antes de *home*: es pasado. | We walked home.
+
+@@ s | s- | La s inicial | Spain, no «Espain»
+Ninguna palabra inglesa que empiece por s + consonante lleva una «e» delante. Es *Spain*, *school*, *stop*. Una e de más puede cambiar el sentido: *state* no es *estate*.
+
+- Alarga la s antes de seguir: ssss-pain, ssss-top.
+- En la frase, engánchala con la palabra anterior: *I speak* suena «ais-pik».
+- Entre una vocal y la s no hace falta parar: *a student*, *in Spain*.
+
+> En la tercera persona y el plural la s también se pronuncia, aunque en tu acento se aspire: *she works*, *two cats*.
+tip: Escucha si hay una vocal antes de la s.
+w: Spain = speɪn = España; school = skuːl = colegio; speak = spiːk = hablar; street = striːt = calle; small = smɔːl = pequeño; snow = snəʊ = nieve; sport = spɔːt = deporte; student = ˈstjuːdnt = estudiante; I speak Spanish. = aɪ ˈspiːk ˈspænɪʃ = Hablo español.
+p: state, steɪt, estado; estate, ɪˈsteɪt, finca, urbanización
+p: steam, stiːm, vapor; esteem, ɪˈstiːm, estima
+p: sleep, sliːp, dormir; asleep, əˈsliːp, dormido
+p: cross, krɒs, cruzar; across, əˈkrɒs, al otro lado
+q: ¿Cuántas sílabas tiene *Spain*? | Una ; Dos ; Tres | /speɪn/, de un golpe. | Spain
+q: ¿Cuántas sílabas tiene *stop*? | Una ; Dos ; Tres | Sin e delante: /stɒp/. | stop
+q: ¿Qué truco ayuda a no decir «espeak»? | Alargar la s: ssspeak ; Decir la e muy flojita ; Empezar por la p | Si empiezas ya en la s, no hay sitio para la e.
+q: ¿Qué has oído? | It's a state. ; It's an estate. | *State*: no hay vocal antes de la s. | It's a state.
+q: En *She speaks Spanish*, ¿cuántas eses hay que pronunciar en *speaks*? | Dos ; Una ; Ninguna | La del principio y la de tercera persona. | She speaks Spanish.
+
+@@ mudas | (k) | Letras mudas | knee, listen, island
+El inglés se escribe como sonaba hace siglos, así que muchas letras ya no se pronuncian. Hay patrones que se repiten.
+
+|Letra|Dónde|Ejemplos
+|k|kn-|know, knee, knife
+|w|wr-|write, wrong, answer
+|b|-mb, -bt|climb, thumb, debt, doubt
+|l|-alk, -ould, -alf|walk, talk, could, half
+|t|-sten, -stle|listen, castle, Christmas
+|gh|tras i, a, ou|night, daughter, thought
+|h|algunas|hour, honest
+
+> *Could*, *would* y *should* riman con *good*.
+w: know = nəʊ = saber; write = raɪt = escribir; climb = klaɪm = escalar; walk = wɔːk = andar; listen = ˈlɪsn = escuchar; castle = ˈkɑːsl = castillo; daughter = ˈdɔːtə = hija; hour = ˈaʊə = hora; island = ˈaɪlənd = isla; receipt = rɪˈsiːt = recibo; Wednesday = ˈwenzdeɪ = miércoles; vegetable = ˈvedʒtəbl = verdura
+q: ¿Qué letra no suena en *island*? | la s ; la l ; la d | /ˈaɪlənd/: «áilənd». | island
+q: ¿Qué letra no suena en *listen*? | la t ; la l ; la n | /ˈlɪsn/. | listen
+q: ¿Con qué rima *could*? | good ; cold ; cloud | La l es muda: /kʊd/. | could
+q: ¿Qué palabra SÍ pronuncia la h? | house ; hour ; honest | *House* se dice con h aspirada; *hour* y *honest* empiezan por vocal.
+q: *Write* suena igual que… | right ; white ; rate | La w es muda: /raɪt/ en los dos casos. | write
+q: ¿Qué letra no suena en *climb*? | la b ; la l ; la m | /klaɪm/. | climb
+q: ¿Cuántas sílabas tiene *Wednesday*? | Dos ; Tres ; Cuatro | «Uénz-dei». | Wednesday
+q: ¿Qué letra no suena en *receipt*? | la p ; la t ; la c | /rɪˈsiːt/. | receipt
+
+@@ hbv | h | Hache, uve y otras consonantes | hat, very, yes, shoes
+Consonantes que el español no distingue o hace demasiado fuertes.
+
+- **h**: un soplo de aire, como para empañar un cristal. No es la jota.
+- **v**: dientes sobre el labio y vibra. En inglés *berry* y *very* son distintas.
+- **sh / ch**: *sh* es pedir silencio (shh); *ch* es la de «chico».
+- **y / j**: *yes* empieza con una i muy suave; *jet*, con un golpe.
+- **m final**: cierra los labios. *Some* no es *son*.
+tip: Mira dónde se hace el sonido: labios, dientes o garganta.
+w: hotel = həʊˈtel = hotel; very = ˈveri = muy; vegetables = ˈvedʒtəblz = verduras; shoes = ʃuːz = zapatos; yes = jes = sí; job = dʒɒb = trabajo; usually = ˈjuːʒuəli = normalmente; from = frɒm = de, desde
+p: very, ˈveri, muy; berry, ˈberi, baya
+p: vet, vet, veterinario; bet, bet, apostar
+p: vote, vəʊt, votar; boat, bəʊt, barco
+p: shoes, ʃuːz, zapatos; choose, tʃuːz, elegir
+p: wash, wɒʃ, lavar; watch, wɒtʃ, mirar
+p: share, ʃeə, compartir; chair, tʃeə, silla
+p: yes, jes, sí; Jess, dʒes, Jess (nombre)
+p: use, juːz, usar; juice, dʒuːs, zumo
+p: heat, hiːt, calor; eat, iːt, comer
+p: hair, heə, pelo; air, eə, aire
+p: rice, raɪs, arroz; rise, raɪz, subir
+p: warm, wɔːm, cálido; worn, wɔːn, gastado
+q: La h de *hot* es… | un soplo suave de aire ; una jota ; muda | Si raspa, es una jota española. Piensa en empañar un cristal. | hot
+q: Para la v de *very*… | los dientes tocan el labio ; se juntan los dos labios ; la lengua toca los dientes | Si juntas los labios sale una b, y se oye *berry*. | very
+q: ¿Qué sonido hace *sh*? | El de pedir silencio ; El de «chico» ; El de «llave» | /ʃ/, continuo: se puede alargar.
+q: *Jacket* empieza como… | un golpe de d + y ; una i suave ; la jota de «jamón» | /dʒ/. La jota española no existe en inglés. | jacket
+q: ¿Qué has oído? | Can I share? ; Can I chair? | *Share*, con el sonido continuo de «shh». | Can I share?
+
+@@ palabra | ˈ◦ | El acento de palabra | PHOtograph, phoTOgrapher
+En inglés, equivocarse de sílaba tónica puede hacer que no te entiendan, aunque los sonidos estén bien. No se escribe, así que aprende cada palabra con su golpe.
+
+- **Sustantivos y adjetivos de dos sílabas**: casi siempre en la primera (*TAble, HAPpy, MOUNtain*).
+- **Verbos de dos sílabas**: a menudo en la segunda (*deCIDE, reLAX, beGIN*).
+- **-tion, -sion, -ic, -ity**: justo en la sílaba anterior (*inforMAtion, ecoNOmic, uniVERsity*).
+- **Compuestos**: en la primera palabra (*BUS stop, HAIRdresser*).
+
+|Sustantivo|Verbo
+|a REcord (disco)|to reCORD (grabar)
+|a PREsent (regalo)|to preSENT (presentar)
+|an INcrease (aumento)|to inCREASE (aumentar)
+w: photograph = ˈfəʊtəɡrɑːf = fotografía; photographer = fəˈtɒɡrəfə = fotógrafo; hotel = həʊˈtel = hotel; interesting = ˈɪntrəstɪŋ = interesante; information = ˌɪnfəˈmeɪʃn = información; university = ˌjuːnɪˈvɜːsəti = universidad; necessary = ˈnesəsəri = necesario; develop = dɪˈveləp = desarrollar; bus stop = ˈbʌs stɒp = parada de autobús; computer = kəmˈpjuːtə = ordenador
+q: ¿Dónde va el golpe en *develop*? | deVElop ; DEvelop ; develOP | /dɪˈveləp/. | develop
+q: ¿Dónde va en *information*? | inforMAtion ; INformation ; inFORmation | Las palabras en -tion llevan el acento justo antes. | information
+q: ¿Dónde va en *photographer*? | phoTOgrapher ; PHOtographer ; photoGRApher | Cambia respecto a PHOtograph. | photographer
+q: ¿Dónde va en *hotel*? | hoTEL ; HOtel ; en las dos igual | Una excepción entre los sustantivos. | hotel
+q: *They REcord* o *they reCORD* un disco: ¿cuál es el verbo? | reCORD ; REcord ; da igual | El verbo lleva el golpe en la segunda.
+q: ¿Dónde va en *interesting*? | INteresting ; inteRESTing ; interestING | Y se dice en tres sílabas: IN-trəst-ing. | interesting
+q: ¿Dónde va en *computer*? | comPUter ; COMputer ; compuTER | /kəmˈpjuːtə/. | computer
+q: ¿Dónde va en *comfortable*? | COMfortable ; comforTAble ; comFORtable | KUMF-tə-bəl. | comfortable
+
+@@ frase | ♪ | El acento de frase y el ritmo | qué palabras se dicen fuerte
+El español da el mismo tiempo a cada sílaba. El inglés da golpes en las **palabras con contenido** y corre en las demás. Estas dos frases duran casi lo mismo:
+
+- *CATS EAT FISH.*
+- *The CATS will have EATen the FISH.*
+
+|Suenan fuerte|Suenan flojas
+|sustantivos, verbos, adjetivos, adverbios|artículos, preposiciones, auxiliares
+|negaciones: don't, can't|pronombres
+|palabras interrogativas|and, but, that
+
+> Mover el golpe cambia el mensaje. *I didn't take YOUR coat* = cogí otro, no el tuyo.
+w: I'd like a cup of tea. = = Quiero una taza de té.; Where do you live? = = ¿Dónde vives?; I'm going to the station. = = Voy a la estación.; She doesn't work on Fridays. = = No trabaja los viernes.; What are you doing tonight? = = ¿Qué haces esta noche?; It's not mine, it's hers. = = No es mío, es suyo.
+q: En *I'm going to the shops*, ¿qué palabras llevan el golpe? | going y shops ; I'm y the ; to y the | Las de contenido. | I'm going to the shops.
+q: En *Can you help me?*, la palabra más fuerte es… | help ; can ; me | El verbo principal lleva la información. | Can you help me?
+q: Si digo *It's THEIR car*, quiero decir que… | es de ellos, no de otro ; es un coche, no una moto ; lo es ahora, no antes | El golpe marca el contraste.
+q: ¿Cuál de estas palabras casi nunca lleva golpe? | of ; never ; train | Las preposiciones cortas se reducen.
+q: En *I don't know*, ¿qué suena fuerte? | don't y know ; solo I ; ninguna | Las negaciones sí se acentúan. | I don't know.
+q: El ritmo inglés se parece más a… | un tambor con golpes regulares ; una ametralladora de sílabas iguales ; una nota sostenida | Golpes a intervalos regulares, y lo de en medio se comprime.
+
+@@ debiles | ðə | Formas débiles | can, for, to, of… cuando nadie las mira
+Unas 40 palabras gramaticales tienen dos pronunciaciones: la fuerte, si van solas o con énfasis, y la **débil**, casi siempre, con schwa. Por eso no las oyes: no es que hablen rápido, es que las dicen así.
+
+|Palabra|Fuerte|Débil|Ejemplo
+|can|/kæn/|/kən/|I can swim.
+|to|/tuː/|/tə/|I want to go.
+|for|/fɔː/|/fə/|It's for you.
+|of|/ɒv/|/əv/|a cup of tea
+|and|/ænd/|/ən/|fish and chips
+|was|/wɒz/|/wəz/|I was tired.
+
+> *I can go* /kən/ frente a *I can't go* /kɑːnt/: lo que distingue la negativa es la vocal larga, no la t.
+w: a cup of tea = ə ˈkʌp əv ˈtiː = una taza de té; fish and chips = ˌfɪʃ ən ˈtʃɪps = pescado con patatas; I can swim. = aɪ kən ˈswɪm = Sé nadar.; I can't swim. = aɪ ˈkɑːnt ˈswɪm = No sé nadar.; It's for you. = ɪts fə ˈjuː = Es para ti.; I was at home. = aɪ wəz ət ˈhəʊm = Estaba en casa.; a lot of people = ə ˈlɒt əv ˈpiːpl = mucha gente; Do you want to go? = dʒə ˈwɒnt tə ˈɡəʊ = ¿Quieres ir?
+tip: Can suena casi sin vocal (kn). Can't lleva una a larga.
+p: I can go., aɪ kən ˈɡəʊ, puedo ir; I can't go., aɪ ˈkɑːnt ɡəʊ, no puedo ir
+p: She can drive., ʃi kən ˈdraɪv, sabe conducir; She can't drive., ʃi ˈkɑːnt draɪv, no sabe conducir
+p: We can come., wi kən ˈkʌm, podemos ir; We can't come., wi ˈkɑːnt kʌm, no podemos ir
+p: I can see it., aɪ kən ˈsiː ɪt, lo veo; I can't see it., aɪ ˈkɑːnt siː ɪt, no lo veo
+q: ¿Cómo suena *of* en *a cup of tea*? | /əv/ ; /ɒf/ ; /ɒv/ fuerte | Débil, con schwa. | a cup of tea
+q: ¿Cómo se distingue mejor *can't* de *can*? | Por la a larga ; Por la t final ; Por el tono | La t a menudo ni se oye.
+q: ¿Cuándo se dice *can* fuerte? | En respuestas cortas: Yes, I can. ; En medio de la frase ; Nunca | Al final de la frase recupera su forma fuerte. | Yes, I can.
+q: *Fish and chips* suena… | fish ən chips ; fish AND chips ; fish i chips | La d desaparece y queda /ən/. | fish and chips
+q: ¿Qué has oído? | I can hear you. ; I can't hear you. | *Can* débil, sin a larga. | I can hear you.
+q: ¿Qué has oído? | I can't hear you. ; I can hear you. | Se oye la a larga de *can't*. | I can't hear you.
+
+@@ enlace | ‿ | Habla encadenada | por qué «not at all» suena «notatol»
+Los nativos no separan las palabras: las encadenan. Con cuatro reglas entenderás mucho más.
+
+- **Consonante + vocal**: se unen. *an apple* suena «a-napple»; *turn it off*, «tur-ni-toff».
+- **t o d entre consonantes**: desaparecen. *next day* suena «nex day».
+- **t/d + you**: se funden. *Did you* suena «diju»; *don't you*, «donchu».
+- **Vocal + vocal**: aparece una w o una y. *go out* suena «gowout»; *I agree*, «aiyagree».
+
+> En lo informal: *going to* suena «gonna», *want to* «wanna», *got to* «gotta». Reconócelas; escribirlas queda para los mensajes.
+w: not at all = ˌnɒt ə ˈtɔːl = de nada, en absoluto; an apple = ə ˈnæpl = una manzana; Turn it off. = ˈtɜː nɪ ˈtɒf = Apágalo.; next day = ˈneks ˈdeɪ = al día siguiente; Did you see it? = ˈdɪdʒə ˈsiː ɪt = ¿Lo viste?; go out = ˌɡəʊ ˈwaʊt = salir; What's it about? = ˈwɒts ɪt əˈbaʊt = ¿De qué va?; first of all = ˌfɜːst ə ˈvɔːl = antes de nada; Would you like a drink? = ˈwʊdʒə ˈlaɪk ə ˈdrɪŋk = ¿Quieres beber algo?
+q: *An ice cream* y *a nice cream* suenan… | casi igual ; muy distinto ; con pausa la primera | Por el enlace de la n con la vocal. Lo aclara el contexto. | an ice cream
+q: *Did you* en habla natural suena… | «diju» ; «did yu», separado ; «diyu» | La d y la y se funden en /dʒ/. | Did you see it?
+q: En *next week*, ¿qué sonido suele desaparecer? | la t ; la n ; la k final | Entre dos consonantes la t se cae. | next week
+q: *Gonna* es la forma relajada de… | going to ; want to ; got to | *I'm gonna go* = *I'm going to go*.
+q: *Turn it off* se encadena así: | tur-ni-toff ; turn-it-off, con pausas ; tur-it-of | Consonante final + vocal siguiente. | Turn it off.
+q: En *go out* aparece entre las vocales… | una w ; una r ; una pausa | Tras o y u, los labios forman una w. | go out
+
+@@ rima | ough | Se escribe igual, suena distinto | though, through, thought
+La ortografía inglesa no avisa. Estas familias hay que aprenderlas de oído.
+
+|-ough|Suena|Significa
+|though|«dóu»|aunque
+|through|«zru»|a través de
+|thought|«zot»|pensó
+|tough|«taf»|duro
+|cough|«cof»|tos
+
+- Mismo *-ea-*, tres sonidos: *meat* /iː/, *bread* /e/, *great* /eɪ/.
+- Homófonos: *there / their / they're*, *two / too / to*, *here / hear*, *buy / by / bye*.
+w: though = ðəʊ = aunque; through = θruː = a través de; thought = θɔːt = pensó; tough = tʌf = duro; cough = kɒf = tos; enough = ɪˈnʌf = suficiente; bread = bred = pan; great = ɡreɪt = genial; blood = blʌd = sangre; women = ˈwɪmɪn = mujeres; busy = ˈbɪzi = ocupado; suit = suːt = traje
+q: *Enough* rima con… | stuff ; though ; through | /ɪˈnʌf/: la gh suena f. | enough
+q: *Bread* rima con… | red ; bead ; made | /bred/. | bread
+q: *Women* suena… | wimin ; womén ; wuman | La o suena i corta: /ˈwɪmɪn/. | women
+q: ¿Cuáles suenan igual? | hear y here ; bear y beer ; live y leave | Los dos, /hɪə/.
+q: *Read* en pasado suena como… | red ; reed ; raid | Se escribe igual, pero se dice /red/.
+q: *Busy* empieza como… | bit ; bus ; boot | /ˈbɪzi/: «bísi», con s sonora. | busy
+q: *Blood* rima con… | mud ; food ; good | /blʌd/. | blood
+q: *Tough* significa duro y suena… | taf ; tou ; tof | /tʌf/. | tough
