@@ -15,12 +15,13 @@ def audio_id(t):
     return b36(a).rjust(7, "0") + b36(b).rjust(7, "0")
 
 def lista(D):
-    """[(texto, voz)] por orden de prioridad. D = datos de la app (los del index.html). La primera voz que pide un texto se lo queda."""
+    """[(texto, voz, huella, velocidad)] por orden de prioridad. D = datos de la app (los del index.html). La primera voz que pide un texto se lo queda."""
     out, seen = [], set()
-    def add(t, v):
+    VEL = {"A1": .88, "A2": .92, "B1": .97, "B2": 1.0}      # más despacio en los niveles bajos
+    def add(t, v, l="A2"):
         if "{" in t or not audio_text(t): return
         i = audio_id(t)
-        if i not in seen: seen.add(i); out.append((audio_text(t), v, i))
+        if i not in seen: seen.add(i); out.append((audio_text(t), v, i, VEL[l]))
     otra = {"bf_emma": "bm_george", "bf_isabella": "bm_lewis", "bm_george": "bf_isabella", "bm_lewis": "bf_emma"}
     for t in D["pron"]:
         for w in t["words"]: add(w[0], "bf_emma")
@@ -30,12 +31,12 @@ def lista(D):
             if len(q) > 3: add(q[3], "bm_george")
     for d in D["dialogs"]:
         for n in d["nodes"].values():
-            add(n["it"], d["voice"])
+            add(n["it"], d["voice"], d["lvl"])
             for o in n["o"]:
-                if "bad" not in o: add(o["it"], otra[d["voice"]])
+                if "bad" not in o: add(o["it"], otra[d["voice"]], d["lvl"])
         for a, _ in d["vocab"] + d["frasi"]: add(a, otra[d["voice"]])
     for s in D["stories"]:
-        for a, _ in s["s"]: add(a, s["voice"])
+        for a, _ in s["s"]: add(a, s["voice"], s["lvl"])
     for t in D["podcasts"]:
         for a, _ in t["frasi"]: add(a, t["sp"][0][2])
         for q, a, _ in t["domande"]: add(a, t["sp"][1][2])

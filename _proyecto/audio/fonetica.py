@@ -8,9 +8,10 @@ BATH = """ask asks asked asking castle castles class classes classroom classmate
 after afternoon afternoons afterwards laugh laughs laughed laughing dance dances danced dancing dancer chance chances answer answers answered answering plant plants planted branch branches photograph photographs example examples basket baskets
 master task tasks mask masks nasty rather staff craft crafts draft graph advance advanced demand demands command France sample samples plaster plasters disaster disasters vast cast broadcast forecast contrast grant granted advantage advantages glance castaway
 paragraph paragraphs lasting ghastly grasp grasped pastor flask cask slant chant enhance giraffe overpass broadcasts blast rafters raft shaft brass breakfast-no hourglass outcast telegraph autograph autographs""".split()
-SUELTAS = {"live": "lˈɪv", "use": "jˈuːz", "read": "ɹˈiːd", "lead": "lˈiːd", "close": "klˈəʊz", "wind": "wˈɪnd", "tear": "tˈeə", "to tear": "tə tˈeə", "excuse": "ɛkskjˈuːz", "abuse": "ɐbjˈuːz", "separate": "sˈɛpɹət", "minute": "mˈɪnɪt", "record": "ɹˈɛkɔːd", "present": "pɹˈɛzənt",
+SUELTAS = {"read, read, read": "ɹˈiːd, ɹˈɛd, ɹˈɛd", "tear, tore, torn": "tˈeə, tˈɔː, tˈɔːn", "live": "lˈɪv", "use": "jˈuːz", "read": "ɹˈiːd", "lead": "lˈiːd", "close": "klˈəʊz", "wind": "wˈɪnd", "tear": "tˈeə", "to tear": "tə tˈeə", "excuse": "ɛkskjˈuːz", "abuse": "ɐbjˈuːz", "separate": "sˈɛpɹət", "minute": "mˈɪnɪt", "record": "ɹˈɛkɔːd", "present": "pɹˈɛzənt",
   "to record": "tə ɹɪkˈɔːd", "to live": "tə lˈɪv", "to use": "tə jˈuːz", "to close": "tə klˈəʊz", "to lead": "tə lˈiːd", "to read": "tə ɹˈiːd", "increase": "ɪŋkɹˈiːs", "object": "ˈɒbdʒɛkt", "content": "kˈɒntɛnt", "row": "ɹˈəʊ", "bow": "bˈəʊ", "polish": "pˈɒlɪʃ", "Polish": "pˈəʊlɪʃ", "a": "ə", "the": "ðə", "vegetables": "vˈɛdʒtəbəlz", "a vegetable": "ə vˈɛdʒtəbəl"}
-PASADO = set()   # frases con «read» en pasado que la regla no detecta
+VIVO = re.compile(r"\blive (music|tv|television|coverage|entertainment|show|band|jazz|performance|concert|match|event)|(seen?|saw|watch\w*|play\w*|hear\w*) (it|them|him|her|\w+ )?\s?live\b|\b(their|our|your|my|his|own|people's|save|saved|many|of|nine|whole|busy|private|everyday|modern) lives\b", re.I)
+PASADO = re.compile(r"I read it in one night|I read an article|I only read the headline|I read a book yesterday")
 def _raw(t): return T.phonemize(t, "en-gb").strip()
 _B = {}
 for w in BATH:
@@ -55,6 +56,11 @@ def fonemas(t):
         out.append(a + k + z)
     s = " ".join(out)
     if re.search(r"\baunt", t, re.I): s = re.sub(r"(?<![\wˈˌ])([ˈˌ]?)ant(?=[is]|\b)", r"\1ɑːnt", s)
-    # «read» en pasado o participio suena /red/
-    if re.search(r"\bread\b", t) and (t in PASADO or re.search(r"\b(yesterday|last|ago|have|has|had|haven't|hasn't|I've|you've|we've|they've|was|were|been|being|be|just|ever)\b(?!.*\bto read\b)", t)): s = s.replace("ɹˈiːd", "ɹˈɛd").replace("ɹˌiːd", "ɹˈɛd")
+    # espeak dice «laiv» muchas veces cuando live/lives es el verbo
+    if re.search(r"\blives?\b", t, re.I) and not VIVO.search(t): s = re.sub(r"l([ˈˌ]?)aɪv", r"l\1ɪv", s)
+    s = re.sub(r"j([ˈˌ]?)uːzd (t[əʊ])", r"j\1uːst \2", s)     # used to = /juːst tə/
+    # «read» en pasado o participio suena /red/; en presente e infinitivo, /ri:d/
+    if re.search(r"\bread\b", t):
+        if re.search(r"\b(to|'ll|can't|can|please|or|so|will|I) read\b|'ll read", t, re.I) and not PASADO.search(t): s = s.replace("ɹˈɛd", "ɹˈiːd").replace("ɹˌɛd", "ɹˈiːd")
+        else: s = s.replace("ɹˈiːd", "ɹˈɛd").replace("ɹˌiːd", "ɹˈɛd")
     return s

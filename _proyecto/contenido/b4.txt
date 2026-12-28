@@ -1,0 +1,991 @@
+@@ deck arts | B1 | Cine, teatro y libros
+a play | una obra de teatro | We saw a play about two brothers who hate each other. | Vimos una obra sobre dos hermanos que se odian.
+the plot | el argumento, la trama | The plot is so complicated that I got lost. | La trama es tan complicada que me perdí.
+a character | un personaje | My favourite character dies in the first chapter. | Mi personaje favorito muere en el primer capítulo.
+the cast | el reparto | The whole cast came out to say thank you. | Todo el reparto salió a dar las gracias.
+the audience | el público | Half the audience was crying at the end. | Al final, medio público estaba llorando.
+the stage | el escenario | From up here you can see the whole stage. | Desde aquí arriba se ve todo el escenario.
+the interval | el descanso (en el teatro) | Let's get an ice cream in the interval. | Vamos a por un helado en el descanso.
+the box office | la taquilla | You can pick up your tickets at the box office. | Podéis recoger las entradas en la taquilla.
+a row | una fila (de asientos) | Our seats are in the front row. | Nuestros asientos están en la primera fila.
+a review | una crítica, una reseña | The film got terrible reviews, but I loved it. | La película tuvo unas críticas malísimas, pero a mí me encantó.
+subtitles | los subtítulos | I always watch series with subtitles in English. | Siempre veo las series con subtítulos en inglés.
+to be based on | estar basado en | The series is based on a true story. | La serie está basada en una historia real.
+to be set in | estar ambientado en | The novel is set in a small town in the seventies. | La novela está ambientada en un pueblo en los setenta.
+a series | una serie, una temporada | Have you seen the new series yet? | ¿Has visto ya la temporada nueva?
+gripping | que engancha, apasionante | It was so gripping that I read it in one night. | Enganchaba tanto que me lo leí en una noche.
+to give away the ending | destripar el final | Please don't give away the ending! | ¡No me destripes el final, por favor!
+
+@@ deck work | B1 | Trabajo y entrevistas
+a CV | un currículum | I've sent my CV to six hotels. | He mandado el currículum a seis hoteles.
+to apply for | solicitar (un puesto) | She's going to apply for the job in Birmingham. | Va a solicitar el puesto de Birmingham.
+a vacancy | una vacante | They've got a vacancy in the kitchen. | Tienen una vacante en la cocina.
+an interview | una entrevista | How did your interview go? | ¿Qué tal te fue la entrevista?
+experience | experiencia (sin plural) | Have you got any experience with children? | ¿Tienes experiencia con niños?
+a skill | una habilidad, una aptitud | Listening is a really useful skill. | Saber escuchar es una habilidad muy útil.
+training | la formación | They give you two weeks of training before you start. | Te dan dos semanas de formación antes de empezar.
+to hire | contratar | The café is hiring people for the summer. | La cafetería está contratando gente para el verano.
+the salary | el sueldo | The salary isn't great, but I like the team. | El sueldo no es para tirar cohetes, pero me gusta el equipo.
+to earn | ganar (dinero trabajando) | He earns more than his boss. | Gana más que su jefe.
+a shift | un turno | I'm on the night shift this week. | Esta semana estoy en el turno de noche.
+full-time | a tiempo completo | I'd like to work full-time after the summer. | Me gustaría trabajar a tiempo completo después del verano.
+to be self-employed | ser autónomo | My dad has been self-employed all his life. | Mi padre ha sido autónomo toda la vida.
+to resign | dimitir, dejar el puesto | The manager resigned after ten years. | El encargado dimitió después de diez años.
+to be made redundant | ser despedido por recorte de plantilla | Thirty people were made redundant last month. | El mes pasado despidieron a treinta personas en un recorte.
+to give notice | avisar de que dejas el trabajo | I have to give a month's notice before I leave. | Tengo que avisar con un mes de antelación si me voy.
+
+@@ deck friends | B1 | Amistad y relaciones
+a close friend | un amigo íntimo | I've only told a few close friends. | Solo se lo he contado a unos pocos amigos íntimos.
+a mate | un amigo, un colega (informal) | He's a mate from my football team. | Es un colega de mi equipo de fútbol.
+to get on with | llevarse bien con | Do you get on with your brother? | ¿Te llevas bien con tu hermano?
+to keep in touch | mantener el contacto | We've kept in touch since university. | Hemos mantenido el contacto desde la universidad.
+to lose touch | perder el contacto | I lost touch with her when she moved to Leeds. | Perdí el contacto con ella cuando se fue a Leeds.
+to bump into | encontrarse por casualidad con | I bumped into my old teacher in the supermarket. | Me encontré por casualidad con mi antigua profesora en el súper.
+to catch up | ponerse al día | Let's have a coffee and catch up. | Vamos a tomar un café y nos ponemos al día.
+to fall out | enfadarse, pelearse (y dejar de hablarse) | They fell out over a stupid joke. | Se enfadaron por una broma tonta.
+to make up | hacer las paces | We argued on Monday and made up on Tuesday. | Discutimos el lunes e hicimos las paces el martes.
+to go out with | salir con (ser pareja) | Is Leon still going out with that Italian girl? | ¿Leon sigue saliendo con esa chica italiana?
+to split up | romper, dejarlo (una pareja) | They split up after three years together. | Lo dejaron después de tres años juntos.
+to get engaged | prometerse | My cousin got engaged at the top of a mountain! | ¡Mi prima se prometió en la cima de una montaña!
+to have a lot in common | tener mucho en común | We have a lot in common, except for music. | Tenemos mucho en común, menos la música.
+to trust | confiar en | You can trust her with your keys. | Puedes confiar en ella y dejarle las llaves.
+reliable | de fiar, cumplidor | He's always late, but he's very reliable. | Siempre llega tarde, pero es muy de fiar.
+to let someone down | fallarle a alguien | I promised to help and I don't want to let them down. | Prometí ayudar y no quiero fallarles.
+
+@@ deck incidents | B1 | Accidentes e imprevistos
+to break down | averiarse (un coche) | Our van broke down on the motorway. | La furgoneta se nos averió en la autopista.
+a flat tyre | una rueda pinchada | We had a flat tyre and nobody could change it. | Teníamos una rueda pinchada y nadie sabía cambiarla.
+to crash into | chocar contra | A cyclist crashed into a parked car. | Un ciclista chocó contra un coche aparcado.
+to slip | resbalar | I slipped on the ice and landed on my back. | Resbalé en el hielo y caí de espaldas.
+to trip over | tropezar con | Someone's going to trip over that bag. | Alguien se va a tropezar con esa bolsa.
+a bruise | un moratón | I've got a huge bruise on my leg. | Tengo un moratón enorme en la pierna.
+injured | herido (en un accidente) | Luckily, nobody was injured. | Por suerte, nadie resultó herido.
+to spill | derramar, tirar (un líquido) | Sorry, I've spilt tea on your papers. | Perdona, he tirado té en tus papeles.
+a leak | una fuga, una gotera | There's a leak under the sink. | Hay una fuga debajo del fregadero.
+a power cut | un apagón | We played cards during the power cut. | Jugamos a las cartas durante el apagón.
+to lock yourself out | dejarse las llaves dentro | I've locked myself out again! | ¡Me he vuelto a dejar las llaves dentro!
+to steal | robar (una cosa) | Somebody stole my bike outside the library. | Alguien me robó la bici en la puerta de la biblioteca.
+to be burgled | sufrir un robo en casa | Our neighbours were burgled while they were on holiday. | A nuestros vecinos les entraron a robar mientras estaban de vacaciones.
+a witness | un testigo | The police are looking for witnesses. | La policía está buscando testigos.
+to report | denunciar, dar parte de | You should report it to the police. | Deberías denunciarlo a la policía.
+lost property | objetos perdidos | Ask at the lost property office. | Pregunta en la oficina de objetos perdidos.
+
+@@ deck childhood | B1 | Infancia y colegio
+to grow up | criarse, hacerse mayor | I grew up in a flat above a bakery. | Me crie en un piso encima de una panadería.
+primary school | el colegio (de primaria) | We've been friends since primary school. | Somos amigos desde el colegio.
+secondary school | el instituto | At secondary school I hated maths. | En el instituto odiaba las mates.
+a head teacher / a headteacher | un director de colegio | The head teacher knew all our names. | La directora se sabía el nombre de todos.
+the playground | el patio, el parque infantil | We used to play football in the playground. | Jugábamos al fútbol en el patio.
+break time | el recreo | At break time everyone ran outside. | En el recreo todos salían corriendo.
+to wear a uniform | llevar uniforme | Did you use to wear a uniform? | ¿Tú llevabas uniforme?
+naughty | travieso, malo (un niño) | My brother was much naughtier than me. | Mi hermano era mucho más travieso que yo.
+to tell someone off | regañar a alguien | Mum told us off for eating on the sofa. | Mamá nos regañó por comer en el sofá.
+strict | estricto | My grandparents weren't as strict as my parents. | Mis abuelos no eran tan estrictos como mis padres.
+spoilt | mimado, consentido | He was a spoilt child with too many toys. | Era un niño mimado con demasiados juguetes.
+to pass an exam | aprobar un examen | She passed all her exams without studying. | Aprobó todos los exámenes sin estudiar.
+to fail an exam | suspender un examen | I failed my maths exam twice. | Suspendí dos veces el examen de matemáticas.
+a nickname | un apodo, un mote | His nickname was Spider because of his long legs. | Su mote era Araña, por las piernas tan largas.
+hide-and-seek | el escondite | We played hide-and-seek until it got dark. | Jugábamos al escondite hasta que anochecía.
+a bedtime story | un cuento (para dormir) | Dad always fell asleep before the end of the bedtime story. | Papá siempre se dormía antes del final del cuento.
+
+@@ grammar b1-1 | B1 | El present perfect | Experiencias y resultados
+El **present perfect** une el pasado con el presente. Se forma con *have* o *has* + participio: *I've lost my ticket* = He perdido la entrada (y sigo sin ella).
+
+|Persona|Afirmativa|Negativa|Pregunta
+|I, you, we, they|I've seen it|I haven't seen it|Have you seen it?
+|he, she, it|she's seen it|she hasn't seen it|Has she seen it?
+
+El participio de los verbos regulares acaba en *-ed*, igual que el pasado. Los irregulares se aprenden: *see, saw, seen*.
+
+Lo usamos para dos cosas:
+
+- **Experiencias**, sin decir cuándo: *Have you ever been to Stratford?* = ¿Has estado alguna vez en Stratford?
+- **Resultados** que importan ahora: *They've closed the box office* = Han cerrado la taquilla.
+
+**Palabras que lo acompañan**
+
+|Palabra|Significado|Ejemplo
+|ever|alguna vez|Have you ever acted?
+|never|nunca|I've never read it.
+|just|acabar de|The play has just started.
+|already|ya (en afirmativas)|We've already eaten.
+|yet|ya (en preguntas), todavía (en negativas)|Has he arrived yet? He hasn't arrived yet.
+
+*Yet* va al final. Las demás van entre *have* y el participio.
+
+> *Been* y *gone* no son lo mismo. *She's been to Rome* = Ha estado en Roma, y ya ha vuelto. *She's gone to Rome* = Se ha ido a Roma, y allí sigue.
+
+En EE. UU. se oye mucho el pasado simple con *just, already* y *yet*: *I already ate*. En el Reino Unido, *I've already eaten*.
+err:
+- «He estado en Londres» es *I've been to London*, con *to*. No digas *I've been in London* para una visita.
+- *Never* ya es negativo: *I've never seen it*, no *I haven't never seen it*.
+- El auxiliar es siempre *have*, nunca *be*: *She has arrived*, no *She is arrived*.
+- «Acabo de comer» no es *I finish of eat*: es *I've just eaten*.
+- «Es la primera vez que vengo» lleva present perfect: *It's the first time I've come here*.
+ex:
+gap | ___ you ever ___ (be) to a Shakespeare play? | Have // been | *Have* + sujeto + *ever* + participio. El de *be* es *been*.
+mc | She has ___ her umbrella in the theatre. | leaved ; *left ; leave ; leaving | *Leave* es irregular: *leave, left, left*.
+table | Verbos irregulares | Verbo, Pasado, Participio | see = saw , seen ; go = went , gone ; write = wrote , written ; take = took , taken ; break = broke , broken ; forget = forgot , forgotten | Muchos participios irregulares acaban en *-en* o *-n*.
+gap | We ___ (not decide) which film to see yet. | haven't decided ; have not decided ; 've not decided | *Yet* al final con sentido de «todavía no» pide present perfect negativo.
+gap | I ___ (read) three of her novels so far, and I'm starting the fourth tonight. | 've read ; have read | *So far* es «hasta ahora». El participio de *read* se escribe igual, pero suena /red/.
+mc | I haven't bought the tickets ___. | already ; never ; *yet ; just | En negativas, «todavía» es *yet* y va al final.
+order | Nunca he conocido a un actor famoso. | I've never met a famous actor. | *Never* va entre *have* y el participio.
+gap | Where's Priya? She's ___ to the box office. She'll be back in a minute. (been o gone) | gone | Se ha ido y todavía no ha vuelto: *gone*.
+gap | You're very brown! Have you ___ to the beach? (been o gone) | been | Ha ido y ya ha vuelto, porque estás hablando con esa persona: *been*.
+mc | I've ___ started the book. I'm still on page two. | yet ; ever ; ago ; *just | *Just* entre *have* y el participio es «acabar de».
+gap | How many episodes ___ you ___ (watch) so far? | have // watched | La cuenta sigue abierta (*so far*), así que present perfect.
+tr | Nunca he estado en Escocia. | I've never been to Scotland. ; I have never been to Scotland. ; I haven't ever been to Scotland. ; I have not ever been to Scotland. | «Estar en» un sitio y volver es *been to*.
+order | ¿Has actuado alguna vez en una obra? | Have you ever acted in a play? | *Ever* se pone detrás del sujeto.
+gap | Would you like some lunch? No, thanks, I ___ (already, eat). | 've already eaten ; have already eaten ; 've eaten already ; have eaten already | *Already* suele ir entre *have* y el participio, aunque también puede ir al final.
+mc | It's the best film I ___. | have never seen ; *'ve ever seen ; ever have see ; 've seen ever | Tras un superlativo, el «nunca» español es *ever*: «la mejor que he visto nunca».
+gap | Good news! My sister ___ (just, finish) her first novel. | 's just finished ; has just finished | «Acaba de terminar» se dice con *has just* + participio.
+mc | Look! They ___ the theatre blue. | has painted ; are painted ; have paint ; *'ve painted | Ves el resultado ahora. *They* lleva *have* y el participio es *painted*.
+tr | He perdido las entradas. | I've lost the tickets. ; I have lost the tickets. ; I've lost my tickets. ; I have lost my tickets. | Resultado que importa ahora. *Lost* es el participio de *lose*.
+gap | This is the first time I ___ (see) a play in English. | 've seen ; have seen | Con *the first time* el español usa presente («es la primera vez que veo») y el inglés, present perfect.
+order | Acaban de abrir las puertas. | They've just opened the doors. | «Acabar de» no se traduce palabra por palabra: *have just* + participio.
+gap | He's seventy, he's still acting, and he ___ (never, miss) a performance. | 's never missed ; has never missed | Su carrera sigue, así que contamos una experiencia hasta hoy. *Never* ya niega la frase.
+tr | ¿Has terminado ya? | Have you finished yet? ; Have you finished already? ; Have you finished? ; Have you finished it yet? ; Have you finished it already? ; Are you done yet? ; Are you finished yet? ; Are you finished? ; Are you done? | En preguntas, «ya» es *yet*. Con *already* suenas sorprendido de que haya acabado tan pronto.
+
+@@ grammar b1-2 | B1 | Present perfect o pasado simple | El «he hecho» que engaña
+En España decimos «¿a qué hora has llegado?» o «esta noche he dormido fatal» sin pensarlo. Por eso se nos cuela el **present perfect** donde el inglés pide **past simple**.
+
+La pregunta que te tienes que hacer es: **¿digo o pienso cuándo pasó?**
+
+|Past simple|Present perfect
+|El momento está terminado|No dices cuándo, o el periodo sigue abierto
+|yesterday, last week, in 2019, two years ago, when I was a student|ever, never, yet, so far, since Monday
+|I sent it yesterday.|I've sent it.
+
+- *I've had two interviews this week* = He tenido dos entrevistas esta semana (la semana no ha terminado).
+- *I had an interview on Tuesday* = Tuve una entrevista el martes.
+
+**When pide pasado.** *When did you arrive?* = ¿Cuándo has llegado? Nunca *When have you arrived?*. Lo mismo con *What time…?*
+
+**De lo general al detalle.** Muchas conversaciones empiezan en present perfect y pasan al past simple en cuanto se cuentan los detalles:
+
+- *Have you ever worked in a kitchen?* = ¿Has trabajado alguna vez en una cocina?
+- *Yes, I worked in one last summer. It was very hot!* = Sí, trabajé en una el verano pasado. ¡Hacía muchísimo calor!
+
+> Si hablas de alguien que ya murió, su vida es un periodo cerrado: *My grandfather worked in a factory all his life*.
+
+*Today* y *this morning* dependen del momento. Por la mañana: *I've had three coffees this morning*. Por la tarde, la mañana ya terminó: *I had three coffees this morning*.
+err:
+- Con *yesterday*, *last week* o una fecha, siempre pasado simple: *I saw him yesterday*, no *I have seen him yesterday*.
+- «¿Cuándo has llegado?» es *When did you arrive?*
+- «Esta noche he dormido mal» es *I slept badly last night*: la noche ya pasó.
+- *Ago* va siempre con pasado simple: *She left two years ago*, no *She has left two years ago*.
+ex:
+gap | I ___ (start) this job in March. | started | *In March* dice cuándo, así que past simple.
+gap | She ___ (leave) the company two years ago. | left | *Ago* va siempre con pasado simple.
+mc | When ___ your CV? | have you sent ; you sent ; *did you send ; did you sent | *When* pregunta por un momento concreto: *did* + forma base.
+table | ¿Qué tiempo pide cada expresión? | Expresión, Tiempo | yesterday = past simple ; so far = present perfect ; three days ago = past simple ; not … yet = present perfect ; when I was ten = past simple ; since Monday = present perfect ; last week = past simple | Momento cerrado, past simple. Periodo que llega hasta ahora, present perfect.
+gap | What time ___ you ___ (finish) work last night? | did // finish | *Last night* está terminado. En español diríamos «has acabado» o «acabaste», en inglés solo hay una opción.
+gap | I ___ (not hear) from them yet, so I'm a bit nervous. | haven't heard ; have not heard ; 've not heard | *Yet* conecta con el presente: sigues esperando.
+mc | How ___ the interview yesterday? | *was ; has been ; has gone ; did | *Yesterday* cierra el momento y «¿qué tal fue?» es *How was…?*
+order | Acaban de contratar a una diseñadora. | They've just hired a designer. | «Acaban de» es *have just* + participio.
+gap | We ___ (know) each other since 2015, and we're still good friends. | 've known ; have known | *Since* une el pasado con ahora, así que present perfect.
+gap | The restaurant ___ (open) in 1977, and it closed last year. | opened | Hay una fecha, así que past simple.
+tr | ¿A qué hora has llegado? | What time did you arrive? ; What time did you get here? ; What time did you get in? ; At what time did you arrive? ; When did you arrive? ; When did you get here? ; What time did you come? ; What time did you get there? ; When did you get in? ; When did you get there? | Preguntas por un momento concreto: *did*, aunque en español digas «has llegado».
+mc | My great-grandfather ___ in a car factory all his life. He died in 1998. | has worked ; *worked ; has work ; is working | Su vida es un periodo cerrado: past simple.
+gap | Have you ever ___ (work) in a kitchen? Yes, I ___ (spend) two summers in one when I was a student. | worked // spent | Primero la experiencia, sin fecha. Después el detalle, con su momento.
+gap | I ___ (have) three interviews so far this month, and there's another one tomorrow. | 've had ; have had | *So far this month*: el mes sigue abierto.
+order | ¿Cuándo te ofrecieron el trabajo? | When did they offer you the job? | Con *when*, siempre *did*.
+mc | I ___ from her since she changed jobs. | didn't hear ; don't hear ; *haven't heard ; haven't heared | *Since* pide present perfect, y el participio de *hear* es *heard*.
+tr | Esta noche he dormido fatal. | I slept really badly last night. ; I slept badly last night. ; I slept terribly last night. ; I slept very badly last night. ; I slept awfully last night. ; Last night I slept really badly. ; Last night I slept badly. ; Last night I slept terribly. ; Last night I slept very badly. ; I had a terrible night's sleep last night. | «Esta noche», si ya ha pasado, es *last night*, y va con past simple.
+gap | Sorry, I ___ (not finish) the report yesterday because my laptop broke. | didn't finish ; did not finish | *Yesterday* obliga a usar *didn't*.
+gap | I ___ (miss) the bus this morning, so I got to work at ten. It's six o'clock now and I'm still here. | missed | Son las seis de la tarde: la mañana está cerrada y va en past simple.
+mc | We can't get in! Our boss ___ her keys. | have lost ; has losed ; is lost ; *has lost | El resultado se nota ahora. *Our boss* es singular y el participio es *lost*.
+order | No me dieron el trabajo. | I didn't get the job. | Lo natural es *get the job*, sin traducir «me dieron».
+gap | I've ___ (apply) for ten jobs this year, and last week I finally ___ (get) one! | applied // got | *This year* sigue abierto, *last week* está cerrado.
+tr | ¿Has visto a Marta hoy? | Have you seen Marta today? ; Did you see Marta today? | El día no ha terminado: present perfect. *Did you see…?* también vale si piensas en un momento que ya pasó.
+
+@@ grammar b1-3 | B1 | For, since y ago | Llevo dos años viviendo aquí
+«Llevo dos años en Nottingham», «vivo aquí desde 2019», «hace un año que no la veo». El español usa el presente. El inglés, el **present perfect**, porque la situación empezó en el pasado y llega hasta hoy.
+
+|Palabra|Qué la sigue|Ejemplo
+|for|una duración|I've lived here for two years.
+|since|el momento en que empezó|I've lived here since 2019.
+|ago|va detrás de la duración, con pasado simple|I moved here two years ago.
+
+- *We've been friends for ages* = Somos amigos desde hace siglos.
+- *I've had this phone since Christmas* = Tengo este móvil desde Navidad.
+
+**¿Cuánto tiempo llevas…?** se pregunta con *How long*: *How long have you known Imogen?* = ¿Desde cuándo conoces a Imogen?
+
+**Present perfect continuous:** *have been* + verbo en *-ing*. Es el equivalente más natural de «llevar + gerundio»:
+
+- *I've been waiting for an hour* = Llevo una hora esperando.
+- *She's been learning English since May* = Lleva desde mayo aprendiendo inglés.
+
+También explica el estado en que te encuentras a alguien: *You're soaked! Have you been running?* = ¡Estás empapado! ¿Has estado corriendo?
+
+> Los verbos de estado (*know, be, have, like*) no van en continuo: *I've known him for years*, no *I've been knowing him*.
+
+Con *live* y *work* puedes usar las dos formas: *I've lived here for a year* y *I've been living here for a year* dicen casi lo mismo.
+
+**Tiempo sin hacer algo:** *I haven't seen her for a year* = Hace un año que no la veo.
+err:
+- «Vivo aquí desde hace un año» no es *I live here since one year*. Di *I've lived here for a year*.
+- *Since* no va con duraciones: *for three months*, no *since three months*.
+- «Desde» no es *from* si llega hasta hoy: *I've been here since Monday*.
+- «Hace dos años» (un momento) es *two years ago*, y va detrás: nunca *ago two years*.
+- «Llevo una hora esperando» no usa *carry* ni *take*: es *I've been waiting for an hour*.
+ex:
+gap | I've lived in this street ___ 2018. (for o since) | since | 2018 es el punto de partida: *since*.
+gap | She's worked with us ___ six months. (for o since) | for | *Six months* es una duración: *for*.
+mc | I ___ here since March. | live ; am living ; lived ; *have lived | «Vivo aquí desde marzo» va en present perfect, porque empezó antes y sigue ahora.
+table | ¿For o since? | Expresión, Palabra | two years = for ; Monday = since ; I was a child = since ; ages = for ; half past eight = since ; a long time = for ; last summer = since | *For* con duraciones, *since* con el momento en que empezó.
+gap | We met ten years ___, and we still talk every day. | ago | *Ago* va detrás de la duración y con pasado simple.
+gap | How ___ have you known Imogen? Since primary school. | long | «¿Desde cuándo?» se pregunta con *How long*.
+order | ¿Cuánto tiempo llevas esperando? | How long have you been waiting? | *How long* + *have you been* + verbo en *-ing*.
+gap | At last! I've been ___ (wait) for you for half an hour. | waiting | *Have been* + *-ing* es «llevar + gerundio».
+mc | How long ___ each other? Since we were at school. | do you know ; *have you known ; have you been knowing ; are you knowing | *Know* no va en continuo, y la pregunta incluye el presente: *have you known*.
+gap | My grandparents ___ (be) married for fifty years, and they still hold hands. | 've been ; have been | Siguen casados, así que present perfect. Con *were* parecería que ya no lo están.
+gap | When ___ you ___ (start) playing the drums? About a year ago. | did // start | *When* pregunta por un momento: past simple.
+mc | I haven't seen Nadia ___ last summer. | *since ; for ; from ; ago | *Last summer* es un momento. «Desde», si llega hasta hoy, es *since*.
+tr | Llevo una hora esperando. | I've been waiting for an hour. ; I have been waiting for an hour. ; I've been waiting an hour. ; I have been waiting an hour. ; I've been waiting for one hour. ; I have been waiting for one hour. ; I've been here waiting for an hour. ; I've been waiting here for an hour. | «Llevar + gerundio» es *have been* + *-ing* + *for*.
+gap | How long ___ you ___ (learn) English? About three years, and I still love it. | have // been learning | Es una actividad que sigue: present perfect continuous.
+order | ¿Llevas mucho tiempo viviendo aquí? | Have you been living here for long? | La duración, con *for*, va al final. En preguntas, «mucho tiempo» es *for long*.
+mc | You're covered in paint! What ___? | do you do ; are you been doing ; *have you been doing ; have you been done | Ves las consecuencias de una actividad reciente: *have you been doing*.
+gap | I ___ (not have) a day off since July. | haven't had ; have not had ; 've not had | Con *since*, present perfect. El participio de *have* es *had*.
+tr | La conozco desde hace años. | I've known her for years. ; I have known her for years. ; I've known her for ages. ; I have known her for ages. ; I've known her for many years. ; I have known her for many years. | *Know* es un verbo de estado: *I've known*, sin continuo.
+gap | I've ___ (read) this book for three weeks and I'm only on page forty. | been reading | No lo has terminado: la actividad sigue, así que *been reading*.
+order | ¿No os veis desde el instituto? | Haven't you seen each other since secondary school? | «Os» recíproco es *each other*, y el verbo va en present perfect.
+mc | He's been a nurse ___ he left school. | for ; from ; during ; *since | «Desde que» es *since*, seguido de una frase en pasado.
+gap | It ___ (rain) non-stop since this morning, and I haven't got an umbrella. | 's been raining ; has been raining | Empezó esta mañana y sigue: *has been raining*.
+tr | Empecé a trabajar aquí hace tres años. | I started working here three years ago. ; I started to work here three years ago. ; I began working here three years ago. ; I began to work here three years ago. ; Three years ago I started working here. ; Three years ago I started to work here. | Un momento concreto del pasado: past simple y *ago* detrás de la duración.
+
+@@ grammar b1-4 | B1 | Past continuous y past perfect | Contar bien lo que pasó
+Para contar una historia necesitas tres pasados. El **past simple** hace avanzar los hechos. Los otros dos dan el fondo y lo que ocurrió antes.
+
+|Tiempo|Forma|Para qué sirve
+|Past simple|I slipped|un hecho completo
+|Past continuous|I was walking|lo que estaba en marcha
+|Past perfect|I had left|lo que había pasado antes
+
+**Past continuous:** *was* o *were* + *-ing*. Es el «estaba haciendo» español. Lo normal es que una acción corta interrumpa a la larga:
+
+- *I was crossing the road when I heard a crash* = Estaba cruzando la calle cuando oí un choque.
+- *While we were sleeping, someone stole the car* = Mientras dormíamos, alguien robó el coche.
+
+Suele ir *while* con la acción larga y *when* con la corta.
+
+**Past perfect:** *had* + participio, igual para todas las personas. Es el «había hecho» español:
+
+- *When I got home, they had gone* = Cuando llegué a casa, se habían ido.
+- *By the time the police arrived, he had escaped* = Para cuando llegó la policía, ya se había escapado.
+
+Fíjate en la diferencia:
+
+- *When I arrived, she left* = Cuando llegué, se fue. (Primero llegué yo.)
+- *When I arrived, she had left* = Cuando llegué, se había ido. (Ya no la vi.)
+
+> El imperfecto español no siempre es past continuous. Para costumbres usa past simple o *used to*: *I played tennis every Friday* = Jugaba al tenis todos los viernes.
+
+Los verbos de estado siguen sin ir en continuo: *I knew the answer* = Sabía la respuesta, nunca *I was knowing*.
+err:
+- «Estaba lloviendo» es *It was raining*, con *it* y con *was*: ni *Was raining* ni *It raining*.
+- «Durante» y «mientras» no se mezclan: *during the film*, pero *while we were watching the film*.
+- *Had* va con participio, no con pasado: *had gone*, no *had went*.
+- «Estaba sentado» es *I was sitting*, y «estaba tumbado», *I was lying*.
+ex:
+gap | I ___ (have) a shower when the lights went out. | was having | La ducha estaba en marcha cuando se fue la luz.
+mc | What ___ at nine o'clock last night? | did you doing ; you were doing ; *were you doing ; was you doing | En la pregunta, *were* va delante de *you*.
+table | Los tres pasados con she | Verbo, Past simple, Past continuous, Past perfect | go = went , was going , had gone ; write = wrote , was writing , had written ; steal = stole , was stealing , had stolen ; break = broke , was breaking , had broken ; run = ran , was running , had run | El past perfect usa el participio (la tercera columna de las listas de verbos), no el pasado.
+gap | I ___ (walk) down Steep Hill when I slipped on some wet leaves. | was walking | Acción larga en continuo, y la corta (*slipped*) en past simple.
+mc | I was reading in bed when I ___ a strange noise. | was hearing ; *heard ; hear ; heared | Oír el ruido es el hecho corto que interrumpe. *Hear* es irregular: *heard*.
+gap | He ___ (not look) where he was going, and he walked into a lamp post. | wasn't looking ; was not looking | Describe lo que (no) estaba haciendo en ese momento.
+gap | When we got to the platform, the train ___ already ___ (leave), so we took a taxi. | had // left | El tren se fue antes de que llegarais: past perfect.
+order | ¿Por qué estaban discutiendo tus vecinos? | Why were your neighbours arguing? | «Discutir» es *argue*. *Discuss* es hablar de algo.
+mc | ___ we were waiting for the ambulance, a neighbour brought us some tea. | During ; Meanwhile ; Along ; *While | Delante de una frase con verbo va *while*. *During* solo va con un sustantivo.
+gap | By the time I noticed, somebody ___ (take) my bag. | had taken ; 'd taken | *By the time* marca que lo otro ya había ocurrido.
+gap | ___ you ___ (sleep) when I called? You sounded very tired. | Were // sleeping | Preguntas por lo que estaba en marcha en ese momento.
+tr | Estaba lloviendo cuando salimos. | It was raining when we left. ; It was raining when we went out. ; When we left, it was raining. ; When we went out, it was raining. ; When we left it was raining. ; When we went out it was raining. | No olvides el sujeto *it*. «Salir» puede ser *leave* o *go out*.
+gap | I was asleep when the phone rang, so I ___ (not hear) it. | didn't hear ; did not hear | *Hear* es un verbo de estado y el hecho es puntual: past simple.
+mc | The police arrived quickly, but the thief ___. | has already escaped ; already was escaping ; *had already escaped ; had already escape | Escapó antes de que llegaran: *had* + participio.
+gap | She was very upset because she ___ (never, have) an accident before. | had never had ; 'd never had | *Had never had*: el primer *had* es el auxiliar y el segundo, el participio de *have*.
+order | Alguien había dejado la puerta abierta. | Someone had left the door open. | *Leave the door open*: el adjetivo va al final.
+gap | When Mum got home, I ___ (cook) and my brother was laying the table. | was cooking | Dos acciones en marcha a la vez cuando llegó mamá: las dos en continuo.
+mc | I ___ him before that night, so I didn't know his name. | have never met ; was never meeting ; had never meet ; *had never met | Hablas de lo que había pasado antes de otro momento del pasado.
+tr | Cuando llegamos, la película ya había empezado. | When we arrived, the film had already started. ; When we got there, the film had already started. ; When we arrived, the film had already begun. ; When we got there, the film had already begun. ; The film had already started when we arrived. ; The film had already started when we got there. ; When we arrived the film had already started. ; When we got there the film had already started. | Primero empezó la película: *had already started*.
+gap | The road was dangerous that night because it ___ (rain) and there were no street lights. | was raining ; had rained ; had been raining | El fondo de la escena va en continuo. Con *had rained* dirías que había llovido antes.
+order | ¿De qué os estabais riendo? | What were you laughing at? | *Were* va delante de *you*, y la preposición de *laugh at* se queda al final.
+gap | Nobody wanted lunch because we ___ (already, eat) at the station. | had already eaten ; 'd already eaten ; had eaten already ; 'd eaten already | Comisteis antes del momento del que hablas: past perfect.
+tr | Me había dejado el móvil en el taxi. | I'd left my phone in the taxi. ; I had left my phone in the taxi. ; I'd left my mobile in the taxi. ; I had left my mobile in the taxi. ; I'd left my phone in the cab. ; I had left my phone in the cab. ; I'd left my mobile phone in the taxi. ; I had left my mobile phone in the taxi. | «Dejarse algo» es *leave*, sin reflexivo, y con *my*.
+
+@@ grammar b1-5 | B1 | Used to, would y be used to | Lo que solías hacer y a lo que te has acostumbrado
+**Used to + infinitivo** habla de costumbres y situaciones del pasado que ya no se dan. Equivale a nuestro «antes hacía» o «solía hacer»:
+
+- *I used to live in Sheffield* = Antes vivía en Sheffield.
+- *There used to be a cinema here* = Aquí antes había un cine.
+
+|Afirmativa|Negativa|Pregunta
+|I used to smoke|I didn't use to smoke|Did you use to smoke?
+
+Con *did* desaparece la *-d*: *didn't use to*. Al hablar no se nota.
+
+**Would + infinitivo** también cuenta costumbres pasadas, sobre todo al recordar la infancia: *On Sundays we would visit my gran* = Los domingos íbamos a ver a mi abuela. Solo vale para acciones que se repetían. Con estados (*be, have, live, like*) usa *used to*: *I used to have a bike*, no *I would have a bike*.
+
+**Be used to** es otra cosa: «estar acostumbrado a». Aquí *to* es una preposición, así que detrás va un sustantivo o un verbo en *-ing*:
+
+|Expresión|Significado|Ejemplo
+|used to do|antes hacía|I used to get up at five.
+|be used to doing|estar acostumbrado a|I'm used to getting up at five.
+|get used to doing|acostumbrarse a|I'm getting used to getting up at five.
+
+- *She isn't used to the cold* = No está acostumbrada al frío.
+- *You'll get used to it* = Ya te acostumbrarás.
+
+> *Used to* solo existe en pasado. «Suelo comer a las dos» es *I usually have lunch at two*, nunca *I use to have lunch at two*.
+err:
+- Para «suelo» no digas *I use to*: es *I usually* + presente.
+- «Estoy acostumbrado a madrugar» es *I'm used to getting up early*, no *I'm used to get up early*.
+- «Antes tenía un perro» es *I used to have a dog*. *I would have a dog* significa «tendría un perro».
+- En preguntas y negativas, con *did* no se escribe la *-d*: *Did you use to…?*
+ex:
+gap | We ___ to live near the canal, but we moved when I was ten. (antes vivíamos) | used | «Antes vivíamos»: *used to* + infinitivo.
+mc | I ___ to be scared of dogs, but now I've got two. | use ; *used ; was used ; am used | Es una situación pasada que ya no se da: *used to*, sin *be*.
+gap | Grandad used to ___ (cycle) to school every day, even in the snow. | cycle | Con *used to* para costumbres pasadas va el infinitivo.
+gap | ___ you use to wear a uniform? | Did | La pregunta en pasado se hace con *did*, y por eso *use* pierde la *-d*.
+table | ¿Qué forma va detrás? | Verbo, I used to…, I'm used to… | play = play , playing ; drive = drive , driving ; get up = get up , getting up ; swim = swim , swimming ; share = share , sharing ; be = be , being | Tras *used to* (antes) va infinitivo. Tras *be used to* (estar acostumbrado), *-ing*.
+gap | I didn't ___ to like olives, but now I love them. | use | *Didn't* ya lleva el pasado, así que *use* va sin *-d*.
+order | Antes había más tiendas. | There used to be more shops. | «Había» es *there used to be*, tanto en singular como en plural.
+gap | I'm used to ___ (get) up early, so six o'clock is fine for me. | getting | Aquí *to* es preposición: verbo en *-ing*.
+mc | On Sundays I ___ up at nine and have breakfast in bed. | use to get ; am used to get ; usual get ; *usually get | «Suelo» en presente es *usually*. *Use to* no existe en presente.
+tr | Antes fumaba. | I used to smoke. ; He used to smoke. ; She used to smoke. ; I used to be a smoker. | Costumbre que ya no se da: *used to* + infinitivo.
+gap | There ___ to be a cinema on this corner. Now it's a gym. | used | *There used to be* es «antes había».
+mc | When I was little, we ___ a big black dog called Soot. | would have ; were used to have ; *used to have ; use to have | *Have* aquí es un estado, así que no admite *would*.
+gap | She isn't used to ___ (eat) dinner so early. In Spain she eats at ten. | eating | «No está acostumbrada a cenar»: *be used to* + *-ing*.
+gap | I've lived in Sheffield for ten years, so I'm ___ to the hills now. | used ; accustomed | *Be used to* también va seguido de un sustantivo.
+order | No estoy acostumbrado a este calor. | I'm not used to this heat. | «Estar acostumbrado a» es *be used to*.
+mc | How ___ to work before you had a car? | used you to get ; *did you use to get ; did you used get ; do you use to get | *How* + *did* + sujeto + *use to* + verbo.
+gap | What games ___ you ___ to play at break time? (used to) | did // use | En preguntas, *used to* se convierte en *did … use to*.
+gap | Every summer Gran ___ take us to the seaside and buy us chips. (would o used) | would | Detrás no hay *to*, así que tiene que ser *would*. Con *used* sería *used to take*.
+tr | Estoy acostumbrado a trabajar solo. | I'm used to working alone. ; I am used to working alone. ; I'm used to working on my own. ; I am used to working on my own. ; I'm used to working by myself. ; I am used to working by myself. | *Be used to* + *-ing*. *I used to work alone* sería «antes trabajaba solo».
+gap | It's hard at first, but don't worry, you'll soon ___ used to the cold. | get ; be ; become ; grow | «Acostumbrarse» es *get used to*. *Get* marca el cambio.
+order | ¿Antes llevabas gafas? | Did you use to wear glasses? | El «antes» ya está dentro de *use to*, no hace falta *before*.
+mc | Driving on the left was strange, but I ___ used to it. | soon did ; soon used ; soon had ; *soon got | «Me acostumbré» es *I got used to it*.
+tr | De pequeño vivía en un pueblo. | When I was little, I lived in a village. ; When I was little, I used to live in a village. ; When I was a child, I lived in a village. ; When I was a child, I used to live in a village. ; When I was a kid, I lived in a village. ; When I was a kid, I used to live in a village. ; I lived in a village when I was little. ; I used to live in a village when I was little. ; I lived in a village when I was a child. ; I used to live in a village when I was a child. ; As a child, I lived in a village. ; As a child, I used to live in a village. ; I lived in a village as a child. ; I used to live in a village as a child. ; When I was young, I lived in a village. ; When I was young, I used to live in a village. | «De pequeño» es *when I was little*. *Would live* no vale, porque *live* es un estado.
+
+@@ grammar b1-11 | B1 | Verbos y adjetivos con preposición | Depend on, listen to, good at
+Muchos verbos y adjetivos ingleses van pegados a una preposición fija, y casi nunca es la que esperas desde el español: «soñar **con**» es *dream **about***, y «depender **de**» es *depend **on***. No hay regla. Lo que funciona es aprender las dos palabras juntas, como si fueran una.
+
+|Verbo + preposición|Significado
+|depend on|depender de
+|listen to|escuchar
+|wait for|esperar
+|look for|buscar
+|think about|pensar en
+|ask for|pedir
+|spend (money) on|gastar en
+|belong to|pertenecer a
+
+|Adjetivo + preposición|Significado
+|good at, bad at|bueno en, malo en
+|married to|casado con
+|interested in|interesado en
+|afraid of|con miedo a
+|fed up with|harto de
+|famous for|famoso por
+
+- *I'm listening to a podcast* = Estoy escuchando un pódcast.
+- *It depends on the price* = Depende del precio.
+
+**Detrás de una preposición, el verbo va en -ing:** *She's good at drawing* = Se le da bien dibujar.
+
+**En las preguntas, la preposición se queda al final:** *What are you thinking about?* = ¿En qué piensas? *Who are you waiting for?* = ¿A quién esperas?
+
+> También pasa al revés: algunos verbos llevan preposición en español y ninguna en inglés. *Enter the room* = entrar **en** la sala. *Discuss the problem* = hablar **del** problema. *Marry someone* = casarse **con** alguien.
+
+**Llegar a:** *arrive in* con ciudades y países, *arrive at* con edificios y lugares concretos. Con *get*, siempre *to*: *We got to Lincoln at noon*.
+err:
+- «Depende de» no es *depends of*: es *depends on*.
+- «Escuchar música» necesita *to*: *listen to music*, no *listen music*.
+- «Casado con» no es *married with*: es *married to*.
+- «Pensar en» no es *think in*: es *think about*.
+- «Pedir la cuenta» es *ask for the bill*. *Ask the bill* sería hacerle una pregunta a la cuenta.
+ex:
+gap | I always listen ___ podcasts on the train. | to | «Escuchar algo» necesita siempre *to*.
+gap | Shall we eat outside? It depends ___ the weather. | on ; upon | «Depender de» es *depend on*, nunca *of*.
+mc | My aunt is married ___ a dentist. | with ; *to ; of ; at | «Casado con» se dice *married to*.
+table | ¿Qué preposición llevan? | Palabra, Preposición | good = at ; interested = in ; afraid = of ; responsible = for ; similar = to ; proud = of ; fed up = with | Apréndelos en pareja: *good at*, *proud of*, *similar to*.
+gap | I'm really bad ___ remembering names. | at | «Malo en» o «se me da mal» es *bad at*, y detrás va *-ing*.
+order | ¿De qué estáis hablando? | What are you talking about? | La preposición se queda al final de la pregunta.
+gap | You're very quiet. What are you thinking ___? | about ; of | «Pensar en» es *think about*, y la preposición no desaparece en la pregunta.
+mc | Excuse me, could we ask ___ the bill, please? | to ; (nada) ; by ; *for | «Pedir algo» es *ask for*. Sin preposición, *ask* es «preguntar».
+gap | He spends all his money ___ video games. | on | «Gastar en» es *spend on*, no *in*.
+gap | We arrived ___ Lincoln at noon. | in ; into | Con ciudades, *arrive in*. Nunca *arrive to*.
+tr | Depende de ti. | It depends on you. ; It's up to you. ; It is up to you. ; That depends on you. ; That's up to you. | Las dos valen. *It's up to you* es lo normal cuando le dejas decidir a la otra persona.
+mc | The city is famous ___ its cathedral. | *for ; by ; with ; to | «Famoso por» es *famous for*.
+gap | Who does this coat belong ___? | to | *Belong to* es «pertenecer a»: «¿De quién es este abrigo?».
+gap | Thank you ___ helping me with my bags. | for | *Thank you for* + *-ing*.
+order | Todo el mundo se rio de mi sombrero. | Everyone laughed at my hat. | «Reírse de» es *laugh at*.
+mc | I dreamt ___ you last night. You were driving a bus! | with ; on ; *about ; at | «Soñar con» es *dream about*. Aquí *with* es un calco del español.
+gap | The flat consists ___ two rooms and a tiny kitchen. | of | «Constar de» es *consist of*.
+tr | ¿Qué tipo de música escuchas? | What kind of music do you listen to? ; What music do you listen to? ; What sort of music do you listen to? ; What type of music do you listen to? ; What kind of music are you listening to? | No te dejes el *to* al final.
+gap | My mum is worried ___ my exams. | about | «Preocupado por» es *worried about*.
+mc | Let's discuss ___ the problem tomorrow. | about ; *(nada) ; of ; on | *Discuss* ya significa «hablar de», así que no lleva preposición.
+gap | She apologised ___ the manager ___ arriving late. | to // for | Pides perdón *to* una persona *for* algo.
+order | Estoy harto de esta lluvia. | I'm fed up with this rain. | «Harto de» es *fed up with*.
+gap | I'm looking forward ___ seeing you on Friday! | to | En *look forward to*, *to* es preposición. Por eso sigue *seeing* y no *see*.
+tr | Se casó con un italiano. | She married an Italian. ; She got married to an Italian. ; He married an Italian. ; He got married to an Italian. ; She married an Italian man. ; He married an Italian man. ; She got married to an Italian man. ; He got married to an Italian man. | *Marry* va directo, sin preposición. *Get married* lleva *to*, nunca *with*.
+
+@@ placement
+b1-1 | I haven't seen that film ___. | already | *yet | never | still not
+b1-2 | We ___ a new flat last month. | have found | have find | finded | *found
+b1-3 | I've worked here ___ three years. | since | ago | *for | from
+b1-4 | When I got home, my flatmate ___ to bed, so I ate alone. | *had gone | has gone | had went | was go
+b1-5 | It took months, but now I'm used to ___ on the left. | drive | *driving | drove | driven
+
+@@ culture u18 | Hablas Shakespeare sin saberlo
+William Shakespeare nació en Stratford-upon-Avon en 1564 y todavía se cuela en las conversaciones. *To break the ice* (romper el hielo) y *a wild goose chase* (una búsqueda inútil, «perseguir un ganso salvaje») se hicieron famosas gracias a sus obras. No siempre las inventó él: algunas expresiones que se le atribuyen ya circulaban antes, y él las popularizó. Si en Stratford oyes *it's all Greek to me*, no te hablan de Grecia: es su «me suena a chino».
+
+@@ culture u19 | El plato más británico lleva curry
+Si preguntas a un británico por su cena favorita, es fácil que te diga *a curry*. Llegó con las familias del sur de Asia y hoy es tan británico como el *fish and chips*. Birmingham tiene además plato propio: el *balti*, que popularizó la comunidad pakistaní en los años setenta. Se sirve en la misma sartén metálica en la que se cocina y se come con pan *naan*. Para quedar, basta con *Fancy a curry?*
+
+@@ culture u20 | Ay up, me duck!
+En Nottingham verás a Robin Hood en estatuas, autobuses y pubs. Lo que quizá no esperes es que la cajera te llame *duck* (pato). En esta zona es un trato cariñoso, igual para hombres que para mujeres, y *Ay up, me duck!* equivale a «¡Hola, cielo!». En Yorkshire dirán *love*, en Newcastle *pet*, y *mate* sirve casi en todas partes. No están ligando contigo: solo son amables.
+
+@@ culture u21 | La aguja que ganó a las pirámides
+La catedral de Lincoln tuvo una aguja de madera y plomo tan alta que, según se suele contar, fue el edificio más alto del mundo durante más de dos siglos, hasta que se vino abajo en 1548. La altura exacta se discute. El gótico inglés tiene nombres propios: el *Decorated* se llena de curvas y tracerías, y el *Perpendicular*, posterior, apuesta por líneas verticales y ventanales enormes. En Lincoln busca al *Imp*, un diablillo de piedra escondido en el Coro de los Ángeles.
+
+@@ culture u22 | Remember, remember
+El 5 de noviembre es *Bonfire Night*. En 1605 pillaron a Guy Fawkes con barriles de pólvora bajo el Parlamento, y desde entonces se celebra que el plan fracasó con hogueras y fuegos artificiales. Antes los niños paseaban un muñeco, *the guy*, pidiendo monedas. En Yorkshire se come *parkin*, un bizcocho de avena y jengibre. Llega justo después de Halloween, cuando los niños van de puerta en puerta diciendo *trick or treat*.
+
+@@ dialog theatre | B1 | At the interval | Imogen | espectadora de la butaca de al lado | informal | bf_emma
+desc: Estás en un teatro de Stratford viendo una obra de Shakespeare. Se encienden las luces del descanso y la chica de al lado te da conversación.
+vocab: the interval = el descanso ; the plot = el argumento ; the cast = el reparto ; to follow = seguir, entender ; so far = hasta ahora ; My treat. = Invito yo.
+phrases: Have you seen this play before? = ¿Has visto esta obra antes? ; I'm loving it. = Me está encantando. ; I know what you mean. = Te entiendo. ; Is it any good? = ¿Está bueno?
+n1: Wow, what a first half! Have you seen this play before? || ¡Madre mía, qué primera parte! ¿Habías visto ya esta obra?
++ No, never. It's my first time here, actually. || No, nunca. De hecho, es la primera vez que vengo. >> n2
+- Yes, I have seen it last year in Madrid. || Sí, la vi el año pasado en Madrid. !! *Last year* es un momento cerrado, así que va en pasado simple: *I saw it last year*.
++ Yes, I've seen it once, but in Spanish. || Sí, la he visto una vez, pero en español. >> n3
+n2: Your first time! Are you enjoying it? The language isn't easy, even for me. || ¡Tu primera vez! ¿Te está gustando? El lenguaje no es fácil, ni siquiera para mí.
++ I'm loving it, but I haven't understood everything. || Me está encantando, pero no lo he entendido todo. >> n4
++ Yes, the actors are brilliant. That helps a lot. || Sí, los actores son buenísimos. Eso ayuda mucho. >> n4
+- Yes, I'm enjoying very much. || Sí, estoy disfrutando mucho. !! *Enjoy* necesita siempre un objeto: *I'm enjoying it very much*.
+n3: In Spanish! So you already know how it ends. Which version do you prefer so far? || ¡En español! Entonces ya sabes cómo acaba. ¿Qué versión prefieres de momento?
+- This one. The argument is clearer. || Esta. El argumento es más claro. !! *Argument* es una discusión. El argumento de una obra es *the plot*.
++ This one. The cast is amazing. || Esta. El reparto es increíble. >> n4
++ I can't decide. This one's funnier, but it's harder to follow. || No sé decirte. Esta es más divertida, pero cuesta más seguirla. >> n4
+n4: I know what you mean. And the man who plays the king! I'm sure I've seen him on television. || Te entiendo. ¡Y el que hace de rey! Estoy segura de haberlo visto en la tele.
++ Yes, he was in a police series a couple of years ago. || Sí, salía en una serie de policías hace un par de años. >> n5
+- Yes, he has been in a series two years ago. || Sí, estuvo en una serie hace dos años. !! *Ago* va siempre con pasado simple: *he was in a series two years ago*.
++ Really? I've never seen him before. || ¿En serio? Yo no lo había visto nunca. >> n5
+n5: Well, he's very good. Anyway, I'm dying for an ice cream. Have you tried the ones here yet? || Bueno, es muy bueno. En fin, me muero por un helado. ¿Has probado ya los de aquí?
++ Not yet. Are they any good? || Todavía no. ¿Están buenos? >> n6
++ Yes, I've just had one. The queue is huge! || Sí, acabo de comerme uno. ¡La cola es enorme! >> n7
+- No, I haven't tried them already. || No, no los he probado todavía. !! En las negativas, «todavía» es *yet* y va al final: *I haven't tried them yet*.
+n6: They're the best part of any play! Come with me, we've got ten minutes. My treat. || ¡Son lo mejor de cualquier obra! Ven conmigo, tenemos diez minutos. Invito yo.
++ That's very kind of you, thanks! || ¡Qué amable, gracias! >> n8
+- Thanks! After the play I invite you to a coffee. || ¡Gracias! Después de la obra te invito a un café. !! Para «te invito» se usa *I'll buy you a coffee* o *It's my treat*. *Invite* es proponer un plan, no pagar.
++ Are you sure? Then the drinks after the play are on me. || ¿Seguro? Entonces las copas de después de la obra las pago yo. >> n8
+n7: Oh no, then I'll wait until the end. So, what brings you to Stratford? || Vaya, entonces me espero al final. ¿Y qué te trae por Stratford?
+- I'm here since Monday, for holidays. || Estoy aquí desde el lunes, de vacaciones. !! Con *since* hace falta present perfect: *I've been here since Monday*. Y «de vacaciones» es *on holiday*.
++ I'm travelling around England by train. || Estoy recorriendo Inglaterra en tren. >> n8
++ I've always wanted to see Shakespeare's town. || Siempre he querido ver el pueblo de Shakespeare. >> n8
+n8: Lovely! I'm Imogen, by the way. Now let's be quick, the second half starts soon! || ¡Qué bien! Por cierto, soy Imogen. Y ahora, rápido, que la segunda parte empieza enseguida.
+
+@@ dialog interview | B1 | A job interview | Mr Sandhu | director del hotel | formal | bm_george
+desc: Has solicitado un puesto de recepcionista en un hotel de Birmingham. El señor Sandhu, el director, te recibe en su despacho para la entrevista.
+vocab: a degree = una carrera universitaria ; a shift = un turno ; full-time = a tiempo completo ; to deal with customers = tratar con clientes ; in advance = con antelación ; an internship = unas prácticas
+phrases: Please take a seat. = Siéntese, por favor. ; I'm looking for my first full-time job. = Busco mi primer trabajo a tiempo completo. ; I don't mind working at weekends. = No me importa trabajar los fines de semana. ; When will you make a decision? = ¿Cuándo tomarán una decisión?
+n1: Good morning, and thank you for coming. Please take a seat. Did you find us all right? || Buenos días, y gracias por venir. Siéntese, por favor. ¿Le ha costado encontrarnos?
+- Good morning. Yes, I've arrived twenty minutes ago. || Buenos días. No, he llegado hace veinte minutos. !! Con *ago*, pasado simple: *I arrived twenty minutes ago*. El «he llegado» español engaña.
++ Good morning. Yes, no problem at all, thank you. || Buenos días. No, ningún problema, gracias. >> n2
++ Yes, thank you. I came by tram, and it was very easy. || No, gracias. He venido en tranvía y ha sido muy fácil. >> n2
+n2: Good. So, tell me a little about yourself. What are you doing at the moment? || Bien. Pues hábleme un poco de usted. ¿A qué se dedica ahora mismo?
++ I've been working in a café for two years, but I'd like a change. || Llevo dos años trabajando en una cafetería, pero me gustaría cambiar. >> n3
+- I work in a café since two years, but I'd like a change. || Trabajo en una cafetería desde hace dos años, pero me gustaría cambiar. !! Empezó en el pasado y sigue: *I've been working in a café for two years*. Y con una duración va *for*, no *since*.
++ I've just finished my degree, and I'm looking for my first full-time job. || Acabo de terminar la carrera y busco mi primer trabajo a tiempo completo. >> n4
+n3: I see. And what have you learnt there? || Entiendo. ¿Y qué ha aprendido allí?
++ I've learnt to stay calm when it's busy. || He aprendido a mantener la calma cuando hay mucho lío. >> n5
+- I've learnt to attend the customers. || He aprendido a atender a los clientes. !! *Attend* es «asistir a». «Atender a los clientes» es *serve customers* o *look after customers*.
++ I've learnt a lot about dealing with customers. || He aprendido mucho sobre el trato con los clientes. >> n5
+n4: Congratulations! Have you got any experience with customers? || ¡Enhorabuena! ¿Tiene experiencia con clientes?
++ Yes, I worked in a hotel in Valencia last summer. || Sí, el verano pasado trabajé en un hotel de Valencia. >> n5
++ Not much, but I've often helped in my aunt's shop. || No mucha, pero he echado una mano muchas veces en la tienda de mi tía. >> n5
+- Yes, I made practices in a hotel last summer. || Sí, hice prácticas en un hotel el verano pasado. !! «Hacer prácticas» es *do an internship* o *do work experience*: *I did an internship in a hotel*.
+n5: That sounds useful. Now, our receptionists work shifts, sometimes at the weekend. Would that be a problem? || Suena útil. Verá, nuestros recepcionistas trabajan por turnos, a veces en fin de semana. ¿Sería un problema?
++ Not at all. I don't mind working at weekends. || En absoluto. No me importa trabajar los fines de semana. >> n6
+- No, any problem. I can work the weekends. || No, ningún problema. Puedo trabajar los fines de semana. !! *Any* no significa «ningún» por sí solo: *No problem at all*. Y es *at weekends*.
++ That's fine, as long as I know my shifts in advance. || Está bien, siempre que sepa los turnos con antelación. >> n6
+n6: Of course. And why would you like to work here? || Por supuesto. ¿Y por qué le gustaría trabajar aquí?
++ I've heard good things about your team, and I enjoy meeting people. || Me han hablado bien de su equipo y me gusta conocer gente. >> n7
++ Your guests come from all over the world, and I speak three languages. || Sus huéspedes vienen de todo el mundo y yo hablo tres idiomas. >> n7
+- Because I'm very interested for the hotels. || Porque me interesan mucho los hoteles. !! Es *interested in*, y en general sin artículo: *I'm very interested in hotels*.
+n7: That's good to hear. Now, do you have any questions for me? || Me alegra oírlo. Bien, ¿tiene alguna pregunta para mí?
+- Yes. How much money will I win? || Sí. ¿Cuánto dinero ganaré? !! *Win* es ganar un premio o un partido. En el trabajo se dice *earn*, y suena mejor preguntar *What's the salary?*
++ Yes, when will you make a decision? || Sí, ¿cuándo tomarán una decisión? >> n8
++ Yes, if I got the job, when would I start? || Sí, si me dieran el puesto, ¿cuándo empezaría? >> n8
+n8: Good question. We'll call you before Friday, and the job starts at the beginning of next month. It's been a pleasure meeting you. || Buena pregunta. Le llamaremos antes del viernes, y el trabajo empieza a principios del mes que viene. Ha sido un placer conocerle.
+
+@@ dialog reunion | B1 | Old friends | Leon | antiguo compañero de clase | informal | bm_lewis
+desc: Hace diez años pasaste un curso estudiando en Nottingham. Has vuelto de visita y, al entrar en un pub, alguien grita tu nombre: es Leon, de tu antigua clase.
+vocab: to keep in touch = mantener el contacto ; to lose touch = perder el contacto ; to split up = romper (una pareja) ; engaged = prometido ; to bump into = encontrarse por casualidad con ; a round = una ronda
+phrases: How long has it been? = ¿Cuánto tiempo hace? ; What have you been up to? = ¿Qué ha sido de tu vida? ; You haven't changed at all! = ¡No has cambiado nada! ; The first round's on me! = ¡La primera ronda la pago yo!
+n1: I don't believe it! Is that really you? How long has it been? || ¡No me lo puedo creer! ¿De verdad eres tú? ¿Cuánto tiempo hace?
++ Ten years! And you haven't changed at all! || ¡Diez años! ¡Y no has cambiado nada! >> n2
+- We don't see us since ten years! || ¡No nos vemos desde hace diez años! !! «Nos» es *each other*, y hace falta present perfect con *for*: *We haven't seen each other for ten years*.
++ Far too long! It's so good to see you, Leon. || ¡Demasiado! Qué alegría verte, Leon. >> n2
+n2: You too! You look great. So, what have you been up to? || ¡Lo mismo digo! Te veo genial. Bueno, ¿qué ha sido de tu vida?
++ I've been living in Madrid. I've been a teacher for six years. || He estado viviendo en Madrid. Llevo seis años de profe. >> n3
++ Lots of things! I've changed jobs, and I've moved house twice. || ¡Muchas cosas! He cambiado de trabajo y me he mudado dos veces. >> n3
+- I've been living in Madrid. Now I'm teacher. || He estado viviendo en Madrid. Ahora soy profe. !! Las profesiones llevan artículo: *I'm a teacher*.
+n3: Good for you! And are you still in touch with Rosie? || ¡Me alegro! ¿Y sigues en contacto con Rosie?
+- Yes, we speak all the weeks. || Sí, hablamos todas las semanas. !! «Todas las semanas» es *every week*, en singular.
++ Yes, we've kept in touch since we left. || Sí, no hemos perdido el contacto desde que nos fuimos. >> n4
++ Not really. We lost touch a few years ago. || La verdad es que no. Perdimos el contacto hace unos años. >> n5
+n4: That's great! Is she still going out with that drummer? || ¡Qué bien! ¿Sigue saliendo con aquel batería?
++ No, they split up ages ago. She's engaged to a dentist now. || No, lo dejaron hace siglos. Ahora está prometida con un dentista. >> n6
+- No, they broke. Now she's engaged to a dentist. || No, rompieron. Ahora está prometida con un dentista. !! *Break* solo es romper cosas. Una pareja *breaks up* o *splits up*: *They broke up*.
++ Yes, they've been together for eleven years! || Sí, ¡llevan once años juntos! >> n6
+n5: Oh, that's a shame. I bumped into her last month. She's really well, and she asked about you! || Vaya, qué pena. Me la encontré el mes pasado. Está muy bien, ¡y me preguntó por ti!
++ Did she? That's so nice! I'd love to see her again. || ¿Sí? ¡Qué maja! Me encantaría volver a verla. >> n6
++ Really? I should have her number somewhere. || ¿En serio? Debo de tener su número en algún sitio. >> n6
+- Really? I have a lot of desire to see her! || ¿En serio? ¡Tengo muchas ganas de verla! !! «Tener ganas de» no se traduce palabra por palabra: *I'd love to see her* o *I really want to see her*.
+n6: You know what? We should all meet up, like in the old days. How long are you staying in Nottingham? || ¿Sabes qué? Deberíamos quedar todos, como en los viejos tiempos. ¿Cuánto te quedas en Nottingham?
++ Until Sunday. I've been here since Thursday. || Hasta el domingo. Llevo aquí desde el jueves. >> n7
+- Until Sunday. I'm here from Thursday. || Hasta el domingo. Estoy aquí desde el jueves. !! Desde el jueves hasta hoy es *since*, con present perfect: *I've been here since Thursday*.
++ Just for the weekend, but I'm free tomorrow. || Solo el fin de semana, pero mañana estoy libre. >> n7
+n7: Perfect. Then let's have dinner tomorrow, the three of us. I'll text Rosie. Have you still got the same number? || Perfecto. Entonces cenamos mañana los tres. Le escribo a Rosie. ¿Sigues teniendo el mismo número?
++ No, I've got a new one. I'll send you a message now. || No, tengo uno nuevo. Te mando un mensaje ahora. >> n8
+- No, I have changed of number. || No, he cambiado de número. !! *Change* va sin preposición: *I've changed my number*.
++ Yes, I've had the same number for years. || Sí, tengo el mismo número desde hace años. >> n8
+n8: Great, that's sorted, then. Now sit down, duck. The first round's on me! || Genial, pues arreglado. Y ahora siéntate, anda. ¡La primera ronda la pago yo!
+
+@@ dialog police | B1 | A stolen rucksack | PC Hartley | agente de policía | formal | bf_isabella
+desc: Te han robado la mochila en el centro de Lincoln. Vas a la comisaría a denunciarlo y te atiende la agente Hartley.
+vocab: to report = denunciar ; a theft = un robo (de una cosa) ; to steal = robar ; a rucksack = una mochila ; to notice = darse cuenta ; the insurance = el seguro
+phrases: I'd like to report a theft. = Quería denunciar un robo. ; Where were you when it happened? = ¿Dónde estaba cuando ocurrió? ; I was looking at my phone. = Estaba mirando el móvil. ; It had disappeared. = Había desaparecido.
+n1: Good afternoon. How can I help you? || Buenas tardes. ¿En qué puedo ayudarle?
++ Hello. I'd like to report a theft. Someone has stolen my rucksack. || Hola. Quería denunciar un robo. Alguien me ha robado la mochila. >> n2
+- Hello. Someone has robbed my rucksack. || Hola. Alguien me ha robado la mochila. !! Se *rob* a una persona o un banco. Las cosas se *steal*: *Someone has stolen my rucksack*.
++ Hello. I think someone has taken my rucksack. || Hola. Creo que alguien se ha llevado mi mochila. >> n2
+n2: I'm sorry to hear that. Where were you when it happened? || Lo siento mucho. ¿Dónde estaba cuando ocurrió?
++ I was sitting outside a café near the cathedral. || Estaba sentado en la terraza de una cafetería, cerca de la catedral. >> n3
++ I was waiting for the bus, and the rucksack was on the bench. || Estaba esperando el autobús y la mochila estaba en el banco. >> n4
+- I was sat down in the terrace of a café. || Estaba sentado en la terraza de una cafetería. !! Di *I was sitting outside a café*. Las mesas de la calle son *outside*, y *terrace* en inglés suele ser otra cosa.
+n3: I see. And what were you doing at the time? || Entiendo. ¿Y qué estaba haciendo en ese momento?
+- I was speaking by phone with my mother. || Estaba hablando por teléfono con mi madre. !! «Por teléfono» es *on the phone*: *I was talking to my mother on the phone*.
++ I was reading the menu, and the rucksack was under my chair. || Estaba leyendo la carta y la mochila estaba debajo de mi silla. >> n5
++ I was talking on the phone, so I didn't notice anything. || Estaba hablando por teléfono, así que no me di cuenta de nada. >> n5
+n4: I see. Was anybody else at the bus stop? || Entiendo. ¿Había alguien más en la parada?
++ Yes, a tall man was standing behind me. || Sí, había un hombre alto de pie detrás de mí. >> n5
+- Yes, there was two persons behind me. || Sí, había dos personas detrás de mí. !! El plural de *person* es *people*, y va con *were*: *there were two people*.
++ Only an elderly lady, and she hadn't seen anything. || Solo una señora mayor, y no había visto nada. >> n5
+n5: Right. And when did you notice that the rucksack was missing? || Bien. ¿Y cuándo se dio cuenta de que faltaba la mochila?
++ About five minutes later. It had just disappeared. || Unos cinco minutos después. Había desaparecido sin más. >> n6
+- When I looked down, someone has already taken it. || Cuando miré, alguien ya se la había llevado. !! Ocurrió antes de otro momento del pasado, así que *had*: *someone had already taken it*.
++ When I looked down. I hadn't heard a thing. || Cuando miré hacia abajo. No había oído nada de nada. >> n6
+n6: Thank you. Could you describe it, and tell me what was inside? || Gracias. ¿Puede describirla y decirme qué había dentro?
++ It's small and black, and my wallet and keys were inside. || Es pequeña y negra, y dentro estaban la cartera y las llaves. >> n7
++ It's dark green. There was a laptop in it, and a library book. || Es verde oscuro. Dentro había un portátil y un libro de la biblioteca. >> n7
+- It's black, and I had all my documentation inside. || Es negra, y llevaba dentro toda mi documentación. !! *Documentation* suele referirse a manuales o a papeleo. Tu DNI y tu pasaporte son *my ID* o *my documents*.
+n7: Fine, I've written everything down. Is there a number where we can reach you? || Bien, lo he anotado todo. ¿Hay algún número en el que podamos localizarle?
+- Yes, I leave you my number. || Sí, le dejo mi número. !! Cuando te ofreces a hacer algo en el momento, usa *will*: *I'll give you my number*.
++ Yes, luckily my phone was in my pocket. I'll write it down for you. || Sí, por suerte llevaba el móvil en el bolsillo. Se lo apunto. >> n8
++ Yes, but could you call after five, please? || Sí, pero ¿podrían llamar después de las cinco, por favor? >> n8
+n8: Of course. Here's your crime reference number, for the insurance. We'll call you as soon as we have any news. || Claro. Aquí tiene el número de la denuncia, para el seguro. Le llamaremos en cuanto sepamos algo.
+
+@@ dialog grandad | B1 | Grandad's photos | Len | abuelo de una amiga | informal | bm_george
+desc: Es cinco de noviembre. Llevas poco tiempo viviendo en Sheffield y una amiga te ha invitado a casa de su familia. Antes de salir a ver la hoguera, su abuelo Len te enseña un álbum de fotos.
+vocab: a bonfire = una hoguera ; the guy = el muñeco que se quema en la hoguera ; to shout at = gritar a ; a hill = una cuesta ; ginger = jengibre ; treacle = melaza
+phrases: Did you use to make one every year? = ¿Hacíais uno todos los años? ; I'm still getting used to the hills. = Todavía me estoy acostumbrando a las cuestas. ; You'll get used to it. = Ya te acostumbrarás. ; Get your coat! = ¡Coge el abrigo!
+n1: Come in, love, and sit by the fire. Have you ever been to a Bonfire Night before? || Pasa, cielo, y siéntate junto al fuego. ¿Has estado alguna vez en una noche de hogueras?
++ No, never. We don't celebrate it in Spain. || No, nunca. En España no la celebramos. >> n2
++ Yes, once, in London, but it rained all night. || Sí, una vez, en Londres, pero llovió toda la noche. >> n2
+- No, in Spain we don't use to celebrate it. || No, en España no solemos celebrarla. !! *Use to* no existe en presente. Di *We don't usually celebrate it* o *We don't celebrate it*.
+n2: Well, you're going to love it. Look, this is me when I was nine, and that's the guy we made for the fire. || Pues te va a encantar. Mira, este soy yo con nueve años, y ese es el muñeco que hicimos para la hoguera.
++ You look so happy! Did you use to make one every year? || ¡Qué cara de felicidad! ¿Hacíais uno todos los años? >> n3
+- You look so happy! Were you used to make one every year? || ¡Qué cara de felicidad! ¿Solíais hacer uno todos los años? !! «Solíais» es *Did you use to…?* Con *be* cambia el sentido: *be used to* es «estar acostumbrado a».
++ He's got a very smart hat! Whose clothes are those? || ¡Lleva un sombrero muy elegante! ¿De quién es esa ropa? >> n4
+n3: Every single year! We used to push him round the streets and ask people for pennies. What did you use to do for fun? || ¡Todos los años sin falta! Lo paseábamos por las calles y le pedíamos peniques a la gente. ¿Y tú qué hacías para divertirte?
+- I used to playing football in the street. || Jugaba al fútbol en la calle. !! Para costumbres pasadas, *used to* va con infinitivo: *I used to play*.
++ We used to play in the street until dinner time. || Jugábamos en la calle hasta la hora de cenar. >> n5
++ In summer we would spend all day at the beach. || En verano nos pasábamos el día entero en la playa. >> n5
+n4: They were my dad's! We took his best hat by mistake, and he was furious. Did you ever get into trouble as a child? || ¡Era de mi padre! Le cogimos el mejor sombrero sin querer y se puso furioso. ¿Tú te metías en líos de pequeño?
++ All the time! I used to hide my sister's shoes. || ¡Constantemente! Le escondía los zapatos a mi hermana. >> n5
+- Yes! My teacher used to shout me every day. || ¡Sí! Mi profe me gritaba todos los días. !! *Shout* necesita *at* delante de la persona: *used to shout at me*.
++ Not really. My brother was the naughty one! || La verdad es que no. ¡El travieso era mi hermano! >> n5
+n5: Ha! Children are the same everywhere. And how do you like living in Sheffield? || ¡Ja! Los niños son iguales en todas partes. ¿Y qué tal te va viviendo en Sheffield?
++ I love it, but I'm still getting used to the hills! || Me encanta, ¡pero todavía me estoy acostumbrando a las cuestas! >> n6
+- I love it. Now I'm used to walk everywhere. || Me encanta. Ya estoy acostumbrado a ir andando a todas partes. !! Tras *be used to* va *-ing*: *I'm used to walking everywhere*.
++ It's great, but I'm not used to this weather yet. || Está genial, pero todavía no estoy acostumbrado a este tiempo. >> n6
+n6: You'll get used to it, everybody does. Now, try a bit of this. It's called parkin. My wife used to make it every November. || Ya te acostumbrarás, le pasa a todo el mundo. Venga, prueba un poco de esto. Se llama parkin. Mi mujer lo hacía todos los noviembres.
+- Mmm, it's very rich! || Mmm, ¡está muy rico! !! *Rich* con comida es «contundente, pesado». «Está muy rico» es *It's delicious* o *It's really nice*.
++ Mmm, it's delicious! What's in it? || Mmm, ¡está buenísimo! ¿Qué lleva? >> n7
++ It's lovely. Did you make this one yourself? || Está muy rico. ¿Este lo has hecho tú? >> n7
+n7: It's just oats, ginger and treacle, and I made it this morning. Hers was better, but don't tell anyone! Right, get your coat. They're lighting the fire! || Es solo avena, jengibre y melaza, y lo he hecho esta mañana. El suyo era mejor, ¡pero no se lo digas a nadie! Venga, coge el abrigo. ¡Que ya encienden la hoguera!
+
+@@ dialog hotelcomplaint | B1 | A problem with the room | Ms Rowntree | recepcionista del hotel | formal | bf_emma
+desc: Acabas de llegar a tu habitación de hotel después de un día larguísimo y algo no funciona. Bajas a recepción a quejarte con educación.
+vocab: the heating = la calefacción ; to apologise = disculparse ; a complaint = una queja ; noisy = ruidoso ; a discount = un descuento ; luggage = equipaje
+phrases: I'm afraid the heating isn't working. = Me temo que la calefacción no funciona. ; Could you move me to another room? = ¿Podría cambiarme de habitación? ; I'd prefer a quiet room. = Preferiría una habitación tranquila. ; That sounds fair. = Me parece justo.
+n1: Good evening. Is everything all right with your room? || Buenas noches. ¿Está todo bien en su habitación?
+- No. I want to put a complaint. || No. Quiero poner una queja. !! Una queja se *makes*, no se *puts*. Y es más eficaz sonar amable: *I'd like to make a complaint*.
++ I'm afraid not. The heating isn't working. || Me temo que no. La calefacción no funciona. >> n2
++ Not really, I'm sorry. There's a problem with the shower. || La verdad es que no, lo siento. Hay un problema con la ducha. >> n3
+n2: Oh, I'm so sorry. Have you tried the switch by the door? || Vaya, lo siento muchísimo. ¿Ha probado con el interruptor que hay junto a la puerta?
++ Yes, I've tried it twice, but nothing happens. || Sí, lo he probado dos veces, pero no pasa nada. >> n4
+- Yes, I've proved it twice. || Sí, lo he probado dos veces. !! *Prove* es «demostrar». «Probar» algo para ver si funciona es *try*: *I've tried it twice*.
++ Yes, and the room has been freezing since I arrived. || Sí, y la habitación está helada desde que he llegado. >> n4
+n3: Oh dear, I'm sorry about that. What exactly is wrong with it? || Ay, cuánto lo siento. ¿Qué le pasa exactamente?
++ There's no hot water at all. || No sale nada de agua caliente. >> n4
++ I've been trying for twenty minutes, and the water is still cold. || Llevo veinte minutos intentándolo y el agua sigue fría. >> n4
+- It doesn't function, and the water goes out cold. || No funciona, y el agua sale fría. !! Lo natural es *It doesn't work* y *the water comes out cold*. *Go out* es salir de un sitio alejándose.
+n4: I do apologise. Unfortunately, our engineer has already gone home. || Le pido disculpas. Por desgracia, nuestro técnico ya se ha ido a casa.
++ Could you move me to another room, then? || ¿Podría cambiarme de habitación, entonces? >> n5
+- Then you have to change me the room now. || Entonces tiene que cambiarme la habitación ahora. !! Suena a orden y es un calco. Pídelo con *could*: *Could you move me to another room?*
++ I understand, but I can't stay in that room tonight. || Lo entiendo, pero no puedo pasar la noche en esa habitación. >> n5
+n5: Of course, let me check. We're nearly full, but there's one room left on the first floor, above the bar. || Por supuesto, déjeme mirar. Estamos casi completos, pero queda una habitación en la primera planta, encima del bar.
++ Is it noisy? I have to get up early tomorrow. || ¿Hay ruido? Mañana tengo que madrugar. >> n6
+- Above the bar? I'm very sensible to noise. || ¿Encima del bar? Soy muy sensible al ruido. !! *Sensible* es «sensato». «Sensible» es *sensitive*: *I'm very sensitive to noise*.
++ I'd prefer a quiet room, if that's possible. || Preferiría una habitación tranquila, si es posible. >> n6
+n6: The music stops at eleven, and I'm afraid it's the only room we have. But I can offer you a discount for tonight. || La música se apaga a las once, y me temo que es la única habitación que tenemos. Pero puedo ofrecerle un descuento por esta noche.
++ That's very kind. I'll take the room, then. || Muy amable. Entonces me quedo con la habitación. >> n8
++ Thank you. How much would the discount be? || Gracias. ¿De cuánto sería el descuento? >> n7
+- OK, I stay with the room. || Vale, me quedo con la habitación. !! «Quedarse con» algo que te ofrecen es *take*, y con *will* porque lo decides ahora: *I'll take the room*.
+n7: You'd pay half price tonight, and breakfast is free, of course. || Pagaría la mitad esta noche, y el desayuno es gratis, por supuesto.
+- That sounds fair. I'm agree. || Me parece justo. Estoy de acuerdo. !! *Agree* es un verbo, sin *be*: *I agree*.
++ That sounds fair. I'll take it. || Me parece justo. Me la quedo. >> n8
++ Half price? Then I'll sleep very well. Thank you! || ¿Mitad de precio? Entonces voy a dormir de maravilla. ¡Gracias! >> n8
+n8: Wonderful. Here's your new key, and someone will help you with your luggage. Once again, I'm very sorry. || Estupendo. Aquí tiene su nueva llave, y ahora mismo le ayudan con el equipaje. De nuevo, lo siento mucho.
+
+@@ dialog firstday | B1 | First day at the office | Callum | compañero de oficina | informal | bm_lewis
+desc: Es tu primer día en una oficina de Birmingham. Callum, que se sienta a tu lado, baja a buscarte a recepción para enseñártelo todo.
+vocab: a new starter = una persona recién incorporada ; a password = una contraseña ; a biscuit = una galleta ; to join = unirse a, apuntarse ; to introduce yourself = presentarse ; a kettle = un hervidor
+phrases: I've only just got here. = Acabo de llegar. ; Who should I ask? = ¿A quién se lo pido? ; Do you want to join us? = ¿Te apuntas? ; No worries. = No hay de qué.
+n1: Hiya, you must be the new starter! I'm Callum. Have you been waiting long? || ¡Buenas! Tú debes de ser la nueva incorporación. Soy Callum. ¿Llevas mucho esperando?
++ Hi, I'm {name}. No, I've only just got here. || Hola, soy {name}. No, acabo de llegar. >> n2
++ About ten minutes, but it's fine. Nice to meet you! || Unos diez minutos, pero no pasa nada. ¡Encantado! >> n2
+- Hi, Callum. No, I just arrive now. || Hola, Callum. No, acabo de llegar. !! «Acabo de» es *have just* + participio: *I've just arrived*.
+n2: Great. Come on up. This is your desk, next to mine. Has anyone given you a laptop yet? || Genial. Sube, sube. Esta es tu mesa, al lado de la mía. ¿Te han dado ya un portátil?
++ Not yet. Who should I ask? || Todavía no. ¿A quién se lo pido? >> n3
+- No, nobody hasn't given me a laptop. || No, nadie me ha dado un portátil. !! *Nobody* ya es negativo. Una sola negación: *nobody has given me a laptop*.
++ Yes, they gave me one at reception this morning. || Sí, me han dado uno en recepción esta mañana. >> n4
+n3: Ask Bridget in the IT team. She's lovely, but never touch her biscuits. Is everything else OK? || Pídeselo a Bridget, de informática. Es un encanto, pero ni se te ocurra tocarle las galletas. ¿Lo demás bien?
+- Yes, but can I make you a question? || Sí, pero ¿puedo hacerte una pregunta? !! Las preguntas no se «hacen» en inglés: *Can I ask you a question?*
++ Yes, but there's so much to remember! || Sí, ¡pero hay muchísimas cosas que recordar! >> n5
++ Yes, but I've already got lost twice! || Sí, ¡pero ya me he perdido dos veces! >> n5
+n4: Lucky you! I had to wait a week for mine. Have you got your password as well? || ¡Qué suerte! Yo tuve que esperar una semana para el mío. ¿Tienes también la contraseña?
++ Yes, but I've already forgotten it! || Sí, ¡pero ya se me ha olvidado! >> n5
++ Not yet. I'm waiting for an email. || Todavía no. Estoy esperando un correo. >> n5
+- Yes, but I don't remember me of it. || Sí, pero no me acuerdo de ella. !! *Remember* no es reflexivo ni lleva preposición: *I don't remember it*.
+n5: Ha! Don't worry, everyone's a bit lost on their first day. We usually have lunch together at one. Do you want to join us? || ¡Ja! Tranqui, el primer día todos andamos un poco perdidos. Solemos comer juntos a la una. ¿Te apuntas?
++ I'd love to, thanks. Where do you usually go? || Me encantaría, gracias. ¿Adónde soléis ir? >> n6
+- Yes, please! Where do we stay? || ¡Sí, por favor! ¿Dónde quedamos? !! «Quedar» con alguien es *meet*: *Where shall we meet?* *Stay* es «quedarse» o «alojarse».
++ Yes, please. I've brought a sandwich. Is that OK? || Sí, por favor. Me he traído un sándwich. ¿Pasa algo? >> n6
+n6: We buy something at the café downstairs, or bring our own food, and sit by the canal. Oh, and there's a team meeting at three. You'll have to introduce yourself. || Compramos algo en la cafetería de abajo, o traemos la comida de casa, y nos sentamos junto al canal. Ah, y a las tres hay reunión de equipo. Te tocará presentarte.
++ No problem. What should I say? || Sin problema. ¿Qué digo? >> n7
+- Oh, I have to present me? || Uy, ¿tengo que presentarme? !! «Presentarse» es *introduce yourself*, y en pregunta: *Do I have to introduce myself?*
++ I'm a bit nervous. I'm not used to speaking English in meetings. || Estoy un poco nervioso. No estoy acostumbrado a hablar inglés en reuniones. >> n7
+n7: You'll be fine! Just say your name, where you're from and what you used to do before this. || ¡Te va a salir bien! Di solo cómo te llamas, de dónde eres y a qué te dedicabas antes.
++ Thanks, Callum. You've been really helpful. || Gracias, Callum. Me has ayudado mucho. >> n8
+- Thanks for help me, Callum. || Gracias por ayudarme, Callum. !! Detrás de una preposición va *-ing*: *Thanks for helping me*.
++ That sounds easy enough. Thanks for everything! || Suena fácil. ¡Gracias por todo! >> n8
+n8: No worries. One last thing: if you put the kettle on, you make tea for everybody. That's the only real rule here! || No hay de qué. Una última cosa: si pones el hervidor, haces té para todos. ¡Es la única norma de verdad que tenemos!
+
+@@ story st-b1-1 | B1 | The Man in Row F | El hombre de la fila F | bm_george
+Ruth had been waiting for this evening for months. || Ruth llevaba meses esperando esa noche.
+She had a ticket for Hamlet in Stratford, in the middle of row F. || Tenía una entrada para Hamlet en Stratford, en el centro de la fila F.
+The lights went down, the play began, and the old man next to her started to whisper. || Se apagaron las luces, empezó la obra y el anciano de al lado se puso a susurrar.
+He whispered every single line, half a second before the actors. || Susurraba todas y cada una de las frases, medio segundo antes que los actores.
+Ruth coughed, then she sighed, but he didn't notice. || Ruth tosió, luego suspiró, pero él no se dio cuenta.
+In the interval she turned to him. "Excuse me, but I've paid to listen to the actors." || En el descanso se volvió hacia él. «Perdone, pero yo he pagado por escuchar a los actores».
+"I'm so sorry," he said, and his face went red. "It's an old habit. I won't do it again." || «Lo siento muchísimo», dijo, y se puso colorado. «Es una vieja costumbre. No volverá a pasar».
+In the second half he sat in complete silence, with his hand over his mouth. || Durante la segunda parte estuvo en completo silencio, con la mano en la boca.
+Then, in the middle of a long speech, Hamlet stopped. || Entonces, en mitad de un largo monólogo, Hamlet se calló.
+He looked at the floor, and he looked at the ceiling. He had forgotten his words. || Miró al suelo y miró al techo. Se le había olvidado el texto.
+Nobody in the theatre moved, and the silence became terrible. || En el teatro no se movía nadie, y el silencio se hizo insoportable.
+Ruth looked at the old man. "Go on," she whispered. || Ruth miró al anciano. «Venga», le susurró.
+His voice came from row F, soft and clear, and Hamlet heard it and continued. || Su voz salió de la fila F, suave y clara, y Hamlet la oyó y siguió.
+At the end, the actor bowed to the audience, and then he bowed to row F. || Al final, el actor se inclinó ante el público, y luego se inclinó ante la fila F.
+"Were you an actor?" asked Ruth on the way out. || «¿Era usted actor?», le preguntó Ruth a la salida.
+"Oh no," he said. "I used to clean the theatre. I've just heard it four hundred times." || «Qué va», dijo él. «Yo limpiaba el teatro. Lo que pasa es que la he oído cuatrocientas veces».
+gl: whisper = susurrar ; row = fila ; sighed = suspiró ; interval = descanso ; habit = costumbre ; speech = monólogo, discurso ; ceiling = techo ; bowed = hizo una reverencia ; audience = público
+q: Why was Ruth annoyed in the first half? | The actors were too quiet. | *The man next to her was whispering. | She couldn't see the stage.
+q: What happened during Hamlet's speech? | The lights went out. | Somebody laughed. | *The actor forgot his words.
+q: How did the old man know the play? | *He had heard it many times at work. | He had been an actor. | He had studied it at school.
+
+@@ story st-b1-2 | B1 | The Onion Test | La prueba de la cebolla | bf_isabella
+Arjun had applied for a job as an accountant at a famous restaurant in Birmingham. || Arjun había solicitado un puesto de contable en un conocido restaurante de Birmingham.
+He arrived early, in his best suit, and a woman with a clipboard was waiting at the door. || Llegó temprano, con su mejor traje, y en la puerta lo esperaba una mujer con una carpeta.
+"Are you here for the interview? Good. Put this on," she said, and gave him an apron. || «¿Vienes a la entrevista? Bien. Ponte esto», dijo, y le dio un delantal.
+He thought it was strange, but he really needed the job. || Le pareció raro, pero necesitaba mucho el trabajo.
+In the kitchen there was a mountain of onions. "You've got ten minutes," said the woman. || En la cocina había una montaña de cebollas. «Tienes diez minutos», dijo la mujer.
+"It must be a test," thought Arjun. "They want to see how I work under pressure." || «Será una prueba», pensó Arjun. «Quieren ver cómo trabajo bajo presión».
+So he counted the onions, divided them into groups and started cutting. || Así que contó las cebollas, las dividió en grupos y empezó a cortar.
+He cut two fingers, and he cried so much that he couldn't see the knife. || Se cortó dos dedos y lloró tanto que no veía el cuchillo.
+Meanwhile, in the office upstairs, a young man with strong arms was looking at a computer. || Mientras tanto, en la oficina de arriba, un joven de brazos fuertes miraba un ordenador.
+"I've never used one of these for cooking," he told the manager. || «Nunca he usado un cacharro de estos para cocinar», le dijo al gerente.
+Ten minutes later, everybody had understood the mistake. || Diez minutos después, todos habían entendido el error.
+The manager came down to the kitchen and apologised to Arjun, who was still crying. || El gerente bajó a la cocina y le pidió perdón a Arjun, que seguía llorando.
+"It's fine," said Arjun. "But you've got a hundred and twelve onions here, and the bill on the wall says two hundred." || «No pasa nada», dijo Arjun. «Pero aquí hay ciento doce cebollas, y la factura de la pared pone doscientas».
+The manager looked at the bill, then at the onions, and then at Arjun. || El gerente miró la factura, luego las cebollas y luego a Arjun.
+"Can you start on Monday?" he asked. "Upstairs, please. Not here." || «¿Puedes empezar el lunes?», le preguntó. «Arriba, por favor. Aquí no».
+gl: accountant = contable ; suit = traje ; apron = delantal ; under pressure = bajo presión ; meanwhile = mientras tanto ; upstairs = arriba ; mistake = error ; apologised = pidió perdón ; bill = factura
+q: What job did Arjun want? | Chef | *Accountant | Waiter
+q: Why did he cut the onions? | *He thought it was part of the interview. | He loved cooking. | The real chef was ill.
+q: Who was in the office upstairs? | Another accountant | The woman with the clipboard | *A man who wanted to be a chef
+q: What did Arjun discover? | The knife was broken. | *The bill for the onions was wrong. | The manager couldn't use a computer.
+
+@@ story st-b1-3 | B1 | The Birthday Card | La tarjeta de cumpleaños | bf_emma
+Sunita and Gwen have been friends since primary school, and they've been sharing one birthday card for twenty years. || Sunita y Gwen son amigas desde el colegio, y llevan veinte años compartiendo una sola tarjeta de cumpleaños.
+It has a picture of a fat ginger cat on the front. || En la portada sale un gato naranja y gordo.
+Every March, Gwen posts it from Nottingham to Sunita in Glasgow, and every August Sunita posts it back. || Todos los marzos, Gwen la envía desde Nottingham a Sunita, que está en Glasgow, y todos los agostos Sunita se la devuelve.
+Each time, they write a few words under the old ones. || Cada vez escriben unas palabras debajo de las anteriores.
+The card has survived three jobs, two weddings and a cup of coffee. || La tarjeta ha sobrevivido a tres trabajos, dos bodas y una taza de café.
+Last August it didn't arrive. || El agosto pasado no llegó.
+Gwen waited for a week, and then she rang Sunita. "Have you forgotten my birthday?" || Gwen esperó una semana y luego llamó a Sunita. «¿Se te ha olvidado mi cumple?».
+"Of course not! I sent it ten days ago," said Sunita. || «¡Claro que no! La mandé hace diez días», dijo Sunita.
+They were both surprised at how sad they felt about a piece of card. || A las dos les sorprendió la pena que les daba un trozo de cartulina.
+Three weeks later, somebody knocked on Gwen's door. || Tres semanas más tarde, alguien llamó a la puerta de Gwen.
+It was a man she had never spoken to, although he had lived across the street since the spring. || Era un hombre con el que nunca había hablado, aunque vivía enfrente desde la primavera.
+"This came to my house by mistake," he said. "I'm afraid I opened it. I've read the whole thing twice." || «Llegó a mi casa por error», dijo. «Me temo que la abrí. Me la he leído entera dos veces».
+"I haven't got many friends here yet, so I didn't want to give it back." || «Todavía no tengo muchos amigos aquí, así que me costaba devolverla».
+Gwen opened the card, and at the bottom there was a new line in blue ink. || Gwen abrió la tarjeta, y abajo del todo había una línea nueva en tinta azul.
+"Happy birthday from number nineteen. My birthday is in May, if there's any space." || «Feliz cumpleaños de parte del número diecinueve. El mío es en mayo, si queda sitio».
+gl: primary school = colegio de primaria ; ginger = naranja, pelirrojo ; posts = envía por correo ; survived = sobrevivido ; knocked = llamó (a la puerta) ; across the street = enfrente ; by mistake = por error ; ink = tinta ; space = sitio
+q: How often do the friends send the card? | Once a month | *Twice a year | Every twenty years
+q: Why didn't the card arrive in August? | Sunita had forgotten to send it. | It was covered in coffee. | *It had gone to the wrong house.
+q: Why did the neighbour keep it for a while? | *He was a bit lonely and liked reading it. | He was angry with Gwen. | He was on holiday.
+q: What does the neighbour want? | A new house | Some blue ink | *To be part of the birthday card
+
+@@ story st-b1-4 | B1 | The Tidiest Burglar in Lincoln | El ladrón más ordenado de Lincoln | bm_lewis
+When Hattie got home from work, her front door was open. || Cuando Hattie llegó a casa del trabajo, la puerta estaba abierta.
+She was sure she had locked it that morning. || Estaba segura de haberla cerrado con llave esa mañana.
+She walked in slowly, holding her umbrella like a sword. || Entró despacio, con el paraguas en la mano como si fuera una espada.
+The television was still there, and so was her laptop. || La tele seguía allí, y el portátil también.
+But the kitchen was different. Somebody had washed the dishes. || Pero la cocina estaba distinta. Alguien había fregado los platos.
+Somebody had also cleaned the oven, watered the plants and made a pot of soup. || Alguien también había limpiado el horno, regado las plantas y hecho una olla de sopa.
+Hattie rang the police. "What has he taken?" asked the officer. || Hattie llamó a la policía. «¿Qué se ha llevado?», le preguntó el agente.
+"Nothing," she said. "This burglar has done my ironing." || «Nada», dijo ella. «Este ladrón me ha planchado la ropa».
+While she was talking, she heard a noise in the living room. || Mientras hablaba, oyó un ruido en el salón.
+A man of about seventy was sleeping on her sofa, under her blanket. || Un hombre de unos setenta años dormía en su sofá, tapado con su manta.
+He opened his eyes and screamed, and Hattie screamed too. || Él abrió los ojos y gritó, y Hattie también gritó.
+"Who are you?" he said. "And what have you done with my son?" || «¿Quién es usted?», dijo él. «¿Y qué ha hecho con mi hijo?».
+Everything became clear in a minute. || En un minuto se aclaró todo.
+His son had just moved into the house next door, and he had left the key under a flowerpot. || Su hijo acababa de mudarse a la casa de al lado y le había dejado la llave debajo de una maceta.
+All the houses in the street looked the same, and Hattie also kept a key under a flowerpot. || Todas las casas de la calle eran iguales, y Hattie también guardaba una llave debajo de una maceta.
+She doesn't do that now, but every Thursday she leaves the door open and he brings the soup. || Ya no lo hace, pero todos los jueves deja la puerta abierta y él trae la sopa.
+gl: burglar = ladrón de casas ; locked = cerrado con llave ; sword = espada ; oven = horno ; watered = regado ; ironing = plancha ; blanket = manta ; screamed = gritó ; flowerpot = maceta
+q: What had disappeared from Hattie's house? | Her laptop | Her umbrella | *Nothing
+q: What was the man doing when Hattie found him? | *Sleeping | Cooking | Watching television
+q: Why was he in her house? | He wanted to steal something. | *He had gone into the wrong house. | The police had sent him.
+q: What happens every Thursday? | Hattie cleans his oven. | The man's son does the ironing. | *The man visits Hattie with soup.
+
+@@ story st-b1-5 | B1 | Grandad's Old Jacket | La chaqueta vieja del abuelo | bf_isabella
+Every November, the Marsden children made a guy for the bonfire. || Todos los noviembres, los niños de los Marsden hacían un muñeco para la hoguera.
+They used to fill old clothes with newspaper and paint a face on a paper bag. || Rellenaban ropa vieja con periódicos y pintaban una cara en una bolsa de papel.
+That year they needed a jacket, and Billy found one at the back of Grandad's wardrobe. || Aquel año necesitaban una chaqueta, y Billy encontró una al fondo del armario del abuelo.
+It was brown and ugly, and Grandad hadn't worn it for years. || Era marrón y fea, y el abuelo hacía años que no se la ponía.
+At six o'clock, the whole street was waiting round the big pile of wood, with hot potatoes in their hands. || A las seis, toda la calle esperaba alrededor del montón de leña con patatas calientes en la mano.
+Somebody was lighting the first match when Grandad saw the guy at the top. || Alguien estaba encendiendo la primera cerilla cuando el abuelo vio el muñeco en lo alto.
+He dropped his potato on the grass. "Stop! That's my jacket!" || Se le cayó la patata a la hierba. «¡Parad! ¡Esa es mi chaqueta!».
+Nobody had ever seen Grandad run before. || Nadie había visto correr nunca al abuelo.
+He climbed up the wood, grabbed the guy by one leg and pulled it down. || Trepó por la leña, agarró el muñeco por una pierna y lo bajó de un tirón.
+"I've been hiding money in this pocket for thirty years," he told Billy. "It was for a trip to Venice with your gran." || «Llevo treinta años escondiendo dinero en este bolsillo», le dijo a Billy. «Era para un viaje a Venecia con tu abuela».
+He put his hand inside, but he only found a small piece of paper. || Metió la mano, pero solo encontró un papelito.
+Gran was smiling in the dark. "I found the money in the spring," she said. || La abuela sonreía en la oscuridad. «Encontré el dinero en primavera», dijo.
+Grandad read the paper by the light of Billy's torch. || El abuelo leyó el papel a la luz de la linterna de Billy.
+It was a receipt for two plane tickets, and the date was the next morning. || Era el recibo de dos billetes de avión, y la fecha era la de la mañana siguiente.
+"I was going to tell you tonight," said Gran. "Now, can we burn that horrible jacket?" || «Iba a decírtelo esta noche», dijo la abuela. «Y ahora, ¿podemos quemar esa chaqueta horrible?».
+gl: guy = muñeco de la hoguera ; bonfire = hoguera ; wardrobe = armario ; match = cerilla ; torch = linterna ; grabbed = agarró ; hiding = escondiendo ; pocket = bolsillo ; receipt = recibo ; burn = quemar
+q: Where did Billy find the jacket? | In a charity shop | *In his grandfather's wardrobe | On the fire
+q: Why did Grandad run? | He was cold. | The children were in danger. | *He thought his money was in the jacket.
+q: What had Gran done with the money? | *She had bought plane tickets. | She had bought a new jacket. | She had given it to Billy.
+
+@@ story st-b1-6 | B1 | The Green Umbrella | El paraguas verde | bm_george
+Yusuf has worked in the lost property office at a big Birmingham station for eleven years. || Yusuf lleva once años trabajando en la oficina de objetos perdidos de una gran estación de Birmingham.
+He has seen wedding dresses, false teeth and, once, a live rabbit. || Ha visto vestidos de novia, dentaduras postizas y, una vez, un conejo vivo.
+But nothing has come back as often as the green umbrella. || Pero nada ha vuelto tantas veces como el paraguas verde.
+It was huge, it had yellow frogs on it, and there was a phone number on the handle. || Era enorme, tenía ranas amarillas y llevaba un número de teléfono en el mango.
+The first time, Yusuf rang the number, and a woman called Mrs Lockwood came to collect it. || La primera vez, Yusuf llamó al número y una tal señora Lockwood vino a recogerlo.
+"Oh," she said. "You've found it. How wonderful." || «Ah», dijo. «Lo han encontrado. Qué maravilla».
+She didn't look very happy, but Yusuf was busy and thought nothing of it. || No parecía muy contenta, pero Yusuf estaba ocupado y no le dio importancia.
+A month later, someone found it on a train from Leicester. || Un mes después, alguien lo encontró en un tren que venía de Leicester.
+In the spring it turned up in a taxi, in a café and on platform nine. || En primavera apareció en un taxi, en una cafetería y en el andén nueve.
+Each time, Yusuf rang, and each time Mrs Lockwood came more slowly. || Cada vez Yusuf llamaba, y cada vez la señora Lockwood tardaba más en venir.
+"You're very unlucky with this umbrella," he said on the sixth visit. || «Tiene usted muy mala suerte con este paraguas», le dijo en la sexta visita.
+She looked behind her and came closer. "My mother-in-law gave it to me. I've been trying to lose it since Christmas." || Ella miró hacia atrás y se acercó. «Me lo regaló mi suegra. Llevo desde Navidad intentando perderlo».
+Yusuf thought for a moment, and then he took out a small pair of scissors. || Yusuf lo pensó un momento y luego sacó unas tijeritas.
+He cut the label with the phone number off the handle and threw it in the bin. || Cortó la etiqueta del número de teléfono que colgaba del mango y la tiró a la papelera.
+"I'm so sorry, madam," he said loudly. "I'm afraid we haven't seen your umbrella." || «Lo siento mucho, señora», dijo en voz alta. «Me temo que no hemos visto su paraguas».
+gl: lost property office = oficina de objetos perdidos ; false teeth = dentadura postiza ; frogs = ranas ; handle = mango ; collect = recoger ; turned up = apareció ; mother-in-law = suegra ; scissors = tijeras ; label = etiqueta ; bin = papelera
+q: Why did the umbrella always come back? | Yusuf followed Mrs Lockwood. | *It had a phone number on it. | It was very expensive.
+q: How did Mrs Lockwood feel about the umbrella? | *She hated it. | She loved the frogs. | She wanted to sell it.
+q: What did Yusuf do in the end? | He bought the umbrella. | He rang her mother-in-law. | *He removed the label.
+
+@@ story st-b1-7 | B1 | Table Six | La mesa seis | bm_lewis
+I've been a waiter in Sheffield for eight years, and I've only made one serious mistake. || Llevo ocho años de camarero en Sheffield y solo he cometido un error grave.
+It was a Friday night in February, and the restaurant was full. || Era un viernes por la noche de febrero y el restaurante estaba lleno.
+Before dinner, a nervous young man had given me a small box. || Antes de la cena, un chico muy nervioso me había dado una cajita.
+"There's a ring in it," he said. "Please put it on my girlfriend's chocolate cake. Table nine." || «Lleva un anillo», me dijo. «Ponlo encima de la tarta de chocolate de mi novia, por favor. Mesa nueve».
+I wrote the number on a piece of paper and stuck it on the kitchen wall. || Apunté el número en un papel y lo pegué en la pared de la cocina.
+Two hours later I put the ring on the cake, looked at the paper and carried it to table six. || Dos horas después puse el anillo en la tarta, miré el papel y la llevé a la mesa seis.
+I had stuck the paper upside down. || Había pegado el papel al revés.
+The couple at table six had been arguing about the parking all evening. || La pareja de la mesa seis llevaba toda la noche discutiendo por el aparcamiento.
+The woman saw the ring and put her hand over her mouth. || La mujer vio el anillo y se tapó la boca con la mano.
+"Kevin," she said. "After twelve years! Yes. Of course, yes!" || «Kevin», dijo. «¡Después de doce años! Sí. ¡Claro que sí!».
+The whole restaurant stood up and clapped. || Todo el restaurante se puso en pie y aplaudió.
+Kevin's face was as white as his plate, and he looked at me for help. || Kevin estaba blanco como su plato, y me miró pidiendo ayuda.
+At table nine, the young man was looking at a cake with nothing on it. || En la mesa nueve, el chico miraba una tarta sin nada encima.
+I was still thinking of an explanation when Kevin took his girlfriend's hand and started to laugh. || Yo seguía pensando en una explicación cuando Kevin le cogió la mano a su novia y se echó a reír.
+He gave the ring back later, bought a bigger one and invited me to the wedding. || Luego devolvió el anillo, compró uno más grande y me invitó a la boda.
+The couple from table nine were there too, and nobody let me carry the cake. || La pareja de la mesa nueve también estaba allí, y nadie me dejó llevar la tarta.
+gl: waiter = camarero ; ring = anillo ; stuck = pegué ; upside down = al revés, boca abajo ; arguing = discutiendo ; clapped = aplaudió ; plate = plato ; explanation = explicación ; wedding = boda
+q: Why did the waiter go to the wrong table? | He couldn't see very well. | *He had put the paper upside down. | The young man had changed tables.
+q: What was the couple at table six doing before the cake? | *Arguing | Dancing | Planning a wedding
+q: How did Kevin react in the end? | He shouted at the waiter. | He left the restaurant. | *He laughed and decided to get married.
+q: Why did nobody let the waiter carry the cake at the wedding? | He had hurt his hand. | *They remembered his mistake. | It was too small.
+
+@@ podcast films | B1 | Films and series | Cine y series | Pódcast | Freya/bf_emma, Marcus/bm_lewis
+scene: Freya y Marcus presentan un pódcast sobre cultura. Hoy discuten si es mejor ir al cine o ver series en el sofá, y Marcus hace una confesión.
+0: Welcome back! Today we're talking about films and series. Marcus, what have you seen this week? || ¡Bienvenidos otra vez! Hoy hablamos de cine y series. Marcus, ¿qué has visto esta semana?
+1: Well, I've just finished a Danish crime series. Ten episodes in two days. || Pues acabo de terminar una serie policíaca danesa. Diez episodios en dos días.
+0: Two days? Have you slept at all? || ¿Dos días? ¿Has dormido algo?
+1: Not really. It was gripping! Every time I wanted to stop, somebody disappeared. || La verdad es que no. ¡Enganchaba muchísimo! Cada vez que quería parar, desaparecía alguien.
+0: See, that's my problem with series. A film ends, and you go home. || ¿Ves? Ese es mi problema con las series. Una película se acaba y te vas a casa.
+1: When did you last go to the cinema, then? || Entonces, ¿cuándo fuiste al cine por última vez?
+0: On Tuesday. I saw a comedy set in a lighthouse. The plot was silly, but the cast was great, and the whole audience was crying with laughter. || El martes. Vi una comedia ambientada en un faro. El argumento era una tontería, pero el reparto era buenísimo y todo el público lloraba de risa.
+1: And how much did you pay for the popcorn? || ¿Y cuánto pagaste por las palomitas?
+0: I'd rather not say. || Prefiero no decirlo.
+1: Exactly! My sofa is free, and nobody talks during the film. || ¡Exacto! Mi sofá es gratis y nadie habla durante la película.
+0: But that's the best bit! I mean, not the talking. Laughing with two hundred people you've never met. || ¡Pero si eso es lo mejor! O sea, lo de hablar, no. Reírte con doscientas personas que no conoces de nada.
+1: OK, that's true. Now, I've got a question from a listener. Subtitles or not? || Vale, eso es verdad. Bueno, tengo una pregunta de una oyente. ¿Con subtítulos o sin ellos?
+0: Oh, subtitles, always. Even in English! People mumble so much these days. || Uf, con subtítulos, siempre. ¡Hasta en inglés! La gente farfulla un montón hoy en día.
+1: Same here. And if you're learning a language, it really helps. || Yo igual. Y si estás aprendiendo un idioma, ayuda mucho.
+0: Right. Start with subtitles in your language, then change to English, and then, one brave day, turn them off. || Eso. Empieza con subtítulos en tu idioma, luego cámbialos a inglés y después, un día que te sientas valiente, quítalos.
+1: Good plan. And don't worry if you miss a joke. I miss half of them, and I grew up here! || Buen plan. Y no os preocupéis si se os escapa un chiste. A mí se me escapan la mitad, ¡y me he criado aquí!
+0: That's because you're always looking at your phone. || Eso es porque siempre estás mirando el móvil.
+1: That's fair. Freya, can I confess something? || Ahí me has pillado. Freya, ¿puedo confesar una cosa?
+0: Always. || Siempre.
+1: I've never seen Star Wars. || Nunca he visto La guerra de las galaxias.
+0: What? None of them? You've been presenting this programme for three years! || ¿Qué? ¿Ninguna? ¡Pero si llevas tres años presentando este programa!
+1: I know, I know. I keep telling people I love the ending, and nobody has ever asked me a question. || Ya lo sé, ya lo sé. Voy diciendo por ahí que me encanta el final, y nadie me ha hecho nunca una pregunta.
+0: Which ending? || ¿Qué final?
+1: The one with the spaceship? || ¿El de la nave espacial?
+0: Oh, Marcus. Right, my house, Saturday, eight o'clock. I'll make the popcorn. || Ay, Marcus. Venga, mi casa, el sábado, a las ocho. Yo hago las palomitas.
+1: Deal. But no talking during the film. || Hecho. Pero nada de hablar durante la película.
+ideas:
+- En inglés británico se dice *film* y *the cinema*. En Estados Unidos, *movie* y *the movies*.
+- Para contar de qué va algo, usa *It's about…*, *It's set in…* y *It's based on…*.
+- *Series* no cambia en plural: *one series, two series*. En el Reino Unido también significa «temporada».
+- Al hablar del último título que has visto, empieza en present perfect (*I've just seen…*) y sigue en pasado (*I loved the ending*).
+- Debate clásico: ¿versión original con subtítulos (*with subtitles*) o doblada (*dubbed*)?
+phrases:
+Have you slept at all? = ¿Has dormido algo?
+I'd rather not say. = Prefiero no decirlo.
+That's the best bit! = ¡Eso es lo mejor!
+Same here. = Yo igual.
+these days = hoy en día
+Can I confess something? = ¿Puedo confesar una cosa?
+I keep telling people that. = Voy diciendo eso por ahí.
+No talking during the film. = Nada de hablar durante la película.
+questions:
+What's the best film or series you've seen this year? || The best one I've seen is a series about a family that runs a hotel. It's funny and a bit sad at the same time. I finished it in a week. || La mejor que he visto es una serie sobre una familia que lleva un hotel. Es divertida y un poco triste a la vez. La terminé en una semana.
+Do you prefer watching films at home or at the cinema? || I prefer the cinema, because at home I always look at my phone. But I don't go very often, because it's quite expensive. || Prefiero el cine, porque en casa siempre acabo mirando el móvil. Pero no voy muy a menudo, porque es bastante caro.
+Do you watch things in English? || Yes, I've been watching series in English for a year. At first I used Spanish subtitles, but now I use English ones. I still miss some jokes. || Sí, llevo un año viendo series en inglés. Al principio ponía los subtítulos en español, pero ahora los pongo en inglés. Todavía se me escapan algunos chistes.
+Is there a famous film you've never seen? || I've never seen Titanic. Everybody has told me the ending, so I'm in no hurry. || Nunca he visto Titanic. Todo el mundo me ha contado el final, así que no tengo ninguna prisa.
+inter: Queréis ver algo juntos esta noche y no os ponéis de acuerdo. Uno quiere una película en el cine y el otro, una serie en casa. Cada uno propone un título, cuenta de qué va sin destripar el final y defiende su plan. Tenéis que llegar a un acuerdo antes de las ocho.
+
+@@ podcast jobs | B1 | The big interview | La gran entrevista | Llamada | Nell/bf_isabella, Joel/bm_george
+scene: Joel tiene mañana una entrevista de trabajo en Birmingham y está de los nervios. Llama a su prima Nell, que trabaja en recursos humanos, para practicar.
+0: Hi, Joel. Is everything OK? It's nearly eleven. || Hola, Joel. ¿Va todo bien? Son casi las once.
+1: Sorry, were you sleeping? It's about tomorrow. I can't stop thinking about the interview. || Perdona, ¿estabas durmiendo? Es por lo de mañana. No puedo dejar de pensar en la entrevista.
+0: No, I was reading. Right, let's practise, then. Tell me about yourself. || No, estaba leyendo. Venga, pues practiquemos. Háblame de ti.
+1: Well, I was born in Coventry, I've got two brothers and a cat... || Pues nací en Coventry, tengo dos hermanos y un gato...
+0: No, no, no. They don't need the cat! Tell me about your work. || No, no, no. ¡El gato no les hace falta! Háblame de tu trabajo.
+1: OK. I've been working in a bike shop for four years. I started as a mechanic, and now I look after the orders. || Vale. Llevo cuatro años trabajando en una tienda de bicis. Empecé de mecánico y ahora llevo los pedidos.
+0: Much better. And why do you want to leave? || Mucho mejor. ¿Y por qué quieres irte?
+1: Because my boss is awful. || Porque mi jefe es horrible.
+0: Joel! You can't say that. || ¡Joel! No puedes decir eso.
+1: But he is! He sings all day, and he only knows two songs. || ¡Pero es verdad! Se pasa el día cantando, y solo se sabe dos canciones.
+0: I'm sure he does. But just say you've learnt a lot and you're ready for something new. || Seguro que sí. Pero di solo que has aprendido mucho y que estás listo para algo nuevo.
+1: That's good. Hang on, I'm writing it down. || Está muy bien. Espera, que lo apunto.
+0: Now the horrible one. What's your biggest weakness? || Ahora la peor. ¿Cuál es tu mayor defecto?
+1: Biscuits. || Las galletas.
+0: Be serious! Choose something real, and then say what you've done about it. || ¡En serio! Elige algo real y luego di qué has hecho para mejorarlo.
+1: Right. I used to be terrible at planning, so I did a course last year, and now I make a list every morning. || Vale. Antes se me daba fatal planificar, así que el año pasado hice un curso, y ahora hago una lista todas las mañanas.
+0: Perfect! Is that true? || ¡Perfecto! ¿Es verdad?
+1: Yes, although I missed the first class. I'd written down the wrong day. || Sí, aunque me perdí la primera clase. Había apuntado mal el día.
+0: Maybe don't mention that. And have a question ready for the end. || Eso igual no lo cuentes. Y lleva una pregunta preparada para el final.
+1: Can I ask about the salary? || ¿Puedo preguntar por el sueldo?
+0: Yes, but not first. Ask about the team, or the training. What time is it tomorrow? || Sí, pero no lo primero. Pregunta por el equipo o por la formación. ¿A qué hora es mañana?
+1: Half past nine. I've ironed my shirt, and I've checked the trains twice. || A las nueve y media. He planchado la camisa y he mirado los trenes dos veces.
+0: Then go to bed! You're going to be fine. Ring me afterwards. || ¡Pues a la cama! Te va a salir bien. Llámame después.
+1: I will. Thanks, Nell. You're the best. Oh, one last thing. || Vale. Gracias, Nell. Eres la mejor. Ah, una última cosa.
+0: What? || ¿Qué?
+1: The cat's sitting on my shirt. || El gato está sentado encima de la camisa.
+ideas:
+- Un clásico de las entrevistas inglesas es *Tell me about yourself*: habla de tu trayectoria, no de tu familia.
+- Lleva preparados dos o tres ejemplos con *I've learnt…*, *I've been working…* y *I used to…*.
+- En el Reino Unido no se pone foto en el *CV*, ni la edad, ni el estado civil.
+- En España se pregunta a menudo por los puntos débiles. En inglés, *What's your biggest weakness?*
+- Después de la entrevista queda bien mandar un correo corto para dar las gracias (*a thank-you email*).
+phrases:
+I can't stop thinking about it. = No puedo dejar de pensar en ello.
+Tell me about yourself. = Háblame de ti.
+I look after the orders. = Me encargo de los pedidos.
+I'm ready for something new. = Estoy listo para algo nuevo.
+I'm writing it down. = Lo estoy apuntando.
+I used to be terrible at planning. = Antes se me daba fatal planificar.
+Maybe don't mention that. = Eso igual no lo cuentes.
+You're going to be fine. = Te va a salir bien.
+questions:
+Tell me about yourself. What do you do? || I'm an engineer and I've been working for a small company in Zaragoza for three years. I like my job, but I'd like to use my English more. || Soy ingeniera y llevo tres años trabajando en una empresa pequeña de Zaragoza. Me gusta mi trabajo, pero me gustaría usar más el inglés.
+What was your first job? || When I was eighteen, I worked in an ice cream shop by the beach. I earned very little, but I ate a lot of ice cream. I learnt to be patient with people. || Cuando tenía dieciocho años trabajé en una heladería junto a la playa. Ganaba muy poco, pero comía mucho helado. Aprendí a tener paciencia con la gente.
+Have you ever had a terrible interview? || Yes! Once I arrived an hour late because I had gone to the wrong building. They were very polite, but they never called me. || ¡Sí! Una vez llegué una hora tarde porque había ido al edificio equivocado. Fueron muy educados, pero nunca me llamaron.
+What's your biggest weakness? || I find it hard to say no, so I used to have too much work. Now I write a list every morning and I do the important things first. || Me cuesta decir que no, así que antes tenía demasiado trabajo. Ahora hago una lista cada mañana y empiezo por lo importante.
+inter: Uno entrevista y el otro busca trabajo en una tienda de bicis, un hotel o un museo: elegid. El entrevistador hace cuatro preguntas, y una de ellas muy rara. El candidato habla de su experiencia, reconoce un punto débil y pregunta por los turnos o el sueldo. Al final, el entrevistador decide y explica por qué.
+
+@@ podcast friendship | B1 | Friends far away | Amigos a distancia | Llamada | Orla/bf_emma, Gabriel/bm_lewis
+scene: Orla vive en Nottingham y su amigo Gabriel se mudó a Nueva Zelanda hace dos años. Se llaman un domingo: para ella es por la mañana y para él ya es de noche.
+0: Gabriel! You're alive! || ¡Gabriel! ¡Estás vivo!
+1: Just about! It's so good to hear your voice. How long has it been? || ¡Por los pelos! Qué alegría oír tu voz. ¿Cuánto tiempo hace?
+0: Three months. I've been counting. || Tres meses. Los he ido contando.
+1: Oh no, really? I'm sorry. I've been so busy with the new house. || Ay, no, ¿en serio? Lo siento. He estado liadísimo con la casa nueva.
+0: It's fine, I've been useless as well. What time is it there? || No pasa nada, yo también he sido un desastre. ¿Qué hora es ahí?
+1: Nearly nine at night. I was just doing the washing-up. And you're having breakfast, aren't you? I can hear toast. || Casi las nueve de la noche. Estaba fregando los platos. Y tú estás desayunando, ¿a que sí? Oigo una tostada.
+0: Guilty! So, have you got used to it yet? The new life, I mean. || ¡Culpable! Bueno, ¿ya te has acostumbrado? A la nueva vida, digo.
+1: Mostly. I'm still not used to Christmas in summer. Last year we had a barbecue, and I burnt everything. || Casi del todo. Sigo sin acostumbrarme a la Navidad en verano. El año pasado hicimos una barbacoa y lo quemé todo.
+0: Some things never change! And have you made many friends? || ¡Hay cosas que no cambian! ¿Y has hecho muchos amigos?
+1: A few, from the climbing club. They're lovely, and they've been really kind to me, but, you know, they haven't known me for twenty years. || Unos cuantos, del club de escalada. Son un encanto y se han portado genial conmigo, pero, ya sabes, no me conocen desde hace veinte años.
+0: They haven't seen your terrible haircut. || No han visto aquel corte de pelo horrible.
+1: Exactly! Please don't send them photos. || ¡Exacto! No les mandes fotos, por favor.
+0: Too late. No, I'm joking. Listen, do you remember our café, by the castle? || Demasiado tarde. No, es broma. Oye, ¿te acuerdas de nuestra cafetería, la de al lado del castillo?
+1: Of course! We used to go there every Friday. || ¡Claro! Íbamos todos los viernes.
+0: Well, it's closed down. I walked past yesterday, and they'd already taken the sign down. I nearly cried. || Pues ha cerrado. Pasé ayer por delante y ya habían quitado el letrero. Casi lloro.
+1: Oh, that's so sad. We'd sit there for hours with one cup of tea. || Vaya, qué pena. Nos pasábamos allí horas con una sola taza de té.
+0: That's probably why it closed. || Seguramente por eso ha cerrado.
+1: Ha! Right, I've got an idea. Let's do it on the phone. Every Friday, one cup of tea, no excuses. || ¡Ja! Vale, tengo una idea. Hagámoslo por teléfono. Todos los viernes, una taza de té, sin excusas.
+0: I love that. But who gets up early? || Me encanta. ¿Pero quién madruga?
+1: We'll take turns. One week you, one week me. I'll go first. || Nos turnamos. Una semana tú y otra yo. Empiezo yo.
+0: You? You've never got up early in your life! || ¿Tú? ¡Si tú no has madrugado en tu vida!
+1: People change, Orla. || La gente cambia, Orla.
+0: OK. Friday, then. And Gabriel? || Vale. El viernes, entonces. ¿Y Gabriel?
+1: Yes? || ¿Sí?
+0: I've missed you. || Te he echado de menos.
+1: Me too. Now eat your toast, it's getting cold. || Yo también a ti. Y cómete la tostada, que se te enfría.
+ideas:
+- «Echar de menos» es *miss*: *I miss you*. La persona a la que añoras es el objeto.
+- Para mantener el contacto (*keep in touch*) funciona mejor una rutina fija que un «ya hablaremos».
+- Los amigos de siempre son *old friends*, aunque tengan veinte años.
+- Los recuerdos compartidos se cuentan con *used to* y *would*: *We used to meet every Friday*.
+- ¿Cuesta más hacer amigos (*make friends*) a partir de cierta edad?
+phrases:
+Just about! = ¡Por los pelos!
+I've been useless as well. = Yo también he sido un desastre.
+Have you got used to it yet? = ¿Ya te has acostumbrado?
+Some things never change! = ¡Hay cosas que no cambian!
+It's closed down. = Ha cerrado (para siempre).
+We'll take turns. = Nos turnamos.
+No excuses. = Sin excusas.
+I've missed you. = Te he echado de menos.
+questions:
+How do you keep in touch with friends who live far away? || We've got a group chat and we send voice messages. I also try to visit my best friend in Bilbao twice a year. || Tenemos un grupo y nos mandamos audios. También intento ir a ver a mi mejor amiga a Bilbao dos veces al año.
+Who is your oldest friend? How did you meet? || His name is Dani and we've known each other for twenty-five years. We met at primary school, because we both hated football. || Se llama Dani y nos conocemos desde hace veinticinco años. Nos conocimos en el colegio, porque los dos odiábamos el fútbol.
+What did you use to do together? || We used to spend the summer at the swimming pool. We would buy one ice cream and share it, because we never had any money. || Pasábamos el verano en la piscina. Comprábamos un helado y lo compartíamos, porque nunca teníamos dinero.
+Is it harder to make friends when you're older? || I think so, because everyone is busy. But last year I joined a choir, and I've already made two good friends there. || Creo que sí, porque todo el mundo está ocupado. Pero el año pasado me apunté a un coro y ya he hecho dos buenas amigas allí.
+inter: Sois amigos de siempre y uno se ha ido a vivir a la otra punta del mundo. Lleváis meses sin hablar. Uno llama, os ponéis al día (casa, trabajo, amistades) y recordáis algo que hacíais juntos. Uno está un poco dolido porque el otro no ha llamado. Arregladlo y buscad una costumbre para no perder el contacto.

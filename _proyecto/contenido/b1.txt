@@ -432,7 +432,7 @@ gap | How ___ (much, many) cheese do we need? | much | *Cheese* es incontable: *
 mc | ___ some orange juice on the table. | There are ; It has ; *There's ; Is | El zumo no se cuenta, así que va en singular aunque lleve *some*.
 gap | ___ (¿Hay…?) a chemist's near here? No, sorry. | Is there | La farmacia es una sola, y en pregunta va primero el verbo.
 mc | I need ___ about the trains to Worcester. | an information ; some informations ; *some information ; informations | *Information* no tiene plural ni lleva *an*.
-order | Hay mucha gente en el mercado. | There are a lot of people at the market. | «Gente» es singular en español, pero *people* es plural.
+order | ¿Hay mucha gente en el mercado? | Are there a lot of people at the market? | «Gente» es singular en español, pero *people* es plural.
 order | No tenemos leche. | We haven't got any milk. | *Any* acompaña a *milk* porque la frase es negativa.
 tr | Hay un problema. | There's a problem. ; There is a problem. | «Hay» con una sola cosa: *there's*.
 tr | No tengo tiempo. | I haven't got time. ; I haven't got any time. ; I don't have time. ; I don't have any time. ; I have no time. ; I've got no time. ; I've no time. | *Time* es incontable. Valen *have got* y *have*, pero sin mezclarlos.

@@ -1,0 +1,940 @@
+@@ deck shopping | A2 | Ropa y compras
+a fitting room | un probador | The fitting rooms are at the back, next to the coats. | Los probadores están al fondo, junto a los abrigos.
+a receipt | un tique de compra | Keep the receipt in case it doesn't fit. | Guarda el tique por si no te vale.
+a refund | un reembolso | Can I have a refund, please? The zip is broken. | ¿Me devuelven el dinero, por favor? La cremallera está rota.
+to try on | probarse (ropa) | You should try on both sizes. | Deberías probarte las dos tallas.
+to exchange | cambiar (una compra) | I'd like to exchange these boots for a bigger pair. | Quería cambiar estas botas por un número más grande.
+a size | una talla | What size are you? | ¿Qué talla tienes?
+a jumper | un jersey | Put a jumper on, it's freezing outside. | Ponte un jersey, que fuera hace un frío que pela.
+trousers | pantalones | These trousers are too long for me. | Estos pantalones me quedan largos.
+trainers | zapatillas de deporte | He wears trainers to the office. | Va a la oficina en zapatillas.
+the sales | las rebajas | I bought this coat in the January sales. | Compré este abrigo en las rebajas de enero.
+a till | una caja (para pagar) | There's a long queue at the till. | Hay mucha cola en la caja.
+to fit | valer, quedar bien de talla | My old jeans don't fit me any more. | Mis vaqueros viejos ya no me valen.
+to suit | favorecer | That green shirt really suits you. | Esa camisa verde te favorece mucho.
+a bargain | una ganga | Only ten pounds? What a bargain! | ¿Solo diez libras? ¡Menuda ganga!
+second-hand | de segunda mano | Most of my clothes are second-hand. | Casi toda mi ropa es de segunda mano.
+a belt | un cinturón | I need a belt for these jeans. | Necesito un cinturón para estos vaqueros.
+
+@@ deck health | A2 | Salud y cuerpo
+a headache | un dolor de cabeza | I've got a terrible headache this morning. | Esta mañana tengo un dolor de cabeza horrible.
+a sore throat | dolor de garganta | Hot tea with honey is good for a sore throat. | El té caliente con miel va bien para el dolor de garganta.
+a cough | tos | That's a nasty cough. Are you all right? | Vaya tos más fea. ¿Estás bien?
+a cold | un resfriado | Don't come too close, I've got a cold. | No te acerques mucho, que estoy resfriado.
+a temperature | fiebre | The baby has a temperature, so we're staying at home. | El bebé tiene fiebre, así que nos quedamos en casa.
+a prescription | una receta médica | You need a prescription for these tablets. | Para estas pastillas hace falta receta.
+a painkiller | un analgésico | I took a painkiller an hour ago. | Me tomé un analgésico hace una hora.
+a plaster | una tirita | Have you got a plaster? My finger's bleeding. | ¿Tienes una tirita? Me sangra el dedo.
+an appointment | una cita (médica, de trabajo) | I've got an appointment with the dentist at ten. | Tengo cita con el dentista a las diez.
+a GP surgery | un centro de salud | The GP surgery closes at half past six. | El centro de salud cierra a las seis y media.
+to hurt | doler | My feet hurt after that long walk. | Me duelen los pies después de esa caminata.
+to feel sick | tener ganas de vomitar | I always feel sick on boats. | En los barcos siempre me mareo.
+a stomach ache | dolor de tripa | She ate too many cherries and got a stomach ache. | Comió demasiadas cerezas y le dolió la tripa.
+an ankle | un tobillo | He fell on the stairs and hurt his ankle. | Se cayó en la escalera y se hizo daño en el tobillo.
+a knee | una rodilla | My grandad has a bad knee. | Mi abuelo tiene mal una rodilla.
+to get better | mejorar, ponerse bien | I hope you get better soon. | Espero que te mejores pronto.
+
+@@ deck chores | A2 | Tareas de casa (make y do)
+to make the bed | hacer la cama | I make the bed before breakfast. | Hago la cama antes de desayunar.
+to do the washing-up | fregar los platos | Whose turn is it to do the washing-up? | ¿A quién le toca fregar los platos?
+to do the laundry / to do the washing | hacer la colada | We do the laundry on Sundays. | Hacemos la colada los domingos.
+to do the hoovering | pasar la aspiradora | Can you do the hoovering while I cook? | ¿Puedes pasar la aspiradora mientras cocino?
+to do the ironing | planchar | I listen to podcasts when I do the ironing. | Escucho pódcasts cuando plancho.
+to do the shopping | hacer la compra | He does the shopping after work. | Hace la compra después del trabajo.
+to make dinner | hacer la cena | It's your turn to make dinner tonight. | Esta noche te toca a ti hacer la cena.
+to make a mess | ensuciar, dejarlo todo patas arriba | Try not to make a mess in the kitchen. | Intenta no ponerlo todo perdido en la cocina.
+to make a list | hacer una lista | Let's make a list of all the jobs. | Vamos a hacer una lista de todas las tareas.
+to make a noise | hacer ruido | The washing machine is making a strange noise. | La lavadora está haciendo un ruido raro.
+to take the bins out | sacar la basura | Don't forget to take the bins out tonight. | No te olvides de sacar la basura esta noche.
+to tidy up | recoger, ordenar | We have to tidy up before the guests arrive. | Tenemos que recoger antes de que lleguen los invitados.
+to lay the table | poner la mesa | The children always lay the table. | Los niños siempre ponen la mesa.
+to water the plants | regar las plantas | Can you water the plants while I'm away? | ¿Puedes regar las plantas mientras estoy fuera?
+to do someone a favour | hacerle un favor a alguien | Could you do me a favour and feed the cat? | ¿Me haces el favor de dar de comer al gato?
+to do your best | hacerlo lo mejor que puedas | Do your best with that stain. | Haz lo que puedas con esa mancha.
+
+@@ deck eating | A2 | Comer fuera
+a starter | un entrante | Shall we share a starter? | ¿Compartimos un entrante?
+a main course | un plato principal | I'd like the salmon for my main course. | De segundo quiero el salmón.
+a pudding / a dessert | un postre | I always have room for pudding. | Siempre me queda sitio para un postre.
+service charge | el servicio (en la cuenta) | The service charge is already on the bill. | El servicio ya va incluido en la cuenta.
+a tip | una propina | We left a small tip on the table. | Dejamos una pequeña propina en la mesa.
+a booking | una reserva | We've got a booking for eight o'clock. | Tenemos una reserva para las ocho.
+a side | una guarnición | The burger comes with a side of chips. | La hamburguesa viene con guarnición de patatas fritas.
+a napkin | una servilleta | Could I have another napkin, please? | ¿Me trae otra servilleta, por favor?
+gravy | salsa de carne | My uncle puts gravy on everything. | Mi tío le echa salsa de carne a todo.
+a roast potato | una patata asada | These roast potatoes are perfect. | Estas patatas asadas están perfectas.
+a vegetarian | un vegetariano, una vegetariana | Is there anything on the menu for vegetarians? | ¿Hay algo en la carta para vegetarianos?
+to recommend | recomendar | What do you recommend for a main course? | ¿Qué nos recomienda de segundo?
+spicy | picante | Is the soup very spicy? | ¿La sopa pica mucho?
+to share | compartir | The portions are huge, so let's share. | Las raciones son enormes, así que vamos a compartir.
+rare | poco hecho | How would you like your steak, rare or well done? | ¿Cómo quiere el filete, poco hecho o muy hecho?
+leftovers | sobras | We had the leftovers for lunch the next day. | Al día siguiente comimos las sobras.
+
+@@ deck describe | A2 | Describir cosas
+brand-new | nuevo, a estrenar | He dropped his brand-new phone in the river. | Se le cayó al río el móvil recién estrenado.
+comfortable | cómodo | This is the most comfortable chair in the house. | Esta es la silla más cómoda de la casa.
+heavy | pesado | Be careful, that box is really heavy. | Cuidado, que esa caja pesa muchísimo.
+light | ligero, claro | My new bike is very light. | Mi bici nueva es muy ligera.
+soft | blando, suave | I can't sleep on a soft mattress. | No puedo dormir en un colchón blando.
+wooden | de madera | We've got an old wooden table in the kitchen. | Tenemos una mesa vieja de madera en la cocina.
+leather | de cuero, de piel | She carries a brown leather bag. | Lleva un bolso marrón de piel.
+broken | roto | One of the wheels is broken. | Una de las ruedas está rota.
+rusty | oxidado | The gate is old and rusty. | La verja está vieja y oxidada.
+square | cuadrado | I'm looking for a small square mirror. | Estoy buscando un espejo pequeño y cuadrado.
+narrow | estrecho | The streets in the centre are very narrow. | Las calles del centro son muy estrechas.
+wide | ancho | The sofa is too wide for this door. | El sofá es demasiado ancho para esta puerta.
+shiny | brillante | He's wearing shiny black shoes. | Lleva unos zapatos negros muy brillantes.
+old-fashioned | anticuado, pasado de moda | My aunt's flat is a bit old-fashioned, but I love it. | El piso de mi tía es un poco anticuado, pero me encanta.
+striped | de rayas | Who's the man in the striped jumper? | ¿Quién es el hombre del jersey de rayas?
+useful | útil | A small torch is always useful. | Una linterna pequeña siempre es útil.
+
+@@ deck feelings | A2 | Emociones
+upset | disgustado | She was upset because nobody phoned her. | Estaba disgustada porque no la llamó nadie.
+proud | orgulloso | Your parents are very proud of you. | Tus padres están muy orgullosos de ti.
+worried | preocupado | I'm a bit worried about my exam tomorrow. | Estoy un poco preocupado por el examen de mañana.
+embarrassed | avergonzado | I was so embarrassed when I forgot his name. | Me dio muchísima vergüenza olvidarme de su nombre.
+excited | ilusionado, entusiasmado | The kids are excited about the trip. | Los niños están ilusionados con el viaje.
+bored | aburrido (estar) | I'm bored. Let's go out. | Me aburro. Vamos a salir.
+lonely | solo (sentirse) | He felt lonely in his first week at university. | Se sintió solo la primera semana en la universidad.
+jealous | celoso, envidioso | You're going to Italy? I'm so jealous! | ¿Te vas a Italia? ¡Qué envidia!
+nervous | nervioso | I always get nervous before a flight. | Siempre me pongo nervioso antes de volar.
+disappointed | decepcionado | We were disappointed with the hotel. | El hotel nos decepcionó.
+surprised | sorprendido | I was surprised to see her there. | Me sorprendió verla allí.
+grumpy | gruñón, de mal humor | Dad's a bit grumpy before his first coffee. | Papá está un poco gruñón hasta que se toma el primer café.
+relaxed | relajado | I feel really relaxed after yoga. | Me siento muy relajada después de yoga.
+annoyed | molesto, enfadado | He's annoyed with me because I was late. | Está molesto conmigo porque llegué tarde.
+to cry | llorar | I always cry at weddings. | Siempre lloro en las bodas.
+to cheer up | animar, animarse | Cheer up! It's nearly Friday. | ¡Anímate, que ya casi es viernes!
+
+@@ grammar a2-6 | A2 | Can, could, may, would like | Saber, poder y pedir con educación
+*Can* sirve para «poder» y también para «saber hacer algo»: *I can swim* = Sé nadar. No cambia nunca: ni -s en tercera persona, ni *to* detrás, ni *do* en las preguntas.
+
+|Uso|Ejemplo|Traducción
+|Saber o ser capaz|She can drive.|Sabe conducir.
+|Lo mismo en pasado|I couldn't sleep.|No podía dormir.
+|Permiso|Can I sit here?|¿Puedo sentarme aquí?
+|Permiso, más formal|May I come in?|¿Me permite pasar?
+|Petición|Could you help me?|¿Podrías ayudarme?
+|Quisiera|I'd like a coffee.|Quería un café.
+
+**De más directo a más educado.** *Can I…?* vale con amigos y en tiendas. *Could I…?* es la opción segura con desconocidos. *May I…?* suena formal: lo oirás en hoteles o en reuniones.
+
+En España pedimos con el presente («¿me pones un café?», «quiero una bolsa»). En inglés *I want a bag* suena a orden. Di *Can I have a bag, please?* o *I'd like a bag, please*.
+
+**Would like** es «quisiera, me gustaría». Con un verbo detrás lleva *to*: *I'd like to try this on* = Me gustaría probarme esto.
+
+> *Do you like coffee?* pregunta por tus gustos. *Would you like a coffee?* te ofrece uno. A la segunda se responde *Yes, please* o *No, thanks*.
+
+Las negativas son *can't* (o *cannot*, todo junto), *couldn't* y *wouldn't like*.
+err:
+- «Sé nadar» es *I can swim*, no *I know swim*.
+- Detrás de *can*, *could* y *may* no va *to*: *Can I pay by card?*, no *Can I to pay?*
+- «Ella puede» es *she can*, no *she cans*.
+- No uses *do* con *can*: *Can you drive?*, no *Do you can drive?*
+- «Me gustaría comprar» es *I'd like to buy*, con *to*, no *I'd like buy*.
+ex:
+gap | Could you ___ (help) me with this box, please? | help | Después de *could* va el verbo sin *to*.
+gap | I'm sorry, I ___ (can, negativo) hear you. The music is too loud. | can't ; cannot | La negativa de *can* es *can't* o *cannot*, sin *don't*.
+gap | I'd like ___ (return) this shirt, please. | to return | *Would like* lleva *to* antes de otro verbo.
+gap | ___ you like a bag? Yes, please. | Would | Te ofrecen algo: *Would you like…?* La respuesta *Yes, please* lo confirma.
+gap | My sister can ___ (play) the drums. | play | Con *can* el verbo no lleva -s aunque el sujeto sea *she*.
+gap | When I was five, I ___ (can, negativo) swim. | couldn't ; could not | El pasado de *can* es *could*, y su negativa, *couldn't*.
+gap | Would you like ___ (try) a bigger size? | to try | *Would you like* + *to* + verbo.
+gap | ___ I come in, Doctor? (formal, tres letras, empieza por M) | May | *May I…?* es una forma muy formal de pedir permiso.
+gap | Where ___ (can, nosotros) ___ (leave) our coats? | can we // leave | En la pregunta, *can* va delante del sujeto y no aparece *do*.
+gap | I ___ (can, negativo) find my size yesterday, so I bought it online. | couldn't ; could not | *Yesterday* pide pasado: *couldn't*.
+mc | Can you ___ the door, please? | to open ; *open ; opening ; opens | *Can* va seguido del verbo tal cual, sin *to*.
+mc | Excuse me, where ___? | I can pay ; do I can pay ; *can I pay ; can I to pay | En las preguntas se invierte: *can* + sujeto + verbo.
+mc | Would you like a cup of tea? ___ | Yes, I like. ; Yes, I do. ; *Yes, please. | Es un ofrecimiento, no una pregunta sobre gustos: se acepta con *Yes, please*.
+mc | Joe ___ very fast when he was at school. | can run ; could to run ; *could run ; cans run | Habilidad en el pasado: *could* + verbo sin *to*.
+mc | I'd like ___ this jacket, please. | buy ; *to buy ; that I buy ; for buy | *Would like* + *to* + verbo.
+table | De afirmativa a negativa | Afirmativa, Negativa | I can = I can't ; she could = she couldn't ; we would like = we wouldn't like ; you may = you may not | Se añade *not* al modal. *May not* no se suele contraer.
+order | ¿Podrías ayudarme con esta maleta? | Could you help me with this suitcase?
+order | Me gustaría cambiar este jersey. | I'd like to exchange this jumper.
+order | ¿Dónde puedo pagar estos zapatos? | Where can I pay for these shoes? | «Pagar algo» es *pay for something*.
+tr | No sé conducir. | I can't drive. ; I cannot drive. ; I don't know how to drive. | Para habilidades se usa *can*. También vale *know how to*, pero nunca *I don't know drive*.
+tr | ¿Puede ayudarme, por favor? | Can you help me, please? ; Could you help me, please? ; Can you please help me? ; Could you please help me? ; Please can you help me? ; Please could you help me? | Con desconocidos, mejor *could*.
+tr | Me gustaría probarme esta camisa. | I'd like to try this shirt on. ; I'd like to try on this shirt. ; I would like to try this shirt on. ; I would like to try on this shirt. ; I'd love to try this shirt on. ; I'd love to try on this shirt. | «Probarse» ropa es *try on*, y *on* puede ir antes o después de la prenda.
+
+@@ grammar a2-7 | A2 | Must, have to, should | Obligación, prohibición y consejo
+En español «tienes que», «debes» y «deberías» se parecen. En inglés cada idea tiene su verbo, y la trampa está en las negativas.
+
+|Idea|Inglés|Traducción
+|Obligación (una norma, la situación)|You have to pay here.|Tienes que pagar aquí.
+|Obligación fuerte|I must call my mum.|Tengo que llamar a mi madre sin falta.
+|Consejo|You should rest.|Deberías descansar.
+|Mal consejo o mala idea|You shouldn't work today.|No deberías trabajar hoy.
+|Prohibición|You mustn't smoke here.|No se puede fumar aquí.
+|No hace falta|You don't have to come.|No hace falta que vengas.
+
+**Must y should** son modales: no llevan -s, ni *to* detrás, ni *do*. *She must rest*, *Should I go?*
+
+**Have to** es un verbo normal: cambia con la persona y usa *do*. *He has to work* = Tiene que trabajar. *Do you have to go?* = ¿Tienes que irte? *I don't have to wait* = No tengo que esperar.
+
+**En pasado** solo hay una forma: *had to*. *I had to wait an hour* = Tuve que esperar una hora. *Must* no tiene pasado con este sentido.
+
+> *Mustn't* y *don't have to* no son lo mismo. *You mustn't go* = Tienes prohibido ir. *You don't have to go* = Puedes ir, pero no es obligatorio.
+
+Al hablar, los británicos usan mucho más *have to* que *must*. *Must* aparece sobre todo en carteles y cuando te obligas a ti mismo.
+err:
+- *You mustn't pay* significa que está prohibido pagar. Si algo es gratis: *You don't have to pay*.
+- «Debes descansar» es *You must rest*, no *You must to rest*.
+- «Ella tiene que» es *she has to*, no *she have to*.
+- «Tuve que» es *I had to*, no *I musted* ni *I must*.
+- La negativa es *I don't have to*, no *I haven't to*.
+ex:
+gap | You should ___ (see) a doctor. | see | Después de *should* va el verbo sin *to*.
+gap | She ___ (have to) take this medicine twice a day. | has to | *Have to* se conjuga: con *she*, *has to*.
+gap | You mustn't ___ (smoke) in the hospital. | smoke | *Mustn't* + verbo sin *to*.
+gap | We ___ (should, negativo) eat so much sugar. | shouldn't ; should not | La negativa de *should* es *shouldn't*, sin *don't*.
+gap | ___ he have to work on Saturdays? Yes, he does. | Does | *Have to* pregunta con *do/does*, y la respuesta corta *he does* lo confirma.
+gap | It's free. You ___ (have to, negativo) pay. | don't have to ; do not have to | No hace falta pagar. *Mustn't pay* sería «está prohibido pagar».
+gap | Yesterday I ___ (have to) wait for two hours. | had to | El pasado es *had to*.
+gap | Danger! You ___ (must, negativo) touch that. | mustn't ; must not | Prohibición: *mustn't*.
+gap | What time ___ (have to, tú) ___ (be) at work on Mondays? | do you have to // be | Pregunta con *do*: *do you have to* + verbo.
+gap | She ___ (have to, negativo) go to work last Friday. | didn't have to ; did not have to | En pasado negativo, *didn't* y *have to* sin cambiar.
+mc | You ___ take your shoes off, but you can if you want. | mustn't ; *don't have to ; no have to ; haven't to | No es obligatorio, pero puedes: *don't have to*.
+mc | She's ill. She must ___ in bed. | to stay ; stays ; *stay ; staying | *Must* va seguido del verbo sin *to*.
+mc | I ___ go to the dentist yesterday. | must ; musted ; have to ; *had to | *Must* no sirve para el pasado: se usa *had to*.
+mc | The baby is asleep. You ___ shout! | *mustn't ; don't must ; don't have to | Es una prohibición. *Don't have to* sería «no hace falta que grites».
+mc | ___ take the tablets with food? | Do I should ; Should I to ; *Should I ; I should to | *Should* hace la pregunta solo: sin *do* delante y sin *to* detrás.
+table | Have to en presente y en pasado | Sujeto, Afirmativa, Negativa | I = have to , don't have to ; she = has to , doesn't have to ; we (ayer) = had to , didn't have to | En la negativa, *have* no cambia: quien cambia es *do*.
+order | ¿Tengo que pagar la receta? | Do I have to pay for the prescription?
+order | No deberías ir a trabajar con fiebre. | You shouldn't go to work with a temperature.
+order | Mi hermano tuvo que ir a urgencias. | My brother had to go to A&E. | *A&E* es *Accident and Emergency*, las urgencias del hospital.
+tr | Deberías ir al médico. | You should go to the doctor. ; You should see a doctor. ; You should go to the doctor's. ; You should see the doctor. ; You should go to a doctor. ; You should go and see a doctor. | Consejo: *should* + verbo sin *to*. Lo más natural es *see a doctor*.
+tr | Tengo que irme. | I have to go. ; I've got to go. ; I must go. ; I need to go. ; I have to leave. ; I've got to leave. ; I must leave. ; I need to leave. | «Irme» es solo *go*, sin pronombre.
+tr | Mañana no tengo que trabajar. | I don't have to work tomorrow. ; Tomorrow I don't have to work. ; I don't need to work tomorrow. ; Tomorrow I don't need to work. ; I haven't got to work tomorrow. ; I don't have to go to work tomorrow. ; Tomorrow I don't have to go to work. | No hay obligación: *don't have to*, no *mustn't*.
+
+@@ grammar a2-8 | A2 | ¿Make o do? | Y también say/tell, lend/borrow, take/bring y look/see/watch
+Donde el español tiene un verbo, el inglés a veces tiene dos o tres. Aquí no vale traducir palabra por palabra: aprende la pareja entera.
+
+**Make** es crear algo que antes no existía. **Do** es realizar una tarea o actividad.
+
+|make|do
+|make a cake (hacer una tarta)|do the washing-up (fregar los platos)
+|make the bed (hacer la cama)|do the shopping (hacer la compra)
+|make a mistake (cometer un error)|do your homework (hacer los deberes)
+|make a noise (hacer ruido)|do exercise (hacer ejercicio)
+|make a phone call (hacer una llamada)|do someone a favour (hacer un favor)
+
+La cama y los errores no siguen la lógica: memorízalos.
+
+**Say y tell.** *Tell* necesita a la persona detrás: *She told me the truth* = Me dijo la verdad. *Say* va sin persona, o con *to*: *He said hello to me* = Me dijo hola.
+
+**Lend y borrow.** *Lend* es prestar (yo doy). *Borrow* es pedir o coger prestado (yo recibo). *Can I borrow your pen?* = ¿Me dejas el boli?
+
+**Bring y take.** *Bring* es traer hacia aquí. *Take* es llevar hacia allí. *Bring a friend to my party. Take an umbrella to work.*
+
+**Look, see y watch.** *Look at* es mirar a propósito. *See* es ver sin intención. *Watch* es seguir algo que se mueve o cambia: la tele, un partido.
+
+> En el Reino Unido se puede *see* o *watch a film*: *see* en el cine, *watch* en casa.
+err:
+- «Cometer un error» es *make a mistake*, no *do a mistake*.
+- «Me dijo la verdad» es *He told me the truth*, nunca *He said me the truth*.
+- «¿Me prestas…?» es *Can you lend me…?* o *Can I borrow…?*, no *Can you borrow me…?*
+- *Look* necesita *at* antes de lo que miras: *Look at this!*, no *Look this!*
+- «Hacer ejercicio» es *do exercise*, no *make exercise*.
+ex:
+gap | Can you ___ the beds, please? (hacer) | make | Con la cama siempre *make*.
+gap | I always ___ my homework after dinner. (hacer) | do | Los deberes son una tarea: *do*.
+gap | She ___ a cake for my birthday last week. (hacer) | made | Crea algo nuevo: *make*, en pasado *made*.
+gap | What did he ___? I didn't hear him. (decir) | say | Sin persona detrás, *say*. Tras *did*, el verbo no cambia.
+gap | My landlord ___ me about the new neighbours yesterday. (contar) | told | Con la persona detrás (*me*), *tell*, en pasado *told*.
+gap | Can I ___ your pen for a minute? (coger prestado) | borrow | Yo lo recibo: *borrow*.
+gap | ___ at that bird! It's beautiful. (mirar) | Look | *Look at* es dirigir la vista a algo.
+gap | Shh! We're ___ the match on TV. (ver) | watching | Un partido o la tele se siguen con *watch*, y aquí va en continuo: *we're watching*.
+gap | Excuse me, could you ___ us some more bread, please? (traer) | bring ; get ; fetch | El pan viene hacia nosotros: *bring*. *Take* sería llevarlo a otro sitio.
+gap | He's ___ the ironing and I'm ___ a list for the supermarket. (hacer) | doing // making | Planchar es una tarea (*do*). Una lista es algo que creas (*make*).
+mc | Don't ___ so much noise! The baby's asleep. | do ; *make ; have | *Make a noise* es una pareja fija.
+mc | She ___ us a very funny story. | said ; *told ; said to ; spoke | Con la persona detrás y con historias, siempre *tell*.
+mc | Could you ___ me a favour? | make ; *do ; give to | «Hacer un favor» es *do someone a favour*.
+mc | Are you coming to my flat tonight? ___ some music! | Take ; *Bring ; Lend | Es hacia donde estoy yo: *bring*. *Take* sería llevarla a otro sitio.
+mc | He ___ that dinner was ready. | told ; said me ; *said ; tell | Sin persona detrás, *said*. *Told* necesitaría a alguien: *told us*.
+table | ¿Make o do? | Expresión, Verbo | the washing-up = do ; a mistake = make ; exercise = do ; a phone call = make ; a mess = make ; your best = do | Tareas y actividades con *do*. Resultados y creaciones con *make*.
+order | Mi compañera de piso nunca friega los platos. | My flatmate never does the washing-up.
+order | ¿Me prestas tu plancha un momento? | Can you lend me your iron for a minute?
+order | Me dijo la verdad sobre el sofá. | She told me the truth about the sofa. | *Tell* + persona + cosa: *told me the truth*.
+tr | Siempre cometo el mismo error. | I always make the same mistake. ; I always make the same error. ; I'm always making the same mistake. | *Make a mistake*, y *always* va antes del verbo.
+tr | ¿Me dejas tu paraguas? (prestar) | Can I borrow your umbrella? ; Can you lend me your umbrella? ; Could I borrow your umbrella? ; Could you lend me your umbrella? ; Will you lend me your umbrella? ; May I borrow your umbrella? | Dos caminos: yo lo recibo (*borrow*) o tú lo prestas (*lend me*).
+tr | Tengo que hacer la colada. | I have to do the laundry. ; I have to do the washing. ; I've got to do the laundry. ; I've got to do the washing. ; I must do the laundry. ; I must do the washing. ; I need to do the laundry. ; I need to do the washing. ; I have to do my laundry. ; I have to do my washing. | La colada es una tarea: *do the laundry* o *do the washing*.
+
+@@ grammar a2-9 | A2 | Much, many, too, enough | Hablar de cantidades: mucho, poco, demasiado, bastante
+En inglés la cantidad depende de si el nombre se puede contar. *Many* va con plurales (*many chips*) y *much* con lo que no se cuenta (*much time*).
+
+|Cantidad|Contables en plural|Incontables
+|¿Cuánto?|How many eggs?|How much milk?
+|Mucho|a lot of eggs|a lot of milk
+|Un poco, unos pocos|a few eggs|a little milk
+|Demasiado|too many eggs|too much milk
+|Suficiente|enough eggs|enough milk
+
+En afirmativas lo natural es *a lot of*: *I've got a lot of friends* = Tengo muchos amigos. *Much* se queda para preguntas y negativas: *I haven't got much money* = No tengo mucho dinero.
+
+**Too, very y so** van con adjetivos. *Very* es «muy» y no se queja: *It's very hot* = Está muy caliente. *Too* es «demasiado» y hay un problema: *It's too hot* = Está demasiado caliente (y no me lo puedo comer). *So* es «tan»: *It's so good!* = ¡Está buenísimo!
+
+**Enough** cambia de sitio. Va antes de los nombres (*enough bread* = suficiente pan) y después de los adjetivos (*warm enough* = lo bastante caliente).
+
+> *A little* suena positivo (algo hay) y *little* negativo (casi nada). Al hablar, para «poco» se dice *not much* o *not many*: *There isn't much milk* = Hay poca leche.
+err:
+- «Demasiado caro» es *too expensive*, no *too much expensive*. *Too much* va con nombres.
+- «Lo bastante grande» es *big enough*, no *enough big*.
+- *People* es plural: *too many people*, no *too much people*.
+- «Me gusta mucho» es *I like it very much* o *a lot*, no *I like it much*.
+- *Too* no es «muy»: «Estoy muy contento» es *I'm very happy*, no *I'm too happy*.
+ex:
+gap | How ___ people are coming to dinner? | many | *People* es plural y se cuenta: *many*.
+gap | How ___ does the fish cost? | much | El precio se pregunta con *how much*.
+gap | This soup is ___ hot. I can't eat it. (demasiado) | too | Delante de un adjetivo, *too*, sin *much*.
+gap | There isn't ___ milk in the fridge. (mucha) | much ; a lot of ; lots of | La leche no se cuenta. En negativa, *much* o *a lot of*.
+gap | Our table isn't big ___ for eight people. (lo bastante) | enough | *Enough* va detrás del adjetivo.
+gap | I've got a ___ good friends in Canterbury. (unos pocos) | few | Los amigos se cuentan: *a few*.
+gap | Can I have a ___ gravy, please? Not too much. (un poco de) | little | Con incontables, *a little*. Con *bit* habría que añadir *of*: *a bit of gravy*.
+gap | There are too ___ chips on my plate. | many | *Chips* es plural: *too many*.
+gap | The pudding was ___ good that I ordered another one. (tan) | so | «Tan… que» es *so… that*.
+gap | How ___ sugar do you take, and how ___ biscuits do you want? | much // many | El azúcar no se cuenta (*much*) y las galletas sí (*many*).
+mc | I can't eat this. There's ___ salt in it. | too ; too many ; *too much ; very much | La sal no se cuenta: *too much salt*.
+mc | You can't order wine. You aren't ___. | enough old ; *old enough ; enough years | Con adjetivos, *enough* va detrás.
+mc | The food in this pub is ___ good. | much ; *very ; very much ; too much | «Muy» delante de un adjetivo es *very*.
+mc | I've got ___ money, so I can pay for the coffees. | a few ; many ; *a little ; few | El dinero no se cuenta en inglés: *a little money*.
+mc | Thank you ___ for a lovely evening. | very ; much ; *very much ; too much | «Muchas gracias» es *thank you very much*. *Very* solo necesita un adjetivo.
+table | ¿Much o many? | Palabra, Much o many | money = much ; people = many ; time = much ; potatoes = many ; bread = much ; children = many | *People* y *children* son plurales aunque no acaben en -s. El pan, el tiempo y el dinero no se cuentan.
+order | Mis hijos comen demasiadas chuches. | My children eat too many sweets. | Las chuches se cuentan: *too many sweets*.
+order | ¿Cuánta agua bebes al día? | How much water do you drink a day?
+order | No tengo bastante hambre para el postre. | I'm not hungry enough for pudding. | Adjetivo primero, *enough* después.
+tr | Este curry está demasiado picante. | This curry is too spicy. ; This curry's too spicy. ; This curry is too hot. ; This curry's too hot. | *Too* + adjetivo, sin *much*.
+tr | Bebo demasiado café. | I drink too much coffee. ; I'm drinking too much coffee. | El café como bebida no se cuenta: *too much*.
+tr | No hay suficientes sillas. | There aren't enough chairs. ; There are not enough chairs. ; We haven't got enough chairs. ; We don't have enough chairs. | *Enough* va delante del nombre.
+
+@@ grammar a2-10 | A2 | El orden de la frase | Dónde van el adjetivo, el objeto y el «mucho»
+El español mueve las piezas de la frase con libertad. El inglés casi no: el orden te dice quién hace qué.
+
+**El orden básico** es sujeto + verbo + objeto + lugar + tiempo.
+
+|Sujeto|Verbo|Objeto|Lugar|Tiempo
+|I|bought|a bike|in Cambridge|yesterday
+|We|have|lunch|at home|on Sundays
+
+El objeto va pegado al verbo, sin nada en medio: *I like this city very much* = Me gusta mucho esta ciudad. *She speaks English very well* = Habla muy bien inglés.
+
+El tiempo también puede abrir la frase: *Yesterday I bought a bike* = Ayer compré una bici.
+
+**El adjetivo** va delante del nombre y no tiene plural: *a red bike* = una bici roja, *two red bikes* = dos bicis rojas. Tras *be* va detrás, como en español: *The bikes are red*.
+
+**Si hay varios adjetivos**, siguen un orden: opinión, tamaño, edad, color, material. *A lovely old wooden boat* = una preciosa barca antigua de madera. *Big blue eyes* = unos ojos grandes y azules. Con dos o tres basta: nadie usa cinco.
+
+> No hace falta *and* entre adjetivos antes de un nombre: *long black hair*. Tras *be*, sí: *The flat is small and dark*.
+
+El sujeto nunca se quita: «Está lloviendo» es *It's raining* y «Es muy tarde» es *It's very late*.
+err:
+- «Una casa blanca» es *a white house*, no *a house white*.
+- «Coches caros» es *expensive cars*, no *expensives cars*.
+- «Me gusta mucho el té» es *I like tea very much*, no *I like very much tea*.
+- «Es importante» es *It is important*, no *Is important*.
+- «Fui ayer al mercado» es *I went to the market yesterday*, no *I went yesterday to the market*.
+ex:
+gap | I've got two ___ bikes. (rojo) | red | El adjetivo no tiene plural: *red bikes*.
+gap | The flats here are very ___. (caro) | expensive ; pricey ; dear | Tampoco cambia después de *are*: nunca *expensives*.
+gap | She's got ___ ___ eyes. (blue, big) | big // blue | El tamaño va antes que el color.
+gap | He bought a ___ ___ bag. (leather, black) | black // leather | El color va antes que el material.
+gap | It's a ___ ___ boat. (wooden, lovely) | lovely // wooden | La opinión siempre va la primera y el material, el último.
+gap | My cousin speaks ___. (very well, Spanish) | Spanish very well | El objeto (*Spanish*) va pegado al verbo.
+gap | ___ is very cold in here. Can you close the window? | It | El sujeto es obligatorio: *It is cold*.
+gap | We bought ___. (last week, this lamp) | this lamp last week | Primero el objeto y al final el tiempo.
+gap | They walk ___. (every morning, to college) | to college every morning | Lugar antes que tiempo.
+gap | They live in a ___ ___ ___ house. (white, small, nice) | nice // small // white | Opinión, tamaño y color, en ese orden.
+mc | She's got ___. | hair long and brown ; *long brown hair ; long brown hairs ; brown hair long | Adjetivos delante, sin *and*, y *hair* en singular.
+mc | I like ___. | very much Cambridge ; much Cambridge ; *Cambridge very much | Nada separa el verbo del objeto: *very much* va al final.
+mc | I've got three ___. | friends French ; Frenchs friends ; *French friends ; friends Frenches | Nacionalidad delante, en mayúscula y sin plural.
+mc | ___ cycles to work every day. | Is my brother ; *My brother ; Every day my brother he | Un solo sujeto y delante del verbo.
+mc | This old map is very ___. | interestings ; *interesting ; interest | Tras *is* va un adjetivo, y no cambia.
+table | Del español al inglés | En español, En inglés | una bici roja = a red bike ; ojos verdes = green eyes ; coches rápidos = fast cars ; una camisa blanca = a white shirt | Adjetivo delante y siempre igual. El artículo solo aparece en singular.
+order | Tiene un gato negro precioso. | She's got a beautiful black cat.
+order | Quiero vender mi vieja bici azul. | I want to sell my old blue bike. | Edad antes que color.
+order | ¿Tus padres van a venir a Cambridge en mayo? | Are your parents coming to Cambridge in May? | El lugar va antes que el tiempo.
+tr | Me gusta mucho esta ciudad. | I like this city very much. ; I like this city a lot. ; I really like this city. ; I love this city. ; I like this town very much. ; I like this town a lot. ; I really like this town. ; I love this town. | *Very much* y *a lot* van al final. *Really*, en cambio, va antes del verbo.
+tr | Son preguntas difíciles. | They're difficult questions. ; They are difficult questions. ; They're hard questions. ; They are hard questions. ; These are difficult questions. ; Those are difficult questions. ; These are hard questions. ; Those are hard questions. | Sujeto obligatorio (*they*) y adjetivo delante, sin plural.
+tr | Ella habla muy bien inglés. | She speaks English very well. ; She speaks very good English. ; She speaks really good English. ; She speaks English really well. ; Her English is very good. | *She speaks very well English* separa el verbo del objeto, y eso no se puede.
+
+@@ grammar a2-11 | A2 | Me, mine, myself | Pronombres objeto, posesivos, reflexivos y each other
+El inglés tiene cuatro series de pronombres. La forma depende del trabajo que hacen en la frase.
+
+|Sujeto|Objeto|Posesivo sin nombre|Reflexivo
+|I|me|mine|myself
+|you|you|yours|yourself (plural: yourselves)
+|he|him|his|himself
+|she|her|hers|herself
+|it|it|(no se usa)|itself
+|we|us|ours|ourselves
+|they|them|theirs|themselves
+
+**Objeto.** Va siempre detrás del verbo o de la preposición: *I know her* = La conozco. *Come with us* = Ven con nosotros. No se puede quitar: *I like it* = Me gusta.
+
+**Posesivo.** Sustituye al nombre y no lleva artículo: *This bag is mine* = Esta bolsa es mía. *A friend of mine* = Un amigo mío.
+
+**Reflexivo.** Solo cuando la acción vuelve a la misma persona: *I cut myself* = Me corté. También significa «yo solo, sin ayuda»: *I made it myself* = Lo hice yo mismo.
+
+**Each other** es «el uno al otro»: *They love each other* = Se quieren. Compara: *They're looking at themselves* = Cada uno se mira a sí mismo.
+
+> Muchos verbos con «se» en español no llevan nada en inglés: *get up* (levantarse), *feel* (sentirse), *remember* (acordarse), *relax* (relajarse), *get dressed* (vestirse), *sit down* (sentarse), *meet* (conocerse, quedar).
+
+*I feel tired* = Me siento cansado. *I remember him* = Me acuerdo de él.
+err:
+- «Me siento bien» es *I feel good*, no *I feel me good* ni *I feel myself good*.
+- «Es mío» es *It's mine*, no *It's the mine* ni *It's my*.
+- «Me gusta» es *I like it*, no *I like*.
+- *Hers*, *ours* y *theirs* se escriben sin apóstrofo.
+- «Nos vemos los lunes» es *We see each other on Mondays*, no *We see us*.
+ex:
+gap | That's Mrs Bird. Do you know ___? | her | Detrás del verbo, pronombre objeto: *her*.
+gap | Can you help ___? We're lost. | us | *We* como objeto es *us*.
+gap | This umbrella isn't mine. Is it ___? (tuyo) | yours | Sin nombre detrás, *yours*, y sin artículo.
+gap | Our garden is small, but ___ is huge. (el de ellos) | theirs | *Theirs* ya significa «el de ellos»: sin *the* y sin apóstrofo.
+gap | She looked at ___ in the mirror. (a sí misma) | herself | Se mira a ella misma: reflexivo.
+gap | He's an old friend of ___. (mío) | mine | «Un amigo mío» es *a friend of mine*, no *of me*.
+gap | I ___ at seven every day. (levantarse) | get up | *Get up* no lleva reflexivo.
+gap | My neighbour and I know ___ very well. (el uno al otro) | each other ; one another | Acción recíproca: *each other*.
+gap | I'm sorry, I don't ___ your name. (acordarse de) | remember ; recall | *Remember* va sin pronombre y sin *of*.
+gap | The children made this cake ___. (ellos mismos, una palabra) | themselves | El reflexivo indica que lo hicieron sin ayuda.
+mc | How do you ___ today? | feel yourself ; *feel ; feel you | «Sentirse» es solo *feel*.
+mc | This is my cup and that one is ___. | her's ; her ; the hers ; *hers | Sin nombre detrás: *hers*, sin apóstrofo ni artículo.
+mc | Why don't they listen to ___? | I ; my ; *me ; myself | Después de una preposición va el pronombre objeto.
+mc | My sister lives in Leeds. We phone ___ every Sunday. | us ; ourselves ; *each other ; ours | Ella me llama a mí y yo a ella: *each other*.
+mc | Do you like Norwich? Yes, ___. | I like ; *I like it ; it likes me ; I like it to me | *Like* necesita objeto: *it*.
+table | Pronombres | Sujeto, Objeto, Posesivo sin nombre | I = me , mine ; she = her , hers ; we = us , ours ; they = them , theirs | Menos *mine*, los posesivos sin nombre de esta tabla acaban en -s y van sin apóstrofo.
+order | ¿Te acuerdas de nuestro antiguo vecino? | Do you remember our old neighbour?
+order | ¿Te sientes mejor hoy? | Do you feel better today? | «Sentirse» es solo *feel*, sin *yourself*.
+order | ¿Os veis todas las mañanas? | Do you see each other every morning? | El «os» recíproco es *each other*.
+tr | Este paraguas es mío. | This umbrella is mine. ; This umbrella's mine. | *Mine* va solo: ni *the mine* ni *my*.
+tr | Me corté con un cuchillo. | I cut myself with a knife. ; I cut myself on a knife. | Aquí la acción sí vuelve a mí: *myself*.
+tr | No me acuerdo de ellos. | I don't remember them. ; I can't remember them. ; I do not remember them. ; I cannot remember them. | *Remember* no lleva ni *me* ni *of*.
+
+@@ placement
+a2-6 | I'd like ___ this jacket on, please. | trying | *to try | try | for try
+a2-7 | The museum is free, so you ___ pay. | mustn't | haven't to | *don't have to | don't must
+a2-8 | He ___ me that the train was late. | said | *told | spoke | explained
+a2-9 | I can't drink this tea. It's ___ hot. | *too | too much | too many | enough
+a2-10 | She's got ___. | eyes big and blue | bigs blue eyes | eyes blue big | *big blue eyes
+a2-11 | That's my coat and this one is ___. | your | the yours | *yours | you
+
+@@ culture u12 | Te toca pagar la ronda
+En un pub tradicional nadie viene a tu mesa: se pide en la barra y se paga al momento. Si vas con amigos, lo normal es ir por rondas. Uno paga las bebidas de todos (*It's my round*), luego paga otro, y así. Marcharte justo antes de tu turno queda fatal. No se deja propina por una pinta, aunque puedes decirle al camarero *and one for yourself*, que es invitarle a algo.
+
+@@ culture u13 | Cómo funciona el NHS
+El *NHS* es la sanidad pública. Al llegar te registras en un centro de salud (*a GP surgery*), y tu médico de cabecera es tu *GP*. Para algo leve, empieza por la farmacia: el farmacéutico te aconseja sin cita. Si dudas, llama al 111. Para emergencias graves están el 999 y las urgencias del hospital, que se llaman *A&E*. Las recetas, en Inglaterra, suelen pagarse a precio fijo por medicamento.
+
+@@ culture u14 | No está mal, o sea, está genial
+Los británicos dicen menos de lo que piensan. *Not bad* suele ser un elogio sincero. *It's a bit wet* puede describir un diluvio. En cambio, *quite good* a menudo significa «pasable», y *That's an interesting idea* muchas veces esconde un «no me convence nada». Si tu compañero de piso dice que la cocina está *a bit messy*, coge el estropajo. La pista está en el tono y en lo que no se dice.
+
+@@ culture u15 | El domingo se asa
+El *Sunday roast* es la comida del domingo: carne asada, patatas, verduras, un *Yorkshire pudding* (una masa salada al horno) y mucha *gravy*. El *full English* es el desayuno grande, con huevos, beicon, salchichas, alubias y tostadas. El *fish and chips* pide sal y vinagre. En los restaurantes se suele dejar entre un diez y un doce por ciento, pero mira antes la cuenta: si pone *service charge*, la propina ya va incluida.
+
+@@ culture u16 | Un college no es un colegio
+La Universidad de Cambridge se divide en *colleges*, donde los alumnos viven, comen y tienen parte de sus clases. No los confundas con un colegio de niños, que es *school*. Los de primer año son *freshers*, y su primera semana, llena de fiestas, *Freshers' Week*. La tradición local es el *punting*: ir por el río en una barca plana, empujándola con una pértiga larga. Caerse al agua es casi parte del plan.
+
+@@ culture u17 | «You all right?» no es una pregunta
+Tu vecina te dice *You all right?* al cruzarse contigo y no se para. No está preocupada por ti: es un simple «hola». La respuesta es *Yeah, you?* o *Not bad, thanks. You?*, y cada uno sigue su camino. Si te pones a contar tu dolor de espalda, la vas a descolocar. Para alargar la charla, el tiempo nunca falla: *Lovely day, isn't it?* La otra persona siempre tendrá algo que decir.
+
+@@ dialog shop | A2 | In a clothes shop | Imogen | dependienta | formal | bf_isabella
+desc: Estás en Brighton y hace más viento del que esperabas. Entras en una tienda de ropa a por una chaqueta.
+vocab: a jacket = una chaqueta ; half price = a mitad de precio ; a fitting room = un probador ; a size = una talla ; a receipt = un tique ; to fit = quedar bien (de talla)
+phrases: I'm just looking, thanks. = Solo estoy mirando, gracias. ; Can I try it on? = ¿Me la puedo probar? ; Have you got a large? = ¿Tenéis una L? ; I'll take it. = Me la llevo.
+n1: Hello there. Can I help you with anything? || Hola. ¿Puedo ayudarte en algo?
++ Yes, please. I'm looking for a jacket. || Sí, por favor. Estoy buscando una chaqueta. >> n2
++ I'm just looking, thanks. || Solo estoy mirando, gracias. >> n1b
+- Yes, I search a jacket. || Sí, busco una chaqueta. !! «Busco» es *I'm looking for*, en continuo porque lo haces ahora. *Search* se usa para registrar un lugar o buscar en internet.
+n1b: No problem. All our jackets are half price today, by the way. Would you like to see them? || Sin problema. Por cierto, hoy todas las chaquetas están a mitad de precio. ¿Quieres verlas?
++ Oh, yes, please. It's windy out there! || Ah, sí, por favor. ¡Menudo viento hace ahí fuera! >> n2
++ Half price? Yes, I'd love to. || ¿A mitad de precio? Sí, me encantaría. >> n2
+- Yes, I like. || Sí, me gusta. !! A un ofrecimiento con *Would you like…?* se responde *Yes, please* o *Yes, I'd love to*. Además, *like* siempre necesita objeto.
+n2: They're just over here. What size are you? || Están por aquí. ¿Qué talla tienes?
++ I'm a medium. || Tengo una M. >> n3
++ I'm not sure. Sizes are different in Spain. || No estoy seguro. En España las tallas son distintas. >> n3
+- I have the medium size. || Tengo la talla mediana. !! La talla va con *be*: *I'm a medium*. Con *have* parece que ya tienes la prenda en casa.
+n3: Well, this green one is a medium, and it's very popular. What do you think? || Mira, esta verde es una M y se vende mucho. ¿Qué te parece?
++ I love it. Can I try it on? || Me encanta. ¿Me la puedo probar? >> n4
++ It's nice, but could I try the blue one on? || Está bien, pero ¿podría probarme la azul? >> n4
+- It's very nice. Can I prove it? || Es muy bonita. ¿Puedo probarla? !! *Prove* es demostrar algo. Probarse ropa es *try on*: *Can I try it on?*
+n4: Of course. The fitting room is just here. So, how is it? Does it fit? || Claro. El probador está aquí mismo. A ver, ¿qué tal? ¿Te queda bien?
++ Yes, it fits perfectly. I'll take it. || Sí, me queda perfecta. Me la llevo. >> n5
++ It's a bit small. Have you got a large? || Me queda un poco pequeña. ¿Tenéis una L? >> n4b
+- It stays small to me. || Me queda pequeña. !! «Me queda pequeña» es *It's too small for me*. *Stay* es quedarse en un sitio.
+n4b: Yes, here you are. Oh, that one really suits you. || Sí, aquí tienes. Uy, esa te favorece mucho.
++ Thank you. I'll take it. || Gracias. Me la llevo. >> n5
++ And it's really comfortable. How much is it? || Y es comodísima. ¿Cuánto cuesta? >> n5
+- Thanks. I stay with it. || Gracias. Me la quedo. !! «Me la quedo», en una tienda, es *I'll take it*. *Stay with* es alojarse o quedarse con alguien.
+n5: Great. That's thirty-two pounds, please. Are you paying by card? || Estupendo. Son treinta y dos libras. ¿Pagas con tarjeta?
++ Yes, please. Can I have the receipt, too? || Sí. ¿Me das también el tique? >> n6
++ No, I'd like to pay in cash, please. || No, quería pagar en efectivo, por favor. >> n6
+- Yes. Can I to pay with the phone? || Sí. ¿Puedo pagar con el móvil? !! Después de *can* no va *to*: *Can I pay with my phone?*
+n6: No problem. Here's your receipt, and you have twenty-eight days to bring it back. Enjoy your new jacket! || Sin problema. Aquí tienes el tique, y tienes veintiocho días para devolverla. ¡Que disfrutes la chaqueta!
+
+@@ dialog pharmacy | A2 | At the pharmacy | Mr Adeyemi | farmacéutico | formal | bm_george
+desc: Pasas unos días en Hastings y te has levantado malo. Antes de ir al médico, entras en una farmacia a pedir consejo.
+vocab: a headache = un dolor de cabeza ; a sore throat = dolor de garganta ; a cough = tos ; a temperature = fiebre ; a cold = un resfriado ; a tablet = una pastilla
+phrases: I've got a terrible headache. = Me duele muchísimo la cabeza. ; Do I have to see a doctor? = ¿Tengo que ir al médico? ; You should drink a lot of water. = Deberías beber mucha agua. ; Get well soon! = ¡Que te mejores!
+n1: Good morning. How can I help you? || Buenos días. ¿En qué puedo ayudarle?
++ Good morning. I've got a terrible headache. || Buenos días. Me duele muchísimo la cabeza. >> n2
++ Hello. I've got a cough and a sore throat. || Hola. Tengo tos y me duele la garganta. >> n2b
+- Good morning. The head hurts me. || Buenos días. Me duele la cabeza. !! En inglés el cuerpo lleva posesivo: *My head hurts*. Lo más natural es *I've got a headache*.
+n2: Oh dear. Have you got a temperature as well? || Vaya. ¿Tiene fiebre también?
++ No, I don't think so. || No, creo que no. >> n3
++ Yes, a little. It was thirty-eight this morning. || Sí, un poco. Esta mañana tenía treinta y ocho. >> n3
+- Yes, I have thirty-eight of fever. || Sí, tengo treinta y ocho de fiebre. !! Se dice *I've got a temperature* o *My temperature is thirty-eight*.
+n2b: Oh dear. When did it start? || Vaya. ¿Cuándo empezó?
++ Two days ago, on the train. || Hace dos días, en el tren. >> n3
++ Last night. I couldn't sleep. || Anoche. No pude dormir. >> n3
+- It started ago two days. || Empezó hace dos días. !! *Ago* va detrás del tiempo: *two days ago*.
+n3: I see. Any other symptoms? || Ya veo. ¿Algún otro síntoma?
++ Yes, I've got a bit of a cold, too. || Sí, también estoy un poco resfriado. >> n4
++ No, that's all. || No, eso es todo. >> n4
+- Yes, I'm constipated. || Sí, estoy constipado. !! ¡Cuidado! *Constipated* significa «estreñido». «Estoy constipado» es *I've got a cold*.
+n4: All right. Take one of these tablets every six hours, with food. You mustn't take more than four a day. || De acuerdo. Tómese una de estas pastillas cada seis horas, con comida. No puede tomar más de cuatro al día.
++ OK. Do I have to see a doctor? || Vale. ¿Tengo que ir al médico? >> n5
++ I see. Can I drink alcohol with them? || Entiendo. ¿Puedo beber alcohol con ellas? >> n5b
+- OK. Must I to go to the doctor? || Vale. ¿Tengo que ir al médico? !! *Must* nunca lleva *to* detrás. Para preguntar, lo natural es *Do I have to go to the doctor?*
+n5: No, you don't have to. But if you don't feel better in three days, you should call a GP. || No, no hace falta. Pero si en tres días no está mejor, debería llamar a un médico de cabecera.
++ Thank you, I will. How much are the tablets? || Gracias, así lo haré. ¿Cuánto cuestan las pastillas? >> n6
++ That's good to know. How much is that, please? || Es bueno saberlo. ¿Cuánto es, por favor? >> n6
+- Thanks. How much cost the tablets? || Gracias. ¿Cuánto cuestan las pastillas? !! La pregunta necesita *do*: *How much do the tablets cost?* O más fácil: *How much are they?*
+n5b: No, you shouldn't. Drink a lot of water, and get some rest. || No, no debería. Beba mucha agua y descanse.
++ OK, no pub tonight, then! How much are they? || Vale, entonces hoy nada de pub. ¿Cuánto cuestan? >> n6
++ All right, I'll do that. How much is it? || De acuerdo, eso haré. ¿Cuánto es? >> n6
+- OK, I will make rest. How much is it? || Vale, haré reposo. ¿Cuánto es? !! «Hacer reposo» es *rest* o *get some rest*, sin *make*.
+n6: That's three pounds fifty, please. Get well soon! || Son tres libras con cincuenta. ¡Que se mejore!
+
+@@ dialog flatmate | A2 | Whose turn is it? | Callum | compañero de piso | informal | bm_lewis
+desc: Compartes piso en Dover con Callum. La cocina está hecha un desastre y alguien tiene que hablar del tema.
+vocab: a mess = un desorden, un desastre ; the washing-up = los platos por fregar ; the bins = los cubos de basura ; a turn = un turno ; an iron = una plancha ; a job interview = una entrevista de trabajo
+phrases: It's your turn. = Te toca a ti. ; Can I ask you a favour? = ¿Te puedo pedir un favor? ; It depends. = Depende. ; You're a star! = ¡Eres un sol!
+n1: Hey. Listen, the kitchen's a bit of a mess, isn't it? || Ey. Oye, la cocina está un pelín desordenada, ¿no?
++ A bit? It's a disaster! || ¿Un pelín? ¡Es un desastre! >> n2
++ Yes, sorry. I made a curry last night. || Sí, perdona. Anoche hice un curry. >> n2b
+- Yes, sorry. I did a mess last night. || Sí, perdona. Anoche la lie. !! *Mess* va con *make*: *I made a mess*. Es algo que creas, aunque sea un desastre.
+n2: Ha ha, all right, it's pretty bad. So, who's going to do the washing-up? || Ja, ja, vale, está bastante mal. Bueno, ¿quién va a fregar los platos?
++ I can do it. You can take the bins out. || Puedo hacerlo yo. Tú puedes sacar la basura. >> n3
++ It's your turn, I think. I did it yesterday. || Creo que te toca a ti. Yo fregué ayer. >> n3b
+- I can make the washing-up. || Puedo fregar yo los platos. !! Las tareas de casa van con *do*: *do the washing-up*.
+n2b: No worries, it smelt amazing. But who's going to do the washing-up? || Tranquilo, olía de maravilla. Pero ¿quién va a fregar los platos?
++ Me, of course. I'll do it now. || Yo, claro. Lo hago ahora mismo. >> n3
++ Let's do it together. It's faster. || Vamos a hacerlo juntos. Es más rápido. >> n3
+- I'll do it, I promise you it. || Lo haré, te lo prometo. !! En inglés basta con *I promise*. El «te lo» no se traduce.
+n3: Deal. And what about the bathroom? It's a bit scary in there. || Trato hecho. ¿Y el baño? Da un poco de miedo.
++ Let's make a list of all the jobs. || Vamos a hacer una lista de todas las tareas. >> n4
++ I can clean it on Saturday. || Puedo limpiarlo el sábado. >> n4
+- We should do a list with the jobs. || Deberíamos hacer una lista con las tareas. !! Una lista se crea: *make a list*.
+n3b: Did you? Oh yeah, you're right. I'll do it, then. And what about the bathroom? || ¿Ah, sí? Es verdad, tienes razón. Pues friego yo. ¿Y el baño?
++ I'll do the bathroom, no problem. || El baño lo hago yo, sin problema. >> n4
++ Why don't we make a list for the fridge? || ¿Por qué no hacemos una lista para la nevera? >> n4
+- You said me that it was your turn. || Me dijiste que te tocaba a ti. !! Con la persona detrás se usa *tell*: *You told me that it was your turn*.
+n4: Great, that sounds fair. Hey, can I ask you a favour? || Genial, me parece justo. Oye, ¿te puedo pedir un favor?
++ Sure, what is it? || Claro, ¿qué es? >> n5
++ It depends. What do you need? || Depende. ¿Qué necesitas? >> n5
+- Yes, say me. || Sí, dime. !! *Say* no admite la persona detrás. Aquí lo natural es *Sure, go on* o *What is it?*
+n5: Can I borrow your iron? I've got a job interview tomorrow, and my shirt looks like a map. || ¿Me dejas la plancha? Mañana tengo una entrevista de trabajo y mi camisa parece un mapa.
++ Of course. I'll bring it to your room. || Claro. Te la llevo a tu cuarto. >> n6
++ Yes, but give it back this time! || Sí, ¡pero esta vez devuélvemela! >> n6
+- Of course, I borrow it to you. || Claro, te la dejo. !! El que presta hace *lend*: *I'll lend it to you*. *Borrow* es lo que hace Callum.
+n6: You're a star! Right, I'll put some music on, and let's get this kitchen clean. || ¡Eres un sol! Venga, pongo música y dejamos la cocina limpia.
+
+@@ dialog restaurant | A2 | A table for two | Beatrice | camarera | formal | bf_emma
+desc: Es sábado por la noche en Canterbury. Entras con una amiga en un restaurante pequeño cerca de la catedral.
+vocab: a booking = una reserva ; tap water = agua del grifo ; roast lamb = cordero asado ; gravy = salsa de carne ; a pudding = un postre ; the bill = la cuenta
+phrases: Have you got a table for two? = ¿Tienen mesa para dos? ; I'll have the lamb. = Para mí, el cordero. ; Could we have the bill, please? = ¿Nos trae la cuenta, por favor? ; I'm full. = Estoy lleno.
+n1: Good evening. Do you have a booking? || Buenas noches. ¿Tienen reserva?
++ Yes, for two people. The name is {name}. || Sí, para dos personas. A nombre de {name}. >> n2
++ No, sorry. Have you got a table for two? || No, lo siento. ¿Tienen mesa para dos? >> n2
+- Yes, I have a reserve for two. || Sí, tengo una reserva para dos. !! *Reserve* aquí no vale. Una reserva es *a booking* o *a reservation*.
+n2: Certainly. Come this way, please. Here's a nice table by the window. Would you like something to drink? || Por supuesto. Por aquí, por favor. Aquí tienen una buena mesa junto a la ventana. ¿Quieren algo de beber?
++ Just some tap water, please. || Solo agua del grifo, por favor. >> n3
++ Could we have a bottle of red wine, please? || ¿Nos pone una botella de vino tinto, por favor? >> n3
+- Yes, put us two beers. || Sí, ponnos dos cervezas. !! *Put* no sirve para pedir. Di *Could we have two beers, please?* o *Two beers, please*.
+n3: Of course. And are you ready to order, or do you need a few minutes? || Por supuesto. ¿Ya saben lo que van a pedir o necesitan unos minutos?
++ I'm ready. I'd like the roast lamb, please. || Ya lo sé. Quería el cordero asado, por favor. >> n4
++ Could we have a few more minutes, please? || ¿Nos deja unos minutos más, por favor? >> n3b
+- I'm ready. I'd like eat the roast lamb. || Ya lo sé. Me gustaría comer el cordero asado. !! *Would like* necesita *to* antes de un verbo: *I'd like to eat*. Al pedir sobra el verbo: *I'd like the lamb, please*.
+n3b: Take your time. The soup today is leek and potato, and the roast lamb is very good. || Tómense su tiempo. La sopa de hoy es de puerro y patata, y el cordero asado está muy bueno.
++ Thanks. I'll have the lamb, then. || Gracias. Entonces, para mí el cordero. >> n4
++ Sounds lovely. The lamb for me, please. || Suena muy bien. Para mí el cordero, por favor. >> n4
+- Thanks. I'm agree with the lamb. || Gracias. De acuerdo con el cordero. !! *Agree* es un verbo: *I agree*, sin *am*. Y para pedir se dice *I'll have the lamb*.
+n4: Excellent choice. Here you are, roast lamb with potatoes and gravy. Is everything all right? || Excelente elección. Aquí tiene, cordero asado con patatas y salsa. ¿Está todo bien?
++ Yes, it's delicious, thank you. || Sí, está delicioso, gracias. >> n5
++ I'm sorry, but the meat isn't hot enough. || Perdone, pero la carne no está lo bastante caliente. >> n4b
+- Sorry, there's too many salt in the gravy. || Perdone, la salsa tiene demasiada sal. !! La sal no se cuenta: *too much salt*. *Too many* va con plurales.
+n4b: Oh, I'm so sorry about that. I'll bring you another one straight away. || Vaya, lo siento mucho. Le traigo otro enseguida.
++ Thank you very much. That's very kind. || Muchas gracias. Es muy amable. >> n5
++ No problem. We aren't in a hurry. || No se preocupe. No tenemos prisa. >> n5
+- No problem. We don't have hurry. || No se preocupe. No tenemos prisa. !! «Tener prisa» es *be in a hurry*: *We aren't in a hurry*.
+n5: Lovely. And would you like to see the pudding menu later? || Estupendo. ¿Querrán ver luego la carta de postres?
++ No, thanks. I'm full. Could we have the bill, please? || No, gracias. Estoy lleno. ¿Nos trae la cuenta, por favor? >> n6
++ No, thank you, just the bill. We've got theatre tickets. || No, gracias, solo la cuenta. Tenemos entradas para el teatro. >> n6
+- No, thanks. The count, please. || No, gracias. La cuenta, por favor. !! En un restaurante, la cuenta es *the bill*. *Count* es contar.
+n6: Of course, I'll be right back with it. Thank you for coming, and enjoy your evening. || Claro, enseguida se la traigo. Gracias por venir y que disfruten de la noche.
+
+@@ dialog bike | A2 | A second-hand bike | Giles | vendedor particular | informal | bm_george
+desc: En Cambridge todo el mundo va en bici y tú quieres una. Has visto un anuncio en internet y vas a casa de Giles a verla.
+vocab: an advert = un anuncio ; rusty = oxidado ; the brakes = los frenos ; a saddle = un sillín ; a basket = una cesta ; a lock = un candado
+phrases: Is it still for sale? = ¿Sigue en venta? ; It goes like a dream. = Va como la seda. ; Can I have a go? = ¿Puedo probarla? ; It's a deal. = Trato hecho.
+n1: Hi there. Are you here about the bike? || Hola. ¿Vienes por lo de la bici?
++ Yes, I saw your advert online. Is it still for sale? || Sí, vi tu anuncio en internet. ¿Sigue en venta? >> n2
++ Yes, hello. I'm {name}. We spoke on the phone. || Sí, hola. Soy {name}. Hablamos por teléfono. >> n2
+- Yes, I saw your announcement online. || Sí, vi tu anuncio en internet. !! El anuncio de algo en venta es *an advert*. *Announcement* es un aviso, como los de la estación.
+n2: Great. Well, here it is. It was my grandmother's. Lovely old thing, isn't it? || Genial. Pues aquí está. Era de mi abuela. Es una preciosidad de las de antes, ¿verdad?
++ It's beautiful. How old is it? || Es preciosa. ¿Cuántos años tiene? >> n3
++ It's nice, but it's a bit rusty. || Es bonita, pero está un poco oxidada. >> n3b
+- Yes, it's a bike very beautiful. || Sí, es una bici muy bonita. !! El adjetivo va delante del nombre: *a very beautiful bike*.
+n3: About forty years old, I think. But it goes like a dream. || Unos cuarenta años, creo. Pero va como la seda.
++ I like the colour very much. Can I have a go? || Me gusta mucho el color. ¿Puedo probarla? >> n4
++ Forty? It looks great. Can I try it? || ¿Cuarenta? Está genial. ¿La puedo probar? >> n4
+- I like very much the colour. Can I try it? || Me gusta mucho el color. ¿La puedo probar? !! *Very much* no puede separar el verbo del objeto: *I like the colour very much*.
+n3b: Just a little. But the brakes are new, and it goes like a dream. || Solo un poquito. Pero los frenos son nuevos y va como la seda.
++ New brakes? That's good. Can I try it? || ¿Frenos nuevos? Qué bien. ¿La puedo probar? >> n4
++ OK, let's see. Can I have a go? || Vale, a ver. ¿Puedo dar una vuelta? >> n4
+- Good. And the wheels, are they news? || Bien. Y las ruedas, ¿son nuevas? !! Los adjetivos no tienen plural: *Are the wheels new?* *News* son las noticias.
+n4: Sure, off you go. Mind the tourists! So, what do you think? || Claro, adelante. ¡Cuidado con los turistas! Bueno, ¿qué te parece?
++ I love it. It's really light and comfortable. || Me encanta. Es muy ligera y cómoda. >> n5
++ It's great, but the saddle is too high for me. || Está genial, pero el sillín me queda demasiado alto. >> n4b
+- I love! It's perfect. || ¡Me encanta! Es perfecta. !! *Love* y *like* necesitan objeto: *I love it!*
+n4b: That's easy, we can move it down. There. Is that better? || Eso es fácil, lo bajamos. Ya está. ¿Mejor así?
++ Much better, thanks. How much is the bike? || Mucho mejor, gracias. ¿Cuánto cuesta la bici? >> n5
++ Yes, it's perfect now, thanks. || Sí, ahora está perfecto, gracias. >> n5
+- Yes, it's more better now. || Sí, ahora está mejor. !! *Better* ya es comparativo. Si quieres reforzarlo, *much better*.
+n5: Good. I'm asking for eighty pounds, and you get the basket, too. || Bien. Pido ochenta libras y te llevas también la cesta.
++ Would you take seventy? || ¿Me la dejarías en setenta? >> n6
++ That sounds fair. I'll take it. || Me parece justo. Me la llevo. >> n6
+- Can you make me a reduction? || ¿Me haces una rebaja? !! Suena a calco. Para regatear se dice *Would you take seventy?* o *Can you do it for seventy?*
+n6: Fine by me. It's a deal! And buy a good strong lock. This is Cambridge. || Por mí, bien. ¡Trato hecho! Y cómprate un candado bueno. Esto es Cambridge.
+
+@@ dialog neighbour | A2 | The cat next door | Maureen | vecina | informal | bf_isabella
+desc: Acabas de mudarte a Norwich. Sales de casa y te cruzas con tu vecina Maureen, que lleva un gato en brazos.
+vocab: a neighbour = un vecino, una vecina ; next door = en la casa de al lado ; upstairs = arriba, en el piso de arriba ; ham = jamón cocido ; to knock = llamar a la puerta ; to come round = pasarse por casa
+phrases: You all right? = ¿Qué tal? (saludo) ; Can't complain. = No me puedo quejar. ; Mine is the red one. = El mío es el rojo. ; That's really kind of you. = Es muy amable por tu parte.
+n1: Morning! You all right? || ¡Buenas! ¿Qué tal?
++ Yeah, not bad, thanks. You? || Bien, gracias. ¿Y tú? >> n2
++ Good morning! I'm fine, thanks. And you? || ¡Buenos días! Bien, gracias. ¿Y tú? >> n2
+- Yes. Why, is something wrong? || Sí. ¿Por qué, pasa algo? !! *You all right?* es solo un saludo, no una señal de preocupación. Responde *Yeah, not bad. You?*
+n2: Can't complain. You're new here, aren't you? Is yours the flat with the blue door? || No me puedo quejar. Eres nuevo por aquí, ¿no? ¿El tuyo es el piso de la puerta azul?
++ Yes, that one's mine. I'm {name}. || Sí, ese es el mío. Soy {name}. >> n3
++ No, mine is upstairs, with the red door. || No, el mío está arriba, el de la puerta roja. >> n3
+- Yes, that flat is the mine. || Sí, ese piso es el mío. !! *Mine* no lleva artículo: *that flat is mine*.
+n3: Well, lovely to meet you. I'm Maureen, from number nine. Now, is this cat yours? He was in my kitchen again. || Pues encantada. Soy Maureen, la del número nueve. A ver, ¿este gato es tuyo? Estaba otra vez en mi cocina.
++ Oh no, I'm so sorry! Yes, he's mine. || ¡Ay, no, cuánto lo siento! Sí, es mío. >> n4
++ No, he isn't mine. I don't know him. || No, no es mío. No lo conozco. >> n4b
+- Oh, sorry! Yes, he's my. || ¡Uy, perdón! Sí, es mío. !! *My* siempre necesita un nombre detrás: *my cat*. Solo, se dice *mine*.
+n4: Don't worry, he's lovely. He ate all my ham, though. What's his name? || No te preocupes, es un encanto. Eso sí, se me comió todo el jamón. ¿Cómo se llama?
++ He's called Pepe. He thinks he's the boss. || Se llama Pepe. Se cree el jefe. >> n5
++ Oh dear! His name's Pepe. I'll buy you some more ham. || ¡Madre mía! Se llama Pepe. Te compro más jamón. >> n5
+- He calls himself Pepe. || Se llama Pepe. !! Con *himself* parece que el gato eligió su propio nombre. Di *He's called Pepe*.
+n4b: Really? So he has breakfast here, and nobody knows where he has dinner. || ¿De verdad? O sea, que desayuna aquí y nadie sabe dónde cena.
++ Maybe he's everybody's cat! || ¡A lo mejor es el gato de todos! >> n5
++ He's cleverer than us. || Es más listo que nosotros. >> n5
+- He knows to live well. || Sabe vivir bien. !! «Saber hacer algo» es *know how to*: *He knows how to live well*.
+n5: Ha ha! Listen, you must come round for a cup of tea. Are you free on Sunday? || ¡Ja, ja! Oye, tienes que pasarte a tomar un té. ¿Estás libre el domingo?
++ Yes, I'd love to. What time? || Sí, me encantaría. ¿A qué hora? >> n6
++ Sunday is perfect. Can I bring anything? || El domingo me viene perfecto. ¿Llevo algo? >> n6
+- Yes. We see us on Sunday! || Sí. ¡Nos vemos el domingo! !! «Nos vemos» como despedida es *See you on Sunday!* *Us* no funciona como nuestro «nos».
+n6: Just come at four and bring yourself. And if you need anything before then, just knock. || Vente a las cuatro y con eso basta. Y si necesitas algo antes, llama a mi puerta.
++ Thanks, Maureen. That's really kind of you. || Gracias, Maureen. Es muy amable por tu parte. >> n7
++ Thank you! See you on Sunday, then. || ¡Gracias! Entonces nos vemos el domingo. >> n7
+- Thank you. I will remember me. || Gracias. Me acordaré. !! *Remember* no es reflexivo: *I'll remember*, sin *me*.
+n7: Not at all. Right, I must dash. Bye, love! || De nada. Bueno, me voy corriendo. ¡Adiós, cielo!
+
+@@ dialog bank | A2 | Opening a bank account | Mrs Banerjee | empleada del banco | formal | bf_emma
+desc: Llevas poco tiempo viviendo en Inglaterra y necesitas una cuenta. Tienes cita en una sucursal con la señora Banerjee.
+vocab: an account = una cuenta ; proof of address = un justificante de domicilio ; a tenancy agreement = un contrato de alquiler ; an electricity bill = una factura de la luz ; a debit card = una tarjeta de débito ; to sign = firmar
+phrases: I'd like to open an account. = Me gustaría abrir una cuenta. ; What does that mean? = ¿Qué significa eso? ; Do I have to pay anything? = ¿Tengo que pagar algo? ; Can I borrow your pen? = ¿Me deja el boli?
+n1: Good afternoon. Please take a seat. What can I do for you today? || Buenas tardes. Siéntese, por favor. ¿En qué puedo ayudarle?
++ Hello. I'd like to open an account, please. || Hola. Me gustaría abrir una cuenta, por favor. >> n2
++ Hello. I'm new in the UK, and I need a bank account. || Hola. Acabo de llegar al Reino Unido y necesito una cuenta bancaria. >> n2
+- Hello. I'd like to do an account, please. || Hola. Me gustaría hacerme una cuenta, por favor. !! Las cuentas se abren: *open an account*. Ni *do* ni *make*.
+n2: Of course. Are you working or studying here? || Por supuesto. ¿Trabaja o estudia aquí?
++ I'm working. I started my job last week. || Trabajo. Empecé la semana pasada. >> n3
++ I'm a student at the university. || Soy estudiante en la universidad. >> n3b
+- I'm student at the university. || Soy estudiante en la universidad. !! Con profesiones y ocupaciones hace falta *a*: *I'm a student*.
+n3: Congratulations! Our basic account is right for you, then. I need your passport and proof of address. || ¡Enhorabuena! Entonces le va bien nuestra cuenta básica. Necesito su pasaporte y un justificante de domicilio.
++ Here you are. Is my tenancy agreement OK? || Aquí tiene. ¿Le vale mi contrato de alquiler? >> n4
++ Sorry, what does proof of address mean? || Perdone, ¿qué significa «proof of address»? >> n3c
+- Here you have the passport. || Aquí tiene el pasaporte. !! Al entregar algo se dice *Here you are* o *Here's my passport*, no *Here you have*.
+n3b: Lovely. Then our student account is best for you. I need your passport and proof of address. || Muy bien. Entonces le conviene nuestra cuenta para estudiantes. Necesito su pasaporte y un justificante de domicilio.
++ Here you are. And is this letter from the university OK? || Aquí tiene. ¿Y le vale esta carta de la universidad? >> n4
++ Sorry, what does proof of address mean? || Perdone, ¿qué significa «proof of address»? >> n3c
+- Sorry, what means proof of address? || Perdone, ¿qué significa «proof of address»? !! La pregunta necesita *does*, y *mean* va al final: *What does proof of address mean?*
+n3c: It's an official letter or document with your name and address on it. || Es una carta o documento oficial con su nombre y su dirección.
++ I see. Can I use my tenancy agreement? || Entiendo. ¿Puedo usar mi contrato de alquiler? >> n4
++ Oh, I've got an electricity bill on my phone. Is that OK? || Ah, tengo una factura de la luz en el móvil. ¿Vale? >> n4
+- Ah, with my direction. Is this bill OK? || Ah, con mi dirección. ¿Vale esta factura? !! La dirección donde vives es *address*. *Direction* es hacia dónde vas.
+n4: Yes, that's fine, thank you. Would you like a debit card with the account? || Sí, está bien, gracias. ¿Quiere una tarjeta de débito con la cuenta?
++ Yes, please. Do I have to pay anything? || Sí, por favor. ¿Tengo que pagar algo? >> n5
++ Yes, please. How much does it cost? || Sí, por favor. ¿Cuánto cuesta? >> n5
+- Yes, please. How much I have to pay? || Sí, por favor. ¿Cuánto tengo que pagar? !! En la pregunta falta *do*: *How much do I have to pay?*
+n5: Nothing at all. It will arrive in about five days. Could you sign here, please? || Nada en absoluto. Le llegará en unos cinco días. ¿Puede firmar aquí, por favor?
++ Sure. Can I borrow your pen? || Claro. ¿Me deja el boli? >> n6
++ Of course. Could you lend me a pen? || Por supuesto. ¿Me presta un boli? >> n6
+- Sure. Can you borrow me a pen? || Claro. ¿Me presta un boli? !! *Borrow* es coger prestado. Pide *Can I borrow a pen?* o *Can you lend me a pen?*
+n6: Here you are. Just there, next to the date. Lovely, that's everything. Welcome to the bank! || Aquí tiene. Justo ahí, al lado de la fecha. Muy bien, ya está todo. ¡Bienvenido al banco!
+
+@@ story st-a2-7 | A2 | The Yellow Raincoat | El chubasquero amarillo | bf_isabella
+Judith loved the second-hand shops in Brighton, and she went there every Saturday. || A Judith le encantaban las tiendas de segunda mano de Brighton, e iba todos los sábados.
+One wet morning, she saw a yellow raincoat in a shop window. || Una mañana de lluvia vio un chubasquero amarillo en un escaparate.
+She tried it on, and it fitted her perfectly. || Se lo probó y le quedaba perfecto.
+"It really suits you," said the shop assistant. "It's only twelve pounds." || «Te favorece mucho», dijo la dependienta. «Solo cuesta doce libras».
+What a bargain! Judith paid, put the raincoat on and walked home along the beach. || ¡Menuda ganga! Judith pagó, se puso el chubasquero y volvió a casa por la playa.
+On the way, she put her hand in the pocket and found a small piece of paper. || Por el camino metió la mano en el bolsillo y encontró un papelito.
+It was a shopping list: eggs, candles, a card for Aunt Rose. || Era una lista de la compra: huevos, velas, una tarjeta para la tía Rose.
+"How funny," she thought. "I've got an Aunt Rose, too." || «Qué gracia», pensó. «Yo también tengo una tía Rose».
+Then she looked at the paper again. It was her own writing. || Entonces volvió a mirar el papel. Era su propia letra.
+At home, her husband was making a cup of tea. || En casa, su marido estaba preparando un té.
+"Martin, did you take any of my clothes to the charity shop?" she asked. || «Martin, ¿llevaste ropa mía a la tienda solidaria?», preguntó ella.
+"Only one old yellow raincoat," he said. "You never wear it." || «Solo un chubasquero amarillo viejo», dijo él. «Nunca te lo pones».
+Then he turned round, saw her and went very red. || Entonces se dio la vuelta, la vio y se puso coloradísimo.
+"I like it more now," said Judith. "And you owe me twelve pounds." || «Ahora me gusta más», dijo Judith. «Y me debes doce libras».
+gl: raincoat = chubasquero, impermeable ; shop window = escaparate ; tried it on = se lo probó ; suits you = te favorece ; a bargain = una ganga ; pocket = bolsillo ; candles = velas ; writing = letra (de una persona) ; charity shop = tienda de segunda mano benéfica ; owe = deber (dinero)
+q: What did Judith find in the pocket? | Twelve pounds | *A shopping list | A card for her aunt
+q: How did she know the list was hers? | *She recognised her writing | Her name was on it | Martin told her
+q: Who took the raincoat to the shop? | Aunt Rose | The shop assistant | *Martin
+
+@@ story st-a2-8 | A2 | The Wrong Waiting Room | La sala de espera equivocada | bm_lewis
+Graham moved to Hastings in March, and in April he caught a terrible cold. || Graham se mudó a Hastings en marzo, y en abril pilló un resfriado horrible.
+His throat hurt, and he couldn't stop coughing. || Le dolía la garganta y no podía parar de toser.
+"You should go to the surgery on the corner," said a man in the street. || «Deberías ir a la consulta de la esquina», le dijo un hombre en la calle.
+Graham went in and sat down in the waiting room. || Graham entró y se sentó en la sala de espera.
+There was an old lady with a cat, and a boy with a rabbit in a box. || Había una anciana con un gato y un niño con un conejo en una caja.
+"People here really love their pets," he thought. || «Aquí la gente adora a sus mascotas», pensó.
+The receptionist looked at him over her glasses. "Name?" || La recepcionista lo miró por encima de las gafas. «¿Nombre?»
+"Graham." || «Graham».
+"And how old is Graham?" || «¿Y cuántos años tiene Graham?»
+"Forty-six," he said. The receptionist stopped writing. || «Cuarenta y seis», dijo él. La recepcionista dejó de escribir.
+"Forty-six? Goodness! Is he a parrot?" || «¿Cuarenta y seis? ¡Madre mía! ¿Es un loro?»
+Graham looked at the big poster behind her. It said: does your dog have bad breath? || Graham miró el cartel grande que había detrás de ella. Decía: ¿le huele el aliento a tu perro?
+He was at the vet's. || Estaba en el veterinario.
+The vet laughed a lot, but she was very kind. She gave him a cup of tea and the address of a real doctor. || La veterinaria se rio mucho, pero fue muy amable. Le dio una taza de té y la dirección de un médico de verdad.
+"Drink a lot of water, and stay in bed," she said. "And you don't have to wear a collar." || «Bebe mucha agua y quédate en la cama», le dijo. «Y no hace falta que lleves collar».
+gl: caught a terrible cold = pilló un resfriado horrible ; coughing = toser ; surgery = consulta (médica o veterinaria) ; waiting room = sala de espera ; rabbit = conejo ; pets = mascotas ; parrot = loro ; breath = aliento ; collar = collar (de animal)
+q: Why did Graham go into the surgery? | His pet was ill | *He had a cold | He wanted a job
+q: Why did the receptionist talk about a parrot? | She had one at home | Graham's parrot was noisy | *She thought Graham was an animal
+q: What did the vet give him? | *Tea and an address | Some tablets | A collar
+
+@@ story st-a2-9 | A2 | Who Does the Washing-up? | ¿Quién friega los platos? | bf_emma
+Four friends shared a small house in Dover, near the castle. || Cuatro amigos compartían una casa pequeña en Dover, cerca del castillo.
+They were happy there, but nobody liked doing the washing-up. || Estaban a gusto allí, pero a nadie le gustaba fregar los platos.
+One night they had a big dinner and left all the dirty plates in the kitchen. || Una noche cenaron a lo grande y dejaron todos los platos sucios en la cocina.
+In the morning, everything was clean. Even the oven was shining. || Por la mañana, todo estaba limpio. Hasta el horno brillaba.
+"Thank you, Priya!" said Dev. "It wasn't me," said Priya. || «¡Gracias, Priya!», dijo Dev. «No fui yo», dijo Priya.
+It wasn't Lucas, and it wasn't Fiona. || No fue Lucas, y tampoco fue Fiona.
+The next night, the same thing happened. And the next. || La noche siguiente pasó lo mismo. Y la siguiente.
+"Maybe it's a ghost," said Dev. "A very tidy ghost." || «A lo mejor es un fantasma», dijo Dev. «Un fantasma muy ordenado».
+On Friday, Priya and Fiona decided to hide behind the sofa and wait. || El viernes, Priya y Fiona decidieron esconderse detrás del sofá y esperar.
+At three o'clock in the morning, they heard slow steps on the stairs. || A las tres de la mañana oyeron unos pasos lentos en la escalera.
+It was Dev, in his pyjamas. His eyes were closed. || Era Dev, en pijama. Tenía los ojos cerrados.
+He washed every plate, dried the glasses, and went back to bed. He was asleep! || Fregó todos los platos, secó los vasos y volvió a la cama. ¡Estaba dormido!
+At breakfast, Dev looked tired. "Did you see the ghost?" he asked. || En el desayuno, Dev tenía cara de cansado. «¿Visteis al fantasma?», preguntó.
+Priya looked at Fiona, and Fiona looked at her toast. || Priya miró a Fiona, y Fiona miró su tostada.
+"Yes," said Priya. "He's lovely. Tonight we're going to leave him the ironing." || «Sí», dijo Priya. «Es un encanto. Esta noche le vamos a dejar la ropa por planchar».
+gl: shared = compartían ; plates = platos ; oven = horno ; shining = brillando ; ghost = fantasma ; tidy = ordenado ; hide = esconderse ; steps = pasos ; stairs = escalera ; ironing = la ropa por planchar
+q: Where did Priya and Fiona hide? | On the stairs | *Behind the sofa | In the kitchen
+q: Who did the washing-up at night? | A ghost | Lucas | *Dev
+q: What did Priya and Fiona do in the end? | *They kept the secret | They told Dev the truth | They bought a new oven
+
+@@ story st-a2-10 | A2 | Table Seven | La mesa siete | bm_george
+Everyone at the little restaurant in Canterbury was nervous. || En el pequeño restaurante de Canterbury todo el mundo estaba nervioso.
+A famous food critic was coming that evening, but nobody knew his face. || Esa noche venía un crítico gastronómico famoso, pero nadie conocía su cara.
+"He always comes alone," said Olivia, the manager, "and he always carries a notebook." || «Siempre viene solo», dijo Olivia, la encargada, «y siempre lleva una libreta».
+At seven o'clock, a man came in with a notebook and a big black bag. || A las siete entró un hombre con una libreta y una gran bolsa negra.
+"Good evening, sir!" said Olivia, before he could speak. "Your table is ready." || «¡Buenas noches, señor!», dijo Olivia antes de que él pudiera hablar. «Su mesa está lista».
+The man looked surprised, but he sat down at table seven. || El hombre puso cara de sorpresa, pero se sentó en la mesa siete.
+First they brought him soup, and then fish with a lemon sauce. || Primero le trajeron sopa y luego pescado con salsa de limón.
+"It's very good," he said, "but you really don't have to do this." || «Está muy bueno», dijo él, «pero no hace falta que hagan esto, de verdad».
+"What a polite man!" thought Olivia, and she brought him two puddings. || «¡Qué hombre más educado!», pensó Olivia, y le trajo dos postres.
+Nobody noticed the quiet woman at the next table. She ate a cold sandwich and wrote in her diary. || Nadie se fijó en la mujer callada de la mesa de al lado. Se comió un sándwich frío y escribió en su agenda.
+At nine o'clock the man closed his notebook and stood up. || A las nueve, el hombre cerró la libreta y se levantó.
+"Thank you, that was wonderful," he said. "Now, can I see the broken sink?" || «Gracias, ha sido maravilloso», dijo. «Y ahora, ¿puedo ver el fregadero roto?»
+He was the plumber. || Era el fontanero.
+On Sunday, Olivia opened the newspaper and read: "Bad sandwich, but they are very kind to plumbers." || El domingo, Olivia abrió el periódico y leyó: «Mal sándwich, pero son muy amables con los fontaneros».
+gl: food critic = crítico gastronómico ; manager = encargada ; notebook = libreta ; sauce = salsa ; polite = educado ; noticed = se fijó en ; diary = agenda, diario ; sink = fregadero ; plumber = fontanero
+q: Why did Olivia give the man a table? | He had a booking | *She thought he was the critic | He was very hungry
+q: What was the man's job? | He was a cook | He was a writer | *He was a plumber
+q: Who was the real critic? | *The woman with the sandwich | Olivia | The man with the black bag
+q: What was the problem in the restaurant? | The soup was cold | *The sink was broken | There weren't enough tables
+
+@@ story st-a2-11 | A2 | The Ugliest Bike in Cambridge | La bici más fea de Cambridge | bf_isabella
+Ines was a student in Cambridge, and she had the ugliest bike in the city. || Ines estudiaba en Cambridge y tenía la bici más fea de la ciudad.
+It was a heavy old pink bike with an orange basket and a broken bell. || Era una bici vieja, pesada y rosa, con una cesta naranja y un timbre roto.
+She never used a lock. "Nobody wants to steal it," she said, and she was right. || Nunca usaba candado. «Nadie quiere robarla», decía, y tenía razón.
+One day she got some money for her birthday and bought a beautiful new bike. || Un día le dieron dinero por su cumpleaños y se compró una bici nueva preciosa.
+She put the pink one in front of her college with a big sign: free bike. || Dejó la rosa delante de su college con un cartel grande: bici gratis.
+In the evening it was still there. Nobody wanted it. || Por la tarde seguía allí. Nadie la quería.
+The next morning there were two bikes next to the sign. || A la mañana siguiente había dos bicis junto al cartel.
+The second one was brown and rusty, and it only had one pedal. || La segunda era marrón, estaba oxidada y solo tenía un pedal.
+On Wednesday there were five bikes, an old lamp and a chair. || El miércoles había cinco bicis, una lámpara vieja y una silla.
+The college porter was not happy. "Is this yours?" he asked. || El conserje del college no estaba contento. «¿Esto es tuyo?», preguntó.
+"Only the pink one is mine," said Ines. || «Solo la rosa es mía», dijo Ines.
+So she changed the sign. Now it said: ugly bikes, ten pounds each. || Así que cambió el cartel. Ahora decía: bicis feas, diez libras cada una.
+In two hours, the tourists bought them all. || En dos horas, los turistas las compraron todas.
+Ines went to get her new bike and tell her friends, but the bike wasn't there. || Ines fue a por su bici nueva para contárselo a sus amigos, pero la bici no estaba.
+It was beautiful, and of course, it wasn't locked. || Era preciosa y, claro, no tenía el candado puesto.
+gl: ugliest = la más fea ; basket = cesta ; bell = timbre ; lock = candado, cerrar con candado ; steal = robar ; sign = cartel ; rusty = oxidada ; porter = conserje ; each = cada una
+q: Why didn't Ines lock her pink bike? | She lost the lock | *Nobody wanted to steal it | The porter watched it
+q: What happened after she put up the first sign? | Somebody took the pink bike | The tourists laughed | *People left more old things there
+q: What happened to her new bike in the end? | *Somebody stole it | She sold it for ten pounds | The bell broke
+
+@@ story st-a2-12 | A2 | Notes Under the Door | Notas bajo la puerta | bm_george
+Leonard lived alone in a flat in Norwich, and every evening he played the cello. || Leonard vivía solo en un piso de Norwich, y todas las tardes tocaba el violonchelo.
+He wasn't very good, but he enjoyed it. || No era muy bueno, pero disfrutaba.
+One Monday he found a note under his door. || Un lunes encontró una nota debajo de la puerta.
+It said: "I can hear you every night. Flat six." || Decía: «Te oigo todas las noches. Piso seis».
+Leonard felt terribly embarrassed, and he put the cello in the wardrobe. || Leonard se murió de vergüenza y metió el violonchelo en el armario.
+On Tuesday he watched television. On Wednesday he did a jigsaw puzzle. || El martes vio la tele. El miércoles hizo un puzle.
+He was bored, and the flat felt too quiet. || Se aburría, y el piso le parecía demasiado silencioso.
+On Thursday there was another note: "Are you ill?" || El jueves había otra nota: «¿Estás enfermo?»
+Leonard didn't understand. He went upstairs and knocked on the door of flat six. || Leonard no entendía nada. Subió y llamó a la puerta del piso seis.
+A woman with grey hair opened it. She was holding a violin. || Abrió una mujer de pelo gris. Tenía un violín en la mano.
+"I'm sorry about the noise," said Leonard. "Noise?" she said. "I play with you every evening!" || «Siento lo del ruido», dijo Leonard. «¿Ruido?», dijo ella. «¡Si toco contigo todas las tardes!»
+"But I never hear you," he said. "Of course not," she laughed. "You play very loudly." || «Pero yo nunca te oigo», dijo él. «Claro que no», se rio ella. «Tocas altísimo».
+Now they play together on Fridays, in the same room. || Ahora tocan juntos los viernes, en la misma habitación.
+Yesterday they found a new note from flat two: "Please, please learn another song." || Ayer encontraron una nota nueva del piso dos: «Por favor, por favor, aprended otra canción».
+gl: note = nota ; embarrassed = avergonzado ; wardrobe = armario ; jigsaw puzzle = puzle ; quiet = silencioso ; upstairs = arriba, al piso de arriba ; knocked = llamó a la puerta ; holding = sujetando ; loudly = alto, fuerte
+q: Why did Leonard stop playing? | He was ill | His cello broke | *He thought his neighbour was angry
+q: What did the woman in flat six do every evening? | *She played the violin | She wrote letters | She watched television
+q: What does the neighbour in flat two want? | A violin lesson | *Different music | A ticket for the concert
+
+@@ podcast food | A2 | What do you eat? | Qué come la gente | Pódcast | Nadia/bf_isabella, Hugh/bm_george
+scene: Nadia y Hugh presentan un pódcast sobre la vida diaria. Hoy comparan lo que comen, y Hugh no sale muy bien parado.
+0: Hello and welcome! Today we're talking about food. Hugh, what did you have for breakfast? || ¡Hola y bienvenidos! Hoy hablamos de comida. Hugh, ¿qué has desayunado?
+1: Er, toast. And then, well, some more toast. || Eh, tostadas. Y luego, bueno, más tostadas.
+0: That's not much of a breakfast! || ¡Vaya desayuno más triste!
+1: I know, but I'm always in a hurry in the morning. What about you? || Ya, pero por la mañana siempre voy con prisa. ¿Y tú?
+0: I had yoghurt with fruit, and a few nuts. || Yo he tomado yogur con fruta y unos frutos secos.
+1: Of course you did. And lunch? Please tell me you eat a sandwich at your desk, like me. || Cómo no. ¿Y la comida? Por favor, dime que te comes un sándwich en la mesa de trabajo, como yo.
+0: Sometimes, yes. But I usually bring leftovers from dinner. It's cheaper, and it tastes better. || A veces, sí. Pero casi siempre me llevo las sobras de la cena. Es más barato y está más rico.
+1: That's clever. In my house there are never any leftovers. My sons eat everything. || Qué lista. En mi casa nunca hay sobras. Mis hijos se lo comen todo.
+0: Ha! How much food do you buy every week? || ¡Ja! ¿Cuánta comida compras a la semana?
+1: Too much! And too many biscuits. That's my fault, though, not theirs. || ¡Demasiada! Y demasiadas galletas. Aunque eso es culpa mía, no de ellos.
+0: So, who does the cooking? || ¿Y quién cocina?
+1: We take turns. My wife makes a great curry, and I do the Sunday roast. || Nos turnamos. Mi mujer hace un curry buenísimo y yo me encargo del asado del domingo.
+0: Oh, I love the smell of a roast on a cold day! What do you put on the table? || ¡Ay, me encanta el olor a asado en un día de frío! ¿Qué pones en la mesa?
+1: Chicken, roast potatoes, carrots and a lot of gravy. You can never have enough gravy. || Pollo, patatas asadas, zanahorias y mucha salsa. La salsa nunca es suficiente.
+0: I don't eat meat, but I agree about the potatoes. || Yo no como carne, pero con lo de las patatas estoy de acuerdo.
+1: So what do you eat on Sundays? || ¿Y tú qué comes los domingos?
+0: My grandmother is from Lebanon, so we have lots of small dishes and we share them. It takes hours! || Mi abuela es del Líbano, así que ponemos muchos platos pequeños y los compartimos. ¡Nos tiramos horas!
+1: That sounds a bit like Spain. I was in Seville last year, and dinner started at ten! I ate all the bread before the food arrived. || Se parece un poco a España. El año pasado estuve en Sevilla, ¡y la cena empezaba a las diez! Me comí todo el pan antes de que llegara la comida.
+0: Ten? What time do you normally eat? || ¿A las diez? ¿A qué hora cenas tú normalmente?
+1: Half past six. By ten o'clock I'm in bed with a biscuit. || A las seis y media. A las diez ya estoy en la cama con una galleta.
+0: Right, that's your homework for this week. Eat one vegetable that isn't a potato. || Bueno, pues esos son tus deberes para esta semana. Come una verdura que no sea patata.
+1: Do chips count? || ¿Las patatas fritas cuentan?
+0: No, Hugh. Chips don't count. || No, Hugh. Las patatas fritas no cuentan.
+ideas:
+- Compara los horarios: en Inglaterra se cena pronto (*dinner* a las seis o las siete) y en España bastante más tarde.
+- Habla de lo que comes en el trabajo o en clase: *a sandwich at my desk*, *leftovers*, *a proper lunch*.
+- Cuenta quién cocina en tu casa: *We take turns*, *My dad does the cooking*.
+- Explica un plato típico de tu zona con cantidades: *a lot of*, *a little*, *a few*.
+- Di qué comes demasiado y qué deberías comer más: *too much bread*, *not enough vegetables*.
+phrases:
+I'm always in a hurry. = Siempre voy con prisa.
+What about you? = ¿Y tú?
+It tastes better. = Está más rico.
+We take turns. = Nos turnamos.
+Who does the cooking? = ¿Quién cocina?
+That's my fault. = Es culpa mía.
+It takes hours. = Lleva horas.
+That sounds a bit like Spain. = Se parece un poco a España.
+questions:
+What do you usually have for breakfast? || I usually have coffee and toast with olive oil and tomato. At the weekend I have more time, so I make some eggs, too. || Suelo tomar café y tostadas con aceite y tomate. El fin de semana tengo más tiempo, así que me hago también unos huevos.
+Who does the cooking in your home? || My mother and I take turns. She makes better soup than me, but my tortilla is very good. || Mi madre y yo nos turnamos. Ella hace mejor la sopa que yo, pero mi tortilla está muy buena.
+What do you eat too much of? || I eat too much bread, because I have it with everything. I should eat more fruit, but I always forget to buy it. || Como demasiado pan, porque lo tomo con todo. Debería comer más fruta, pero siempre se me olvida comprarla.
+What did you eat last Sunday? || Last Sunday we had lunch at my grandparents' house. My grandfather made a big paella, and there were ten of us. || El domingo pasado comimos en casa de mis abuelos. Mi abuelo hizo una paella grande, y éramos diez.
+inter: Uno de los dos es un inglés que acaba de mudarse a España y el otro es su compañero de piso español. Preguntaos qué coméis y a qué hora, y poneos de acuerdo en un menú y un horario para el domingo.
+
+@@ podcast healthy | A2 | A healthy week | Una semana de vida sana | Pódcast | Tess/bf_emma, Marcus/bm_lewis
+scene: Tess retó a Marcus a llevar una vida sana durante siete días. Hoy él cuenta en el pódcast cómo le fue.
+0: Welcome back! Last week, Marcus tried to live a healthy life for seven days. So, how did it go? || ¡Aquí estamos otra vez! La semana pasada, Marcus intentó llevar una vida sana durante siete días. A ver, ¿qué tal fue?
+1: Well, I'm alive. That's the good news. || Bueno, estoy vivo. Esa es la buena noticia.
+0: Ha! OK, tell us about Monday. || ¡Ja! Vale, cuéntanos el lunes.
+1: Monday was great. I got up at six and went for a run. || El lunes fue genial. Me levanté a las seis y salí a correr.
+0: At six? In January? || ¿A las seis? ¿En enero?
+1: Yes, and it was dark, and it was raining. I ran for ten minutes, and then I took the bus home. || Sí, y era de noche y llovía. Corrí diez minutos y luego volví a casa en autobús.
+0: Marcus, you can't take the bus! || ¡Marcus, no puedes coger el autobús!
+1: My knee hurt! And on Tuesday I couldn't walk down the stairs. || ¡Me dolía la rodilla! Y el martes no podía bajar las escaleras.
+0: Right, that's normal. You should start slowly. You don't have to run every day. || Bueno, eso es normal. Deberías empezar poco a poco. No hace falta correr todos los días.
+1: Now you tell me! || ¡A buenas horas me lo dices!
+0: And the food? You had to eat five portions of fruit and vegetables a day. || ¿Y la comida? Tenías que tomar cinco raciones de fruta y verdura al día.
+1: That was easier. I made a big soup on Sunday, so I had some every night. || Eso fue más fácil. El domingo hice una sopa grande, así que cenaba un poco todas las noches.
+0: Very good! And no crisps? || ¡Muy bien! ¿Y nada de patatas de bolsa?
+1: Er, a few crisps. On Thursday I was tired and sad, and there was a packet in the cupboard. || Eh, unas pocas. El jueves estaba cansado y triste, y había una bolsa en el armario.
+0: One packet isn't a disaster. What about sleep? || Una bolsa no es un desastre. ¿Y el sueño?
+1: Oh, that was the best part. No phone in the bedroom. I slept like a baby. || Ah, eso fue lo mejor. Nada de móvil en el dormitorio. Dormí como un bebé.
+0: I keep telling my friends that! It really helps. || ¡Se lo digo siempre a mis amigos! Ayuda un montón.
+1: Yes, but I had to buy an alarm clock. It was like living in the nineties. || Sí, pero tuve que comprarme un despertador. Era como vivir en los noventa.
+0: So, how do you feel now? || Bueno, ¿y cómo te sientes ahora?
+1: Honestly? Much better. I've got more energy, and I'm not so grumpy in the morning. || ¿La verdad? Mucho mejor. Tengo más energía y no estoy tan gruñón por las mañanas.
+0: That's true, you said hello to me today! So, what are you going to do next week? || Es verdad, ¡hoy me has saludado! ¿Y qué vas a hacer la semana que viene?
+1: I'm going to walk to work, and I'm going to keep the soup. || Voy a ir a trabajar andando, y sigo con la sopa.
+0: And the running? || ¿Y lo de correr?
+1: Only if there's a dog behind me. || Solo si me persigue un perro.
+ideas:
+- Habla de tus costumbres: *I walk to work*, *I don't sleep enough*, *I drink a lot of water*.
+- Da consejos con *should* y *shouldn't*: *You should start slowly*, *You shouldn't take your phone to bed*.
+- Cuenta un propósito que no cumpliste: *I went to the gym twice, and then I stopped*.
+- Opina sobre lo que cuesta más, comer bien, hacer ejercicio o dormir: *The most difficult thing is…*
+- Compara la dieta de tus abuelos con la tuya: *They ate less sugar and walked more*.
+phrases:
+How did it go? = ¿Qué tal fue?
+I went for a run. = Salí a correr.
+You should start slowly. = Deberías empezar poco a poco.
+You don't have to run every day. = No hace falta que corras todos los días.
+Now you tell me! = ¡A buenas horas me lo dices!
+I slept like a baby. = Dormí como un bebé.
+It really helps. = Ayuda un montón.
+I've got more energy. = Tengo más energía.
+questions:
+Do you do any exercise? || Yes, I go swimming twice a week, and I walk to university. I don't like gyms very much because they're noisy. || Sí, voy a nadar dos veces por semana y voy andando a la universidad. No me gustan mucho los gimnasios porque hay mucho ruido.
+What should you change in your life? || I should go to bed earlier, because I'm always tired on Mondays. I also have to drink less coffee. || Debería acostarme antes, porque los lunes siempre estoy cansado. También tengo que beber menos café.
+Do you sleep well? || Not always. I look at my phone in bed, and then I can't sleep. Last night I slept for only five hours. || No siempre. Miro el móvil en la cama y luego no puedo dormir. Anoche dormí solo cinco horas.
+What do you do when you have a cold? || I stay at home, drink a lot of water and watch films. My grandmother says I must have hot milk with honey. || Me quedo en casa, bebo mucha agua y veo películas. Mi abuela dice que tengo que tomar leche caliente con miel.
+inter: Uno quiere llevar una vida más sana, pero pone excusas para todo. El otro es su entrenador y le da consejos con *should*, *have to* y *don't have to*. Acordad un plan realista para una semana.
+
+@@ podcast city | A2 | City or country? | ¿Ciudad o campo? | Pódcast | Harriet/bf_isabella, Ollie/bm_george
+scene: Harriet se fue de Londres a un pueblo de Norfolk. Ollie no cambiaría la ciudad por nada. Los dos discuten, con cariño, dónde se vive mejor.
+0: Hi, everyone. I'm Harriet, and I live in a tiny village in Norfolk. || Hola a todos. Soy Harriet y vivo en un pueblecito diminuto de Norfolk.
+1: And I'm Ollie. I live in London, and I've got a supermarket under my flat. || Y yo soy Ollie. Vivo en Londres y tengo un supermercado debajo de casa.
+0: I've got a field. || Yo tengo un campo.
+1: Can you buy milk in it? || ¿Y se puede comprar leche allí?
+0: No, but I can talk to the cows. || No, pero puedo hablar con las vacas.
+1: Seriously, though, you lived in London for years. Why did you leave? || Ahora en serio: viviste años en Londres. ¿Por qué te fuiste?
+0: Well, my flat was tiny, it was noisy, and it was so expensive. Now I've got a house with a garden, and I pay less. || Bueno, mi piso era enano, había ruido y era carísimo. Ahora tengo una casa con jardín y pago menos.
+1: OK, that's a good point. But don't you get bored? || Vale, ahí tienes razón. Pero ¿no te aburres?
+0: Sometimes, in winter. It gets dark early, the nearest cinema is miles away, and there's only one bus a day. || A veces, en invierno. Anochece pronto, el cine más cercano está lejísimos y solo hay un autobús al día.
+1: One? I get annoyed when I wait four minutes for the Tube! || ¿Uno? ¡Yo me pongo de mal humor si espero cuatro minutos el metro!
+0: Yes, you do have to drive everywhere. That's the worst thing. || Sí, hay que ir en coche a todas partes. Eso es lo peor.
+1: And what about the people? In my building, we don't know each other. || ¿Y la gente? En mi edificio no nos conocemos.
+0: It's the opposite here. On my first day, three neighbours came to my door with cakes. || Aquí es al revés. El primer día vinieron tres vecinos a mi puerta con tartas.
+1: Three cakes? Right, I'm coming. || ¿Tres tartas? Vale, me voy para allá.
+0: Wait, though. They also know everything. I bought a red car, and the next day everybody in the pub was talking about it. || Espera, que también se enteran de todo. Me compré un coche rojo y al día siguiente todo el pub hablaba de eso.
+1: Oh no. I couldn't live like that. I like being invisible. || Ay, no. Yo no podría vivir así. A mí me gusta ser invisible.
+0: And what do you like best about the city? || ¿Y a ti qué es lo que más te gusta de la ciudad?
+1: There's always something to do. Last night I saw a play, and then I had Korean food at midnight. || Siempre hay algo que hacer. Anoche vi una obra de teatro y luego cené coreano a medianoche.
+0: At midnight I was looking at the stars. You can't see them in London. || A medianoche yo estaba mirando las estrellas. En Londres no se ven.
+1: That's true. I sometimes see a plane, and I make a wish anyway. || Es verdad. Yo a veces veo un avión, y pido un deseo igualmente.
+0: So, who wins? || Entonces, ¿quién gana?
+1: Let's say the city from Monday to Friday, and your garden at the weekend. || Digamos que la ciudad de lunes a viernes, y tu jardín el fin de semana.
+0: Fine, but you have to bring the cake. || Vale, pero la tarta la traes tú.
+ideas:
+- Describe dónde vives con adjetivos: *a quiet street*, *a tiny village*, *a noisy flat in the centre*.
+- Compara precios y espacio: *It's cheaper than*, *My flat is smaller than*, *I pay less*.
+- Habla del transporte: *There's only one bus a day*, *You have to drive everywhere*.
+- Cuenta si conoces a tus vecinos: *We know each other*, *We only say hello*.
+- Elige dónde te gustaría vivir y por qué: *I'd like to live near the sea*.
+phrases:
+That's a good point. = Ahí tienes razón.
+Seriously, though. = Ahora en serio.
+Don't you get bored? = ¿No te aburres?
+It's the opposite here. = Aquí es al revés.
+We don't know each other. = No nos conocemos.
+I couldn't live like that. = Yo no podría vivir así.
+There's always something to do. = Siempre hay algo que hacer.
+That's the worst thing. = Eso es lo peor.
+questions:
+Do you live in a city or in a village? || I live in a town near Madrid. It's quieter than the city, but there's a metro station, so I can be in the centre in forty minutes. || Vivo en una ciudad cerca de Madrid. Es más tranquila que la capital, pero hay metro, así que puedo estar en el centro en cuarenta minutos.
+Do you know your neighbours? || I know two of them quite well. We say hello in the lift, and last month one of them lent me a ladder. || A dos los conozco bastante. Nos saludamos en el ascensor, y el mes pasado uno me prestó una escalera.
+What's the best thing about your area? || There are a lot of trees, and there's a big park near my house. The worst thing is that there aren't enough buses at night. || Hay muchos árboles y un parque grande cerca de mi casa. Lo peor es que de noche no hay suficientes autobuses.
+Where would you like to live in the future? || I'd like to live near the sea, but not in a tourist town. I want a small flat with a balcony and a good bakery downstairs. || Me gustaría vivir cerca del mar, pero no en un sitio turístico. Quiero un piso pequeño con balcón y una buena panadería abajo.
+inter: Sois una pareja o dos amigos que vais a vivir juntos. Uno quiere una casa en un pueblo y el otro, un piso en el centro. Defended vuestra opción con comparativos y *too*, *enough* y *a lot of*, y llegad a un acuerdo.

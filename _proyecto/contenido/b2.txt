@@ -235,7 +235,7 @@ tr | Estoy en casa. | I'm at home. ; I am at home. ; I'm home. ; I am home. | *A
 gap | We went to the airport ___ a taxi. | in | En coches y taxis, *in*. Si quitas el artículo, es *by taxi*.
 gap | The museum opens ___ ten ___ Sundays. | at // on | La hora con *at* y el día con *on*.
 mc | When did you arrive ___ England? | *in ; to ; at ; on | *Arrive* no va nunca con *to*. Con países y ciudades, *in*.
-order | Hay mucha gente en la parada de autobús. | There are a lot of people at the bus stop. | *People* es plural: *there are*.
+order | ¿Hay mucha gente en la parada de autobús? | Are there a lot of people at the bus stop? | *People* es plural: *are there*. Y en una parada se está *at*.
 gap | We arrived ___ the station five minutes late. | at | Se llega *at* a edificios y lugares concretos.
 tr | El concierto es el sábado por la noche. | The concert is on Saturday night. ; The gig is on Saturday night. ; The concert's on Saturday night. ; The gig's on Saturday night. ; The concert is on Saturday evening. ; The gig is on Saturday evening. ; The concert's on Saturday evening. ; The gig's on Saturday evening. | Al nombrar el día manda *on*: *on Saturday night*, aunque digamos *at night*.
 mc | I finished my exams ___ last Friday. | on ; in ; at ; *(nada) | Delante de *last*, *next*, *this* y *every* no va preposición.
@@ -337,7 +337,7 @@ tr | Voy a aprender a surfear. | I'm going to learn to surf. ; I am going to lea
 mc | That bag looks heavy. I ___ you. | help ; helping ; *'ll help ; will helping | «Te ayudo» es un ofrecimiento, y en inglés se ofrece con *will*.
 gap | We aren't ___ (go) away this year. It's too expensive. | going ; going to go | Con *go* se suele decir solo *going*, para no repetir *going to go*.
 gap | ___ you ___ (do) anything on Monday? If not, come to the beach with us. | Are // doing ; going to do | Preguntas por los planes de alguien: *Are you doing…?*
-order | Creo que hoy no va a llover. | I don't think it'll rain today. | El inglés pone la negación en *think*, no en el segundo verbo.
+order | Creo que no va a llover. | I don't think it'll rain. | El inglés pone la negación en *think*, no en el segundo verbo.
 gap | I'm tired. I think I ___ (go) to bed. | 'll go ; will go ; 'm going to go ; am going to go | Lo decides mientras hablas, así que lo más natural es *I'll go*.
 mc | You ___ love Cornwall! It's beautiful. | *'re going to ; going to ; will to ; are go to | *Going to* sin *be* está incompleto.
 gap | Don't worry, the water ___ (not be) very cold in August. | won't be ; will not be ; isn't going to be ; is not going to be ; 's not going to be | El negativo de *will* es *won't*.

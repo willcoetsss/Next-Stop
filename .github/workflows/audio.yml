@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,7 +28,7 @@ jobs:
           curl -sL -o voces/kokoro.onnx $B/kokoro-v1.0.onnx
           curl -sL -o voces/voices.bin $B/voices-v1.0.bin
           find audio -name '*.mp3' 2>/dev/null | sort > antes.txt || true
-      - run: cd _proyecto && VOCES=$PWD/../voces python3 -m audio.generar --parte ${{ matrix.parte }}/10 --minutos 100
+      - run: cd _proyecto && VOCES=$PWD/../voces python3 -m audio.generar --parte ${{ matrix.parte }}/19 --minutos 100
       - run: |
           mkdir -p sale/mp3
           find audio -name '*.mp3' | sort | comm -13 antes.txt - | xargs -r cp -t sale/mp3

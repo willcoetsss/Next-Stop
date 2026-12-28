@@ -67,6 +67,8 @@ for s in D["stories"]:
     for k, v in s["g"].items(): gl.setdefault(k.lower(), v)
 for d in D["dialogs"]:
     for a, b in d["vocab"]: gl.setdefault(re.sub(r"^(a|an|the|to) ", "", a.lower()), b)
+for l in (H / 'contenido/glosario.txt').read_text(encoding='utf8').split('\n'):
+    if ' = ' in l: a, b = l.split(' = ', 1); gl[a.lower()] = b
 ids = {}
 for k in ("decks", "grammar", "dialogs", "stories", "podcasts"):
     for x in D[k]:

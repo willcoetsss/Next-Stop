@@ -292,7 +292,7 @@ function stems(n) {   // posibles formas base: trains → train, stopped → sto
 }
 const knownWord = w => DICT.has(w) || IRRF.has(w) || w in FORMS || stems(w).some(x => DICT.has(x));
 function lookup(w) {
-  const n = norm(w);
+  const n = norm(w); if (!n) return null;
   if (READ && READ.gl) for (const [k, v] of Object.entries(READ.gl)) if (norm(k) === n || norm(k).split(" ").length > 1 && norm(k).split(" ").includes(n) && n.length > 3) return norm(k) === n ? v : `${v} (${k})`;
   if (FORMS[n]) return FORMS[n];
   const irr = IRRF.get(n), d = DICT.get(n);
@@ -302,6 +302,7 @@ function lookup(w) {
   for (const s of stems(n)) if (DICT.has(s)) return `${DICT.get(s)} (de ${s})`;
   if (GLOSS.has(n)) return GLOSS.get(n);
   for (const s of stems(n)) if (GLOSS.has(s)) return `${GLOSS.get(s)} (de ${s})`;
+  if (/ /.test(n)) { const p = n.split(' ').map(lookup); if (p.every(Boolean)) return p.join(' + '); }
   return null;
 }
 

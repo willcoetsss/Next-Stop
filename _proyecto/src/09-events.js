@@ -74,7 +74,7 @@ const A = {
     LOOK = {w, ex:sent ? sent[0] : "", exEs:sent ? sent[1] : ""};
     const has = S.custom.some(c => norm(c.it) === norm(w));
     sheet(`<div class="between"><div class="row">${speakBtn(w, "icon-btn")}<h2 class="it" style="font-family:var(--f-it);font-stretch:100%">${esc(w)}</h2></div><button class="icon-btn" data-a="closeSheet" aria-label="Cerrar">${IC.close}</button></div>
-      ${tr ? `<p style="font-size:1.15rem">${esc(tr)}</p>` : `<p class="muted">No está en el diccionario de la app (puede ser una forma conjugada).</p>`}
+      ${tr ? `<p style="font-size:1.15rem">${esc(tr)}</p>` : `<p class="muted">${/^[A-Z]/.test(w) ? "Parece un nombre propio." : "No está en el diccionario de la app."}</p>`}
       ${sent ? `<p class="small muted it">«${esc(sent[0])}»</p>` : ""}
       ${has ? `<p class="chip ok" style="align-self:flex-start">Ya está en tus tarjetas</p>` : tr ? `<button class="btn primary" data-a="addLookup" data-quick="1">${IC.plus} Añadir a mis tarjetas</button>
         <details><summary class="small muted">Cambiar la traducción</summary><div class="field" style="margin-top:8px"><input id="lk-es" value="${esc(tr)}" aria-label="Traducción"></div></details>`
