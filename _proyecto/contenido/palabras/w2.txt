@@ -48,7 +48,7 @@ website | s | página web | You can buy tickets on our website. | Puedes comprar
 hospital | s | hospital | Uncle Frank is in hospital with a broken leg. | El tío Frank está en el hospital con una pierna rota.
 evidence | s | pruebas (de algo) | There's no evidence that the cat did it. | No hay pruebas de que haya sido el gato.
 whatever | pron | lo que sea / cualquier cosa que | You can cook whatever you like. | Puedes cocinar lo que quieras.
-lord | s | lord, señor (noble) | The lord of the manor opened his gardens. | El señor de la mansión abrió sus jardines.
+as | conj | como / mientras, ya que | As you know, the shop closes at five. | Como sabes, la tienda cierra a las cinco.
 challenge | s | reto, desafío | Running ten miles was a real challenge. | Correr diez millas fue todo un reto.
 treat | v | tratar / invitar | They treat their dog like a baby. | Tratan a su perro como a un bebé.
 union | s | sindicato / unión | The teachers' union met on Wednesday. | El sindicato de profesores se reunió el miércoles.
@@ -346,7 +346,7 @@ heat | s | calor / calentar (v) | I can't sleep in this heat. | No puedo dormir 
 discuss | v | hablar de, tratar (un tema) | Let's discuss the holiday plans over lunch. | Hablemos de los planes de vacaciones en la comida.
 structure | s | estructura | The bridge has a wooden structure. | El puente tiene una estructura de madera.
 cry | v | llorar | The baby started to cry on the plane. | El bebé empezó a llorar en el avión.
-dollar | s | dólar | How many dollars do I get for fifty pounds? | ¿Cuántos dólares me dan por cincuenta libras?
+first | adj | primero, primera | This is my first time in England. | Es mi primera vez en Inglaterra.
 vehicle | s | vehículo | No vehicles are allowed on the beach. | No se permiten vehículos en la playa.
 brain | s | cerebro | My brain doesn't work before breakfast. | El cerebro no me funciona antes de desayunar.
 heavy | adj | pesado / intenso (lluvia, tráfico) | This suitcase is too heavy for me. | Esta maleta pesa demasiado para mí.
@@ -409,10 +409,10 @@ particularly | adv | especialmente, sobre todo | I'm not particularly fond of mu
 wow | int | hala, vaya | Wow, what a beautiful cake! | ¡Hala, qué tarta tan bonita!
 jump | v | saltar | The cat jumped onto the fridge. | El gato saltó encima de la nevera.
 print | v | imprimir | Could you print these tickets for me? | ¿Me puedes imprimir estas entradas?
-weapon | s | arma | There are old weapons in the castle museum. | Hay armas antiguas en el museo del castillo.
+those | det | esos, esas / aquellos (lejos) | Whose are those muddy boots by the door? | ¿De quién son esas botas con barro de la puerta?
 senior | adj | con más rango o experiencia / mayor | She's now a senior nurse on the ward. | Ahora es enfermera jefa en la planta.
 express | v | expresar / exprés (adj) | He finds it hard to express his feelings. | Le cuesta expresar sus sentimientos.
-cent | s | céntimo, centavo | This stamp cost eighty cents in Dublin. | Este sello costó ochenta céntimos en Dublín.
+these | det | estos, estas (cerca) | These biscuits are still warm. | Estas galletas todavía están calientes.
 factor | s | factor | Price is an important factor for us. | El precio es un factor importante para nosotros.
 commission | s | comisión / encargo | The bank charges a small commission. | El banco cobra una pequeña comisión.
 introduce | v | presentar (a alguien) / introducir | Let me introduce you to my parents. | Deja que te presente a mis padres.
@@ -512,7 +512,7 @@ earn | v | ganar (dinero trabajando) | He earns twelve pounds an hour. | Gana do
 injury | s | lesión, herida | She missed the match with a knee injury. | Se perdió el partido por una lesión de rodilla.
 bird | s | pájaro, ave | A bird has made its nest in our shed. | Un pájaro ha hecho su nido en nuestro cobertizo.
 rank | s | rango, categoría | What rank did he have in the navy? | ¿Qué rango tenía en la marina?
-grade | s | nota (A, B, C…) / grado | Chloe got good grades in all her exams. | Chloe sacó buenas notas en todos los exámenes.
+third | adj | tercero, tercera | Our flat is on the third floor. | Nuestro piso está en la tercera planta.
 candidate | s | candidato, candidata | We're seeing the last candidate at three. | Vemos a la última candidata a las tres.
 economy | s | economía | Tourism is good for the local economy. | El turismo es bueno para la economía local.
 lake | s | lago | You can hire boats on the lake. | Se pueden alquilar barcas en el lago.
