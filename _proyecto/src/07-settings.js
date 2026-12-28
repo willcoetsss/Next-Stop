@@ -12,6 +12,7 @@ function openSettings() {
     <label class="row"><input type="checkbox" id="st-auto" ${s.autoSpeak ? "checked" : ""}> Leer en voz alta automáticamente</label>
     <label class="row"><input type="checkbox" id="st-sound" ${s.sound ? "checked" : ""}> Sonidos al acertar y fallar</label>
     <label class="row"><input type="checkbox" id="st-unlock" ${s.unlockAll ? "checked" : ""}> Desbloquear todas las paradas</label>
+    ${"caches" in window && location.protocol === "https:" ? `<div class="stack" style="gap:6px"><b>Audio sin conexión</b><p class="small muted">Lo que ya has oído se queda en el móvil. Si vas a estar sin datos, puedes descargarlo todo antes (con wifi).</p><button class="btn sm" data-a="audioAll" style="align-self:flex-start">Descargar todo el audio</button></div>` : ""}
     <button class="btn primary" data-a="saveSettings">Guardar</button>
     <hr style="border:0;border-top:1px solid var(--line);width:100%">
     <div class="stack" style="gap:10px"><h3>Tu progreso</h3><p class="small"><b id="sync-in">${esc(syncInfo().t)}</b></p>

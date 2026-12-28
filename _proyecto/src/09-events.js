@@ -119,6 +119,17 @@ const A = {
     const imp = migrate(s); imp.epoch = +S.epoch || 0; S = mergeState(S, imp); applyPrefs(); save(); closeSheet(); render(); toast("Progreso sumado al que ya tenías");
   },
   resetArm: el => { if (el.dataset.armed) { S = fresh(); S.epoch = Date.now(); save(); closeSheet(); tab("today"); toast("Progreso borrado"); } else { el.dataset.armed = "1"; el.textContent = "Toca otra vez para confirmar"; el.style.color = "var(--bad)"; } },
+  audioAll: async el => {
+    if (A.dl) { A.dl = 0; return; } A.dl = 1; el.textContent = "Preparando…";
+    const set = t => { const b = $('[data-a="audioAll"]'); if (b) b.textContent = t; };
+    try {
+      const {mb, f} = await (await fetch("audio/lista.json", {cache: "no-cache"})).json(); const c = await caches.open("ns-audio-1");
+      const have = new Set((await c.keys()).map(r => r.url.split("/").pop())); const todo = f.filter(x => !have.has(x + ".mp3")); let n = f.length - todo.length, bad = 0;
+      const worker = async () => { while (A.dl && todo.length) { const u = new URL(`audio/${todo.pop()}.mp3`, location.href).href; try { const r = await fetch(u); if (r.ok) await c.put(u, r); else bad++; } catch { bad++; if (bad > 20) A.dl = 0; } if (++n % 20 === 0) set(`${Math.round(n / f.length * 100)} % de ${mb} MB · toca para parar`); } };
+      await Promise.all([1, 2, 3, 4, 5, 6].map(worker));
+      set(todo.length || bad ? "Descarga a medias: toca para seguir" : "Todo el audio está descargado");
+    } catch { set("No se pudo descargar. Toca para reintentar"); }
+    A.dl = 0; },
   addList: () => { let n = 0; for (const l of $("#cu-list").value.split("\n")) { const [it, es, ex, exEs] = l.split("|").map(x => x.trim().replace(/^[-*\d.]+\s+/, "")); if (it && es && !/^[-: ]+$/.test(es) && !S.custom.some(c => norm(c.it) === norm(it))) { pushCustom({it, es, ex:ex || "", exEs:exEs || ""}); n++; } } if (n) save(); render(); toast(n ? `${n} tarjetas añadidas` : "No he encontrado líneas con el formato inglés | español"); },
 };
 document.addEventListener("click", e => {

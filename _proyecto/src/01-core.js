@@ -383,7 +383,7 @@ const backBtn = () => `<button class="icon-btn" data-a="back" aria-label="Volver
 function renderNav() {
   const active = {today:"today", stats:"today", route:"route", unit:"route", placed:"route", read:"read", story:"read", vocab:"vocab", deck:"vocab", block:"vocab", practice:"practice", grammar:"practice", topic:"practice", verbs:"practice", listen:"practice", plcIntro:"practice", diary:"practice", claude:"talk", deckGen:"practice", pron:"practice", pronT:"practice", culture:"practice", talk:"talk", dialog:"talk", oral:"talk", oralTopic:"talk", ai:"talk", aiDeck:"vocab"}[VIEW.name] || "today";
   $("#nav").innerHTML = `<div class="brand">${logo()}<div><div class="label">Inglés británico</div><h2>Next Stop</h2></div></div>` +
-    TABS.map(([k, t, ic]) => `<button data-a="tab" data-v="${k}" ${active === k ? 'aria-current="page"' : ""}>${ic}<span>${t}</span><span class="dot"></span></button>`).join("") + `<div class="nav-sync">${syncBadge()}</div>`;
+    TABS.map(([k, t, ic]) => `<button data-a="tab" data-v="${k}" ${active === k ? 'aria-current="page"' : ""}>${ic}<span>${t}</span><span class="dot"></span></button>`).join("") + (VIEW.name === "session" ? "" : `<div class="nav-sync">${syncBadge()}</div>`);
 }
 function render() {
   document.body.dataset.mode = VIEW.name === "session" ? "session" : "";

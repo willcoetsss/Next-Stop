@@ -30,7 +30,7 @@ const Q = {
 function renderSession() {
   const s = SES; const q = s.qs[s.i];
   const pct = (s.i / s.qs.length) * 100;
-  const top = `<div class="ses-top" style="--lc:${s.color}"><button class="icon-btn" data-a="quit" aria-label="Salir">${IC.close}</button><div class="prog"><i style="width:${pct}%"></i></div><span class="small muted num">${s.i + 1}/${s.qs.length}</span></div>${s.quitArm ? `<div class="panel tight between" style="margin-bottom:14px"><span class="small">¿Salir? Lo que has respondido ya cuenta para el repaso.</span><button class="btn sm" data-a="quitYes">Salir</button></div>` : ""}`;
+  const top = `<div class="ses-top" style="--lc:${s.color}"><button class="icon-btn" data-a="quit" aria-label="Salir">${IC.close}</button><div class="prog"><i style="width:${pct}%"></i></div><span class="small muted num">${s.i + 1}/${s.qs.length}</span></div><div class="ses-sync">${syncBadge()}</div>${s.quitArm ? `<div class="panel tight between" style="margin-bottom:14px"><span class="small">¿Salir? Lo que has respondido ya cuenta para el repaso.</span><button class="btn sm" data-a="quitYes">Salir</button></div>` : ""}`;
   return top + `<div class="q">${QR[q.type](q)}</div>` + feedback();
 }
 function feedback() {

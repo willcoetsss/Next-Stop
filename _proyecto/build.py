@@ -90,6 +90,7 @@ code = code.replace('/*LOGO*/""', json.dumps((H / "logo/inner.txt").read_text())
 S = H / "src"; html = (S / "cabecera.html").read_text() + "<style>" + (S / "app.css").read_text() + "</style></head><body>\n" + (S / "cuerpo.html").read_text()
 html += f'<script id="data" type="application/json">{js(data)}</script>\n<script id="mapdata" type="application/json">{js(M)}</script>\n<script id="audioidx" type="text/plain">{"".join(h[:5] for h in have)}</script>\n<script>"use strict";\n{code}\n</script></body></html>\n'
 (R / "index.html").write_text(html, encoding="utf8")
+if AD.exists(): (AD / "lista.json").write_text(json.dumps({"mb": round(sum(p.stat().st_size for p in AD.glob("*.mp3")) / 1e6), "f": sorted(p.stem for p in AD.glob("*.mp3"))}, separators=(",", ":")))
 v = (H / "version.txt").read_text().strip()
 (R / "sw.js").write_text((S / "sw.js").read_text().replace("__V__", v))
 (R / "dunno.svg").write_text((H / "logo/dunno.svg").read_text()); (R / ".nojekyll").write_text("")
