@@ -298,3 +298,5 @@ England = Inglaterra
 London = Londres
 Spain = España
 dover = Dover
+as = como / mientras / ya que
+had = pasado de have: tenía, había

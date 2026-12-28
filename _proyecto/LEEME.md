@@ -13,7 +13,7 @@ Web: https://willcoetsss.github.io/Next-Stop/ (GitHub Pages, rama `main`). **Es 
 | `mapa/` | `routes.json` (ciudades, líneas, conexiones), `geomap.py`; `prep_geo.py` simplificó los límites oficiales (ONS y Natural Earth) |
 | `logo/` | `plato.py` dibuja el logo; `render.js` saca los PNG |
 | `audio/` | `textos.py` (qué se graba y con qué voz), `fonetica.py` (correcciones de pronunciación), `generar.py` (Kokoro). Los MP3 van en `/audio`, con la huella del texto como nombre |
-| `pruebas/` | `test_gh.js` (guardado) y `humo.js` (pantallas y ejercicios, móvil y escritorio, claro y oscuro) |
+| `pruebas/` | `test_gh.js` (guardado), `test_sw.js` (sin conexión y actualizaciones) y `humo.js` (pantallas y ejercicios, móvil y escritorio, claro y oscuro) |
 
 ## Cambiar algo
 1. Edita la fuente y pasa `python3 _proyecto/validar.py`.

@@ -458,5 +458,5 @@ button.sync{border:0;background:none;padding:0 6px;min-height:22px;font-size:.72
 :root{--nav-h:88px}
 .ses-sync{display:flex;justify-content:center;margin:-12px 0 6px}.ses-sync button.sync{color:var(--muted)}.ses-sync button.sync.warn{color:var(--bad)}
 .map-hint{top:10px!important;bottom:auto!important}
-@media (min-width:900px){.nav{flex-wrap:nowrap}.nav-sync{order:9;flex:0 0 auto;margin-top:auto;justify-content:flex-start}.nav .nav-sync button.sync{text-align:left;font-size:.78rem}.nav .nav-sync button.sync{white-space:normal;padding:6px 8px}.nav-sync{width:100%}}
+@media (min-width:900px){.nav{flex-wrap:nowrap}.nav-sync{order:9;flex:0 0 auto;margin-top:auto;justify-content:flex-start}.nav .nav-sync button.sync{text-align:left;font-size:.78rem}.nav .nav-sync button.sync{white-space:normal;padding:6px 8px;width:100%;max-width:190px;display:flex;align-items:flex-start}.nav .nav-sync button.sync i{flex:none;margin-top:4px}.nav-sync{width:100%}}
 .cp-dot{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);flex:none}.cp-dot.on{border:6px solid var(--ink)}
