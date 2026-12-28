@@ -464,10 +464,9 @@ button.sync{border:0;background:none;padding:0 6px;min-height:22px;font-size:.72
 .nav .nav-sync button.sync{flex-direction:row;gap:6px;font-size:.72rem;min-width:0;padding:3px 10px;color:var(--muted);letter-spacing:0}
 .nav .nav-sync button.sync.warn{color:var(--bad)}
 :root{--nav-h:88px}
-body[data-mode="session"] .nav{display:flex;background:none;border:0;padding-top:0;pointer-events:none}
-body[data-mode="session"] .nav>button,body[data-mode="session"] .nav>.brand{display:none}
-body[data-mode="session"] .nav-sync{background:var(--bg)}
-@media (min-width:900px){.nav{flex-wrap:nowrap}.nav-sync{order:9;flex:0 0 auto;margin-top:auto;justify-content:flex-start}.nav .nav-sync button.sync{text-align:left;font-size:.78rem}body[data-mode="session"] .nav{right:auto;width:220px}}
+.ses-sync{display:flex;justify-content:center;margin:-12px 0 6px}.ses-sync button.sync{color:var(--muted)}.ses-sync button.sync.warn{color:var(--bad)}
+.map-hint{top:10px!important;bottom:auto!important}
+@media (min-width:900px){.nav{flex-wrap:nowrap}.nav-sync{order:9;flex:0 0 auto;margin-top:auto;justify-content:flex-start}.nav .nav-sync button.sync{text-align:left;font-size:.78rem}.nav .nav-sync button.sync{white-space:normal;padding:6px 8px}.nav-sync{width:100%}}
 .cp-dot{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);flex:none}.cp-dot.on{border:6px solid var(--ink)}
 </style></head><body>
 <div id="app"><nav class="nav" id="nav" aria-label="Secciones"></nav><main id="main"></main></div>
@@ -865,7 +864,7 @@ const backBtn = () => `<button class="icon-btn" data-a="back" aria-label="Volver
 function renderNav() {
   const active = {today:"today", stats:"today", route:"route", unit:"route", placed:"route", read:"read", story:"read", vocab:"vocab", deck:"vocab", block:"vocab", practice:"practice", grammar:"practice", topic:"practice", verbs:"practice", listen:"practice", plcIntro:"practice", diary:"practice", claude:"talk", deckGen:"practice", pron:"practice", pronT:"practice", culture:"practice", talk:"talk", dialog:"talk", oral:"talk", oralTopic:"talk", ai:"talk", aiDeck:"vocab"}[VIEW.name] || "today";
   $("#nav").innerHTML = `<div class="brand">${logo()}<div><div class="label">Inglés británico</div><h2>Next Stop</h2></div></div>` +
-    TABS.map(([k, t, ic]) => `<button data-a="tab" data-v="${k}" ${active === k ? 'aria-current="page"' : ""}>${ic}<span>${t}</span><span class="dot"></span></button>`).join("") + `<div class="nav-sync">${syncBadge()}</div>`;
+    TABS.map(([k, t, ic]) => `<button data-a="tab" data-v="${k}" ${active === k ? 'aria-current="page"' : ""}>${ic}<span>${t}</span><span class="dot"></span></button>`).join("") + (VIEW.name === "session" ? "" : `<div class="nav-sync">${syncBadge()}</div>`);
 }
 function render() {
   document.body.dataset.mode = VIEW.name === "session" ? "session" : "";
@@ -1452,7 +1451,7 @@ const Q = {
 function renderSession() {
   const s = SES; const q = s.qs[s.i];
   const pct = (s.i / s.qs.length) * 100;
-  const top = `<div class="ses-top" style="--lc:${s.color}"><button class="icon-btn" data-a="quit" aria-label="Salir">${IC.close}</button><div class="prog"><i style="width:${pct}%"></i></div><span class="small muted num">${s.i + 1}/${s.qs.length}</span></div>${s.quitArm ? `<div class="panel tight between" style="margin-bottom:14px"><span class="small">¿Salir? Lo que has respondido ya cuenta para el repaso.</span><button class="btn sm" data-a="quitYes">Salir</button></div>` : ""}`;
+  const top = `<div class="ses-top" style="--lc:${s.color}"><button class="icon-btn" data-a="quit" aria-label="Salir">${IC.close}</button><div class="prog"><i style="width:${pct}%"></i></div><span class="small muted num">${s.i + 1}/${s.qs.length}</span></div><div class="ses-sync">${syncBadge()}</div>${s.quitArm ? `<div class="panel tight between" style="margin-bottom:14px"><span class="small">¿Salir? Lo que has respondido ya cuenta para el repaso.</span><button class="btn sm" data-a="quitYes">Salir</button></div>` : ""}`;
   return top + `<div class="q">${QR[q.type](q)}</div>` + feedback();
 }
 function feedback() {
@@ -2141,6 +2140,7 @@ function openSettings() {
     <label class="row"><input type="checkbox" id="st-auto" ${s.autoSpeak ? "checked" : ""}> Leer en voz alta automáticamente</label>
     <label class="row"><input type="checkbox" id="st-sound" ${s.sound ? "checked" : ""}> Sonidos al acertar y fallar</label>
     <label class="row"><input type="checkbox" id="st-unlock" ${s.unlockAll ? "checked" : ""}> Desbloquear todas las paradas</label>
+    ${"caches" in window && location.protocol === "https:" ? `<div class="stack" style="gap:6px"><b>Audio sin conexión</b><p class="small muted">Lo que ya has oído se queda en el móvil. Si vas a estar sin datos, puedes descargarlo todo antes (con wifi).</p><button class="btn sm" data-a="audioAll" style="align-self:flex-start">Descargar todo el audio</button></div>` : ""}
     <button class="btn primary" data-a="saveSettings">Guardar</button>
     <hr style="border:0;border-top:1px solid var(--line);width:100%">
     <div class="stack" style="gap:10px"><h3>Tu progreso</h3><p class="small"><b id="sync-in">${esc(syncInfo().t)}</b></p>
@@ -2370,6 +2370,17 @@ const A = {
     const imp = migrate(s); imp.epoch = +S.epoch || 0; S = mergeState(S, imp); applyPrefs(); save(); closeSheet(); render(); toast("Progreso sumado al que ya tenías");
   },
   resetArm: el => { if (el.dataset.armed) { S = fresh(); S.epoch = Date.now(); save(); closeSheet(); tab("today"); toast("Progreso borrado"); } else { el.dataset.armed = "1"; el.textContent = "Toca otra vez para confirmar"; el.style.color = "var(--bad)"; } },
+  audioAll: async el => {
+    if (A.dl) { A.dl = 0; return; } A.dl = 1; el.textContent = "Preparando…";
+    const set = t => { const b = $('[data-a="audioAll"]'); if (b) b.textContent = t; };
+    try {
+      const {mb, f} = await (await fetch("audio/lista.json", {cache: "no-cache"})).json(); const c = await caches.open("ns-audio-1");
+      const have = new Set((await c.keys()).map(r => r.url.split("/").pop())); const todo = f.filter(x => !have.has(x + ".mp3")); let n = f.length - todo.length, bad = 0;
+      const worker = async () => { while (A.dl && todo.length) { const u = new URL(`audio/${todo.pop()}.mp3`, location.href).href; try { const r = await fetch(u); if (r.ok) await c.put(u, r); else bad++; } catch { bad++; if (bad > 20) A.dl = 0; } if (++n % 20 === 0) set(`${Math.round(n / f.length * 100)} % de ${mb} MB · toca para parar`); } };
+      await Promise.all([1, 2, 3, 4, 5, 6].map(worker));
+      set(todo.length || bad ? "Descarga a medias: toca para seguir" : "Todo el audio está descargado");
+    } catch { set("No se pudo descargar. Toca para reintentar"); }
+    A.dl = 0; },
   addList: () => { let n = 0; for (const l of $("#cu-list").value.split("\n")) { const [it, es, ex, exEs] = l.split("|").map(x => x.trim().replace(/^[-*\d.]+\s+/, "")); if (it && es && !/^[-: ]+$/.test(es) && !S.custom.some(c => norm(c.it) === norm(it))) { pushCustom({it, es, ex:ex || "", exEs:exEs || ""}); n++; } } if (n) save(); render(); toast(n ? `${n} tarjetas añadidas` : "No he encontrado líneas con el formato inglés | español"); },
 };
 document.addEventListener("click", e => {
