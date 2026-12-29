@@ -1,0 +1,500 @@
+Wednesday | s | miércoles | The bins go out on Wednesday night. | La basura se saca el miércoles por la noche.
+favourite | adj | favorito, preferido | Which is your favourite room in the house? | ¿Cuál es tu habitación favorita de la casa?
+thirty | num | treinta | The bus takes about thirty minutes. | El autobús tarda unos treinta minutos.
+fifty | num | cincuenta | My parents turned fifty in the same month. | Mis padres cumplieron cincuenta el mismo mes.
+twelve | num | doce | The kitchen closes at twelve on Sundays. | La cocina cierra a las doce los domingos.
+scream | v | gritar, chillar (de miedo, dolor) | He screamed when the mouse ran across the kitchen. | Chilló cuando el ratón cruzó corriendo la cocina.
+plot | s | argumento, trama / parcela | The plot was so confusing that I gave up. | El argumento era tan lioso que lo dejé.
+repair | v | reparar, arreglar (más formal que «fix») | Can this old radio be repaired? | ¿Se puede arreglar esta radio vieja?
+volunteer | s | voluntario, voluntaria | The library is run entirely by volunteers. | La biblioteca la llevan solo voluntarios.
+spell | v | escribir (letra a letra), deletrear | How do you spell your surname, please? | ¿Cómo se escribe su apellido, por favor?
+employ | v | emplear, dar trabajo a | The bakery employs six people from the village. | La panadería da trabajo a seis personas del pueblo.
+reward | s | recompensa | They offered a reward for finding their cat. | Ofrecieron una recompensa a quien encontrara a su gato.
+attract | v | atraer | Bright flowers attract more bees to the garden. | Las flores de colores vivos atraen más abejas al jardín.
+sight | s | vista (sentido) / cosa digna de ver | Grandad is slowly losing his sight. | El abuelo está perdiendo la vista poco a poco.
+retire | v | jubilarse (no «retirar») | Mum wants to retire before she's sixty. | Mamá quiere jubilarse antes de los sesenta.
+warning | s | advertencia, aviso | The lift stopped without any warning. | El ascensor se paró sin previo aviso.
+acquire | v | adquirir | She acquired a taste for strong tea in Yorkshire. | En Yorkshire le cogió el gusto al té fuerte.
+contest | s | contienda, concurso (no «contestar») | It was a close contest, but we won in the end. | Fue una contienda reñida, pero al final ganamos.
+definition | s | definición | I looked up the definition in a dictionary. | Busqué la definición en un diccionario.
+recover | v | recuperarse / recuperar | It took me weeks to recover from the flu. | Tardé semanas en recuperarme de la gripe.
+install | v | instalar | They're coming to install the new boiler tomorrow. | Mañana vienen a instalar la caldera nueva.
+resolution | s | propósito / resolución | My New Year's resolution is to cook more. | Mi propósito de Año Nuevo es cocinar más.
+pitch | s | campo (de juego) / tono (musical) | The pitch was too muddy to play on. | El campo tenía demasiado barro para jugar.
+wire | s | alambre / cable (eléctrico) | He fixed the fence with a bit of wire. | Arregló la valla con un trozo de alambre.
+crown | s | corona | The children made paper crowns for the party. | Los niños hicieron coronas de papel para la fiesta.
+delivery | s | entrega, reparto (a domicilio) | Delivery is free if you spend over thirty pounds. | La entrega es gratis si gastas más de treinta libras.
+flood | s | inundación | The floods damaged several shops near the river. | Las inundaciones dañaron varias tiendas junto al río.
+heaven | s | cielo, paraíso | A hot bath after that walk was heaven. | Un baño caliente después de esa caminata fue el paraíso.
+academic | adj | académico, universitario | She has an excellent academic record. | Tiene un expediente académico excelente.
+tournament | s | torneo | Priya is organising a chess tournament at school. | Priya está organizando un torneo de ajedrez en el colegio.
+chat | v | charlar | We chatted for hours over a pot of tea. | Charlamos durante horas con una tetera delante.
+reject | v | rechazar | The bank rejected our loan application. | El banco rechazó nuestra solicitud de préstamo.
+trap | s | trampa | We set a trap, but the mouse was cleverer. | Pusimos una trampa, pero el ratón fue más listo.
+motion | s | movimiento / moción | The motion of the boat made me feel sick. | El movimiento del barco me mareó.
+manner | s | manera, modo / (pl.) modales | He spoke to us in a very relaxed manner. | Nos habló de una manera muy relajada.
+stretch | v | estirar, estirarse | Always stretch your legs after a long run. | Estira siempre las piernas después de una carrera larga.
+emerge | v | surgir, salir (a la luz) | A few problems emerged once we'd moved in. | Surgieron algunos problemas cuando ya nos habíamos mudado.
+diet | s | dieta, alimentación | A balanced diet includes plenty of vegetables. | Una dieta equilibrada incluye mucha verdura.
+poll | s | encuesta, sondeo | We did a quick poll to choose the restaurant. | Hicimos una encuesta rápida para elegir restaurante.
+boyfriend | s | novio | Her boyfriend makes the best roast potatoes. | Su novio hace las mejores patatas asadas.
+permit | s | permiso (documento) | You need a permit to park on our street. | Hace falta un permiso para aparcar en nuestra calle.
+tall | adj | alto (persona, árbol, edificio) | I'm not tall enough to reach the top shelf. | No soy lo bastante alta para llegar al estante de arriba.
+observe | v | observar | The students observed how the birds fed their young. | Los alumnos observaron cómo las aves alimentaban a sus crías.
+depth | s | profundidad | Check the depth of the water before you dive. | Comprueba la profundidad del agua antes de tirarte.
+disappoint | v | decepcionar | I don't want to disappoint the children again. | No quiero volver a decepcionar a los niños.
+bother | v | molestar / molestarse (en hacer algo) | Don't bother your sister while she's studying. | No molestes a tu hermana mientras estudia.
+noise | s | ruido | The washing machine is making a strange noise. | La lavadora está haciendo un ruido raro.
+tight | adj | ajustado, apretado | These jeans are a bit tight after Christmas. | Estos vaqueros me quedan algo apretados después de Navidad.
+tag | s | etiqueta (de ropa, regalo o equipaje) | There's no price tag on this lamp. | Esta lámpara no lleva la etiqueta del precio.
+pleasure | s | placer, gusto | It was a pleasure to meet your family. | Fue un placer conocer a tu familia.
+succeed | v | tener éxito, lograrlo (no «suceder») | She finally succeeded in fixing the tap. | Al final logró arreglar el grifo.
+loud | adj | (sonido) alto, fuerte / ruidoso | The music was so loud we couldn't talk. | La música estaba tan alta que no podíamos hablar.
+relate | v | relacionar, guardar relación | I can't see how the two problems relate. | No veo qué relación guardan los dos problemas.
+afford | v | poder permitirse (pagar) | We can't afford a holiday this year. | Este año no podemos permitirnos unas vacaciones.
+log | s | tronco, leño / registro | Put another log on the fire, it's freezing. | Echa otro leño al fuego, que hace un frío que pela.
+trail | s | sendero, ruta / rastro | The trail follows the coast for eight miles. | El sendero sigue la costa a lo largo de ocho millas.
+counter | s | mostrador, barra | Please pay at the counter when you leave. | Pague en el mostrador al salir, por favor.
+quit | v | dejar (un trabajo, un vicio) | Dad quit smoking the day I was born. | Papá dejó de fumar el día que nací.
+creation | s | creación | The project led to the creation of a new park. | El proyecto llevó a la creación de un parque nuevo.
+tone | s | tono (de voz, de color) | I didn't like the tone of his email. | No me gustó el tono de su correo.
+singer | s | cantante | The singer forgot the words halfway through. | A la cantante se le olvidó la letra a la mitad.
+conclude | v | concluir, llegar a la conclusión | We concluded that the map was simply wrong. | Llegamos a la conclusión de que el mapa estaba mal.
+pray | v | rezar | My grandmother prays every night before bed. | Mi abuela reza todas las noches antes de acostarse.
+publish | v | publicar | Her first novel was published last spring. | Su primera novela se publicó la primavera pasada.
+accuse | v | acusar | My brother accused me of eating his crisps. | Mi hermano me acusó de comerme sus patatas fritas.
+recall | v | recordar (formal) / retirar (un producto) | I don't recall saying anything of the sort. | No recuerdo haber dicho nada parecido.
+roof | s | tejado, techo (exterior) | Rain is coming in through the roof. | Está entrando agua por el tejado.
+legend | s | leyenda | According to legend, a giant built this bridge. | Según la leyenda, este puente lo construyó un gigante.
+prisoner | s | preso, prisionero | The prisoners grow their own vegetables. | Los presos cultivan sus propias verduras.
+disappear | v | desaparecer | My socks keep disappearing in the wash. | Mis calcetines no paran de desaparecer en la lavadora.
+instrument | s | instrumento | Do you play any musical instruments? | ¿Tocas algún instrumento musical?
+rely | v | depender (de), fiarse (rely on) | You can always rely on Hamish to be on time. | Siempre puedes fiarte de que Hamish llegará puntual.
+settlement | s | acuerdo / asentamiento | They reached a settlement without going to court. | Llegaron a un acuerdo sin ir a juicio.
+shadow | s | sombra (la silueta) | The dog barked at its own shadow. | El perro le ladró a su propia sombra.
+examine | v | examinar (con atención) | The vet examined the cat's sore paw. | La veterinaria examinó la pata dolorida del gato.
+bid | s | oferta, puja | Someone made a higher bid for the painting. | Alguien hizo una puja más alta por el cuadro.
+rescue | v | rescatar | Firefighters rescued a kitten from the chimney. | Los bomberos rescataron a un gatito de la chimenea.
+assistance | s | asistencia, ayuda (formal) | Passengers who need assistance should ask our staff. | Los pasajeros que necesiten ayuda deben dirigirse al personal.
+careful | adj | cuidadoso, con cuidado | Be careful, that plate is very hot. | Ten cuidado, que ese plato quema.
+circumstances | s | circunstancias | Under the circumstances, we did rather well. | Dadas las circunstancias, nos salió bastante bien.
+empty | adj | vacío | The fridge is empty, so let's order something. | La nevera está vacía, así que pidamos algo.
+gender | s | género, sexo (de una persona) | The course looks at gender in Victorian novels. | El curso trata del género en la novela victoriana.
+reasonable | adj | razonable | Forty pounds seems a reasonable price to me. | Cuarenta libras me parece un precio razonable.
+typical | adj | típico | It was a typical English summer: wet and grey. | Fue el típico verano inglés: lluvioso y gris.
+universe | s | universo | Nobody knows how big the universe really is. | Nadie sabe lo grande que es en realidad el universo.
+emotion | s | emoción, sentimiento | He finds it hard to show his emotions. | Le cuesta mostrar sus emociones.
+abandon | v | abandonar | They abandoned the picnic when it began to hail. | Abandonaron el pícnic cuando empezó a granizar.
+attach | v | adjuntar / sujetar, unir | I forgot to attach the photos to my email. | Se me olvidó adjuntar las fotos al correo.
+manufacturer | s | fabricante | Contact the manufacturer if a part is missing. | Póngase en contacto con el fabricante si falta alguna pieza.
+brief | adj | breve | We had a brief stop in York for lunch. | Hicimos una breve parada en York para comer.
+comparison | s | comparación | In comparison, our flat is tiny. | En comparación, nuestro piso es diminuto.
+pump | s | bomba (de aire, de agua) | Have you got a pump for my bike tyres? | ¿Tienes una bomba para las ruedas de mi bici?
+coat | s | abrigo / capa (de pintura) | Hang your coat up behind the door. | Cuelga el abrigo detrás de la puerta.
+expense | s | gasto | The company pays all our travel expenses. | La empresa nos paga todos los gastos de viaje.
+convert | v | convertir (en otra cosa) | They converted the old barn into a house. | Convirtieron el antiguo granero en una casa.
+biscuit | s | galleta | Would you like a biscuit with your tea? | ¿Quieres una galleta con el té?
+proceed | v | proceder, continuar / dirigirse (a) | Please proceed to reception with your ticket. | Diríjase a recepción con su entrada, por favor.
+broadcast | v | emitir, retransmitir | The concert will be broadcast live on the radio. | El concierto se retransmitirá en directo por la radio.
+praise | v | elogiar, alabar | The teacher praised Ruby for her honesty. | La profesora elogió a Ruby por su sinceridad.
+dedicated | adj | entregado, dedicado | Our nurses are incredibly dedicated people. | Nuestras enfermeras son gente entregadísima.
+independence | s | independencia | Getting a car gave me more independence. | Tener coche me dio más independencia.
+random | adj | aleatorio, al azar | The computer picks a random number each time. | El ordenador elige cada vez un número al azar.
+recovery | s | recuperación | We all wish you a speedy recovery. | Todos te deseamos una pronta recuperación.
+gallery | s | galería, museo de arte | The gallery is free on the first Sunday of the month. | La galería es gratis el primer domingo de mes.
+complaint | s | queja, reclamación | I'd like to make a complaint about my room. | Quiero poner una queja sobre mi habitación.
+slip | v | resbalar / escabullirse | I slipped on the wet leaves outside the station. | Me resbalé con las hojas mojadas delante de la estación.
+toy | s | juguete | Put your toys away before dinner. | Recoge los juguetes antes de cenar.
+relax | v | relajarse | Sit down and relax, I'll make the tea. | Siéntate y relájate, que ya hago yo el té.
+convention | s | convención, congreso | Two thousand fans came to the comic convention. | A la convención de cómics fueron dos mil aficionados.
+difficulty | s | dificultad | She had difficulty finding a parking space. | Tuvo dificultades para encontrar aparcamiento.
+designer | s | diseñador, diseñadora | My flatmate is a designer for a toy company. | Mi compañera de piso es diseñadora en una empresa de juguetes.
+wrap | v | envolver | I still have to wrap Grandma's present. | Todavía tengo que envolver el regalo de la abuela.
+organisation | s | organización | He works for an organisation that protects rivers. | Trabaja para una organización que protege los ríos.
+tune | s | melodía | I can't get that silly tune out of my head. | No consigo quitarme de la cabeza esa melodía tan tonta.
+breathe | v | respirar | Close your eyes and breathe slowly. | Cierra los ojos y respira despacio.
+gear | s | equipo (de una actividad) / marcha (de coche) | We left all our camping gear in the car. | Nos dejamos todo el equipo de acampada en el coche.
+fantasy | s | fantasía | Tunde reads nothing but fantasy novels. | Tunde solo lee novelas de fantasía.
+expectation | s | expectativa | The hotel didn't meet our expectations. | El hotel no cumplió nuestras expectativas.
+tape | s | cinta (adhesiva, de vídeo) | Stick the box shut with some strong tape. | Cierra la caja con cinta adhesiva fuerte.
+academy | s | academia, escuela (especializada) | He trained at a drama academy in Glasgow. | Se formó en una escuela de teatro de Glasgow.
+accurate | adj | preciso, exacto (que acierta) | The weather forecast is rarely accurate up here. | Por aquí arriba el pronóstico casi nunca es exacto.
+bunch | s | ramo, manojo / grupo (de gente) | He came home with a bunch of tulips. | Volvió a casa con un ramo de tulipanes.
+competitive | adj | competitivo | My aunt gets very competitive when we play cards. | Mi tía se pone muy competitiva cuando jugamos a las cartas.
+index | s | índice (alfabético) | Look for her name in the index. | Busca su nombre en el índice.
+normally | adv | normalmente, por lo general | I normally walk to work, whatever the weather. | Normalmente voy al trabajo andando, haga el tiempo que haga.
+opposition | s | oposición | There was strong opposition to the new road. | Hubo una fuerte oposición a la nueva carretera.
+permanent | adj | permanente, fijo | After two years she got a permanent contract. | A los dos años le hicieron un contrato fijo.
+personally | adv | personalmente | Personally, I prefer the smaller house. | Personalmente, prefiero la casa pequeña.
+storage | s | almacenamiento | The flat has very little storage space. | El piso tiene muy poco espacio de almacenamiento.
+ultimately | adv | al final, en última instancia | Ultimately, the choice is yours. | En última instancia, la decisión es tuya.
+unlike | prep | a diferencia de | Unlike my sister, I love getting up early. | A diferencia de mi hermana, a mí me encanta madrugar.
+weekly | adj | semanal | We do our weekly shop on Thursday evenings. | Hacemos la compra semanal los jueves por la tarde.
+priority | s | prioridad | Finding somewhere to live is our top priority. | Encontrar casa es nuestra máxima prioridad.
+instruction | s | instrucción | I lost the instructions for the oven. | He perdido las instrucciones del horno.
+satisfy | v | satisfacer | One biscuit won't satisfy a hungry teenager. | Una galleta no va a satisfacer a un adolescente con hambre.
+fighter | s | luchador, luchadora | Nan's a real fighter; she'll be home soon. | La abuela es toda una luchadora; pronto estará en casa.
+slide | v | deslizar, deslizarse / tobogán (s) | The door slides open if you push it gently. | La puerta se desliza si la empujas con suavidad.
+bath | s | baño (en la bañera), bañera | I'm going to have a long, hot bath. | Voy a darme un baño largo y caliente.
+gang | s | banda / pandilla | A gang of thieves stole the museum's coins. | Una banda de ladrones robó las monedas del museo.
+cite | v | citar (una fuente) | You must cite every source in your essay. | Debes citar todas las fuentes en el trabajo.
+occupy | v | ocupar | My books occupy an entire wall. | Mis libros ocupan una pared entera.
+punch | v | dar un puñetazo | He punched the pillow and went back to sleep. | Le dio un puñetazo a la almohada y volvió a dormirse.
+boot | s | bota / maletero (del coche) | Take your muddy boots off at the door. | Quítate las botas llenas de barro en la puerta.
+climb | v | subir, trepar, escalar | The cat climbed the curtains again. | El gato ha vuelto a trepar por las cortinas.
+partnership | s | colaboración, asociación | The café works in partnership with local farms. | La cafetería trabaja en colaboración con granjas de la zona.
+diamond | s | diamante | Her ring has a small diamond in the middle. | Su anillo lleva un pequeño diamante en el centro.
+bound | adj | seguro (que pasará), destinado a | It's bound to rain if we hang the washing out. | Seguro que llueve si tendemos la ropa.
+gap | s | hueco, espacio / diferencia | Mind the gap between the train and the platform. | Cuidado con el hueco entre el tren y el andén.
+gene | s | gen | Red hair is caused by a single gene. | El pelo rojo se debe a un solo gen.
+flash | s | destello / flash (de cámara) | We saw a flash of lightning over the hills. | Vimos el destello de un relámpago sobre las colinas.
+pretend | v | fingir, hacer como que (no «pretender») | Let's pretend we didn't see him. | Hagamos como que no lo hemos visto.
+chip | s | patata frita (caliente) / chip | We ate fish and chips on the beach. | Comimos pescado con patatas fritas en la playa.
+retain | v | conservar, retener | The village has retained its old charm. | El pueblo ha conservado su encanto de siempre.
+theatre | s | teatro | We go to the theatre twice a year. | Vamos al teatro dos veces al año.
+knee | s | rodilla | I hurt my knee playing badminton. | Me hice daño en la rodilla jugando al bádminton.
+debut | s | debut, estreno | She made her stage debut at the age of seven. | Debutó en el escenario a los siete años.
+sink | s | fregadero, lavabo / hundirse (v) | Leave the dirty cups in the sink. | Deja las tazas sucias en el fregadero.
+operator | s | operador, operario | The crane operator waved to the children. | El operario de la grúa saludó a los niños con la mano.
+eager | adj | deseoso, entusiasmado | The children were eager to open their presents. | Los niños estaban deseosos de abrir los regalos.
+depression | s | depresión | He talks openly about living with depression. | Habla abiertamente de cómo es vivir con depresión.
+employment | s | empleo (tener trabajo) | The new factory brought employment to the area. | La nueva fábrica trajo empleo a la zona.
+exclusive | adj | exclusivo | They got married in an exclusive golf club. | Se casaron en un club de golf exclusivo.
+frequently | adv | con frecuencia (más formal que «often») | Trains to Brighton run frequently on weekdays. | Entre semana hay trenes a Brighton con frecuencia.
+cope | v | arreglárselas, sobrellevar (cope with) | How do you cope with three small children? | ¿Cómo te las arreglas con tres niños pequeños?
+grace | s | elegancia, gracia (al moverse) | She dances with such grace. | Baila con muchísima elegancia.
+hopefully | adv | con suerte, ojalá | Hopefully, the snow will melt by Friday. | Con suerte, la nieve se habrá derretido para el viernes.
+importance | s | importancia | Never underestimate the importance of a good breakfast. | Nunca subestimes la importancia de un buen desayuno.
+latter | adj | este último, segundo (de dos) | Of tea and coffee, I prefer the latter. | Entre el té y el café, prefiero este último.
+personnel | s | personal, plantilla (formal) | Only authorised personnel may enter this room. | Solo puede entrar en esta sala el personal autorizado.
+pregnant | adj | embarazada | My sister is five months pregnant. | Mi hermana está embarazada de cinco meses.
+revolution | s | revolución | The washing machine was a revolution for families. | La lavadora fue una revolución para las familias.
+severe | adj | grave, fuerte (no «severo») | Severe storms closed the airport for a day. | Unas fuertes tormentas cerraron el aeropuerto un día.
+suppose | v | suponer (I suppose: supongo) | I suppose we could take a later train. | Supongo que podríamos coger un tren más tarde.
+plastic | s | plástico | We're trying to use less plastic at home. | En casa intentamos usar menos plástico.
+hook | s | gancho, percha (de pared) | The keys are on the hook by the door. | Las llaves están en el gancho junto a la puerta.
+therapy | s | terapia | Therapy helped him deal with his fear of flying. | La terapia lo ayudó con su miedo a volar.
+sponsor | s | patrocinador | The local bakery is the team's main sponsor. | La panadería del barrio es la principal patrocinadora del equipo.
+campus | s | campus | There are three cafés on the campus. | Hay tres cafeterías en el campus.
+upgrade | v | mejorar, pasar a algo superior | They upgraded us to a room with a balcony. | Nos pasaron a una habitación mejor, con balcón.
+drag | v | arrastrar | Don't drag the chairs, you'll scratch the floor. | No arrastres las sillas, que vas a rayar el suelo.
+string | s | cuerda, cordel / serie | Tie the parcel with a piece of string. | Ata el paquete con un trozo de cordel.
+blind | adj | ciego / persiana (s) | Our old dog is almost blind now. | Nuestro viejo perro está ya casi ciego.
+principal | adj | principal (formal) | Tourism is the island's principal source of income. | El turismo es la principal fuente de ingresos de la isla.
+twin | s | gemelo, mellizo | Even their dad mixes the twins up. | Hasta su padre confunde a los gemelos.
+mirror | s | espejo | Check your mirrors before you pull out. | Mira los espejos antes de incorporarte.
+dozen | s | docena | I need half a dozen eggs for this cake. | Necesito media docena de huevos para este bizcocho.
+lip | s | labio | My lips get very dry in winter. | En invierno se me secan mucho los labios.
+reluctant | adj | reacio, poco dispuesto | He was reluctant to lend me his car. | Se mostró reacio a dejarme el coche.
+railway | s | ferrocarril, vía del tren | The path runs next to the old railway. | El camino va junto a la antigua vía del tren.
+swing | s | columpio / balancear (v) | The swings in the park are always taken. | Los columpios del parque siempre están ocupados.
+founder | s | fundador, fundadora | The founder of the school was a local baker. | El fundador del colegio era un panadero del lugar.
+bite | v | morder / picar (un insecto) | Don't worry, he barks but he doesn't bite. | Tranquilo, que ladra pero no muerde.
+brilliant | adj | genial (muy británico) / brillante | That's a brilliant idea, let's do it! | ¡Es una idea genial, vamos a hacerlo!
+carbon | s | carbono (no «carbón») | Trees take carbon out of the air. | Los árboles retiran carbono del aire.
+Catholic | adj | católico, católica | They got married in a small Catholic church. | Se casaron en una pequeña iglesia católica.
+dirty | adj | sucio | Whose dirty socks are these? | ¿De quién son estos calcetines sucios?
+existence | s | existencia | I'd forgotten the existence of that cupboard. | Me había olvidado de la existencia de ese armario.
+interior | s | interior (de un edificio, de un coche) | The interior of the church was beautifully cool. | En el interior de la iglesia se estaba fresquísimo.
+joy | s | alegría, dicha | She cried with joy when she saw the puppy. | Lloró de alegría al ver al cachorro.
+legislation | s | legislación, leyes | New legislation will protect people who rent. | La nueva legislación protegerá a quienes viven de alquiler.
+maintenance | s | mantenimiento | The pool is closed for maintenance until Monday. | La piscina está cerrada por mantenimiento hasta el lunes.
+nearby | adv | cerca, en las cercanías | Is there a chemist's nearby? | ¿Hay alguna farmacia cerca?
+relief | s | alivio | It was a relief to take my shoes off. | Fue un alivio quitarme los zapatos.
+resistance | s | resistencia | Grandpa's resistance to mobile phones is legendary. | La resistencia del abuelo a los móviles es legendaria.
+retail | s | venta al por menor, comercio | I've worked in retail since I left school. | Trabajo en el comercio desde que dejé el instituto.
+rice | s | arroz | Rinse the rice before you cook it. | Enjuaga el arroz antes de cocerlo.
+shame | s | pena, lástima / vergüenza | What a shame you can't come tonight! | ¡Qué pena que no puedas venir esta noche!
+somewhat | adv | algo, un tanto (formal) | The instructions were somewhat confusing. | Las instrucciones eran un tanto confusas.
+surely | adv | seguro que… (no «seguramente») | Surely there's an easier way to do this. | Seguro que hay una forma más fácil de hacer esto.
+criticism | s | crítica, críticas (negativas) | He doesn't take criticism very well. | No lleva muy bien las críticas.
+wise | adj | sabio, sensato | It would be wise to book in advance. | Lo sensato sería reservar con antelación.
+extension | s | ampliación / prórroga | We built an extension with a bigger kitchen. | Hicimos una ampliación con una cocina más grande.
+circuit | s | circuito | The race is ten laps of the circuit. | La carrera son diez vueltas al circuito.
+visual | adj | visual | I've got a good visual memory for faces. | Tengo buena memoria visual para las caras.
+acid | s | ácido | Lemon juice contains a natural acid. | El zumo de limón contiene un ácido natural.
+format | s | formato | Which format should I save the file in? | ¿En qué formato guardo el archivo?
+cheat | v | hacer trampas, engañar / copiar | You can't look at my cards, that's cheating! | ¡No puedes mirar mis cartas, eso es hacer trampas!
+conclusion | s | conclusión | Don't jump to conclusions, ask her first. | No saques conclusiones precipitadas, pregúntale antes.
+pursue | v | perseguir (un objetivo), dedicarse a | He left the bank to pursue a career in music. | Dejó el banco para dedicarse a la música.
+formation | s | formación (de algo; no «estudios») | The documentary explains the formation of the Alps. | El documental explica la formación de los Alpes.
+minority | s | minoría | Only a small minority voted against the plan. | Solo una pequeña minoría votó en contra del plan.
+idiot | s | idiota | I felt like an idiot for forgetting his name. | Me sentí como un idiota por olvidarme de su nombre.
+outcome | s | resultado, desenlace | We're still waiting for the outcome of the interview. | Seguimos esperando el resultado de la entrevista.
+assessment | s | evaluación, valoración | The final assessment is a ten-minute talk. | La evaluación final es una charla de diez minutos.
+hip | s | cadera | Auntie Joan is having a hip operation. | A la tía Joan la van a operar de la cadera.
+charity | s | organización benéfica / caridad | She gave all her old clothes to charity. | Donó toda su ropa vieja a una organización benéfica.
+acknowledge | v | reconocer (formal) / acusar recibo de | He finally acknowledged that he'd been wrong. | Por fin reconoció que se había equivocado.
+breed | s | raza (de animal) | What breed is your dog? | ¿De qué raza es tu perro?
+delete | v | borrar, eliminar (un archivo) | I deleted all our holiday photos by mistake. | Borré sin querer todas las fotos de las vacaciones.
+objective | s | objetivo (meta formal) | The main objective is to finish by Easter. | El objetivo principal es terminar para Semana Santa.
+leak | s | fuga, gotera, escape | There's a leak under the bathroom sink. | Hay una fuga debajo del lavabo.
+athlete | s | deportista, atleta | Top athletes sleep at least nine hours. | Los mejores deportistas duermen al menos nueve horas.
+arrangement | s | acuerdo, arreglo / (pl.) preparativos | We have an arrangement: I cook, you wash up. | Tenemos un acuerdo: yo cocino y tú friegas.
+heal | v | curarse, cicatrizar | The cut on your finger will heal in days. | El corte del dedo se te curará en unos días.
+absolute | adj | absoluto, total | The kitchen was an absolute mess. | La cocina era un desastre total.
+advertising | s | publicidad (el sector) | Good advertising can make anything look tasty. | Una buena publicidad hace que todo parezca rico.
+calm | adj | tranquilo, en calma | The sea was calm enough for a swim. | El mar estaba lo bastante tranquilo para bañarse.
+constant | adj | constante | Working next to constant traffic is exhausting. | Trabajar junto a un tráfico constante agota.
+pointless | adj | inútil, sin sentido | It's pointless arguing with him when he's tired. | Es inútil discutir con él cuando está cansado.
+exciting | adj | emocionante (no «excitante») | Starting a new job is exciting and scary. | Empezar un trabajo nuevo es emocionante y da miedo.
+expansion | s | expansión, crecimiento | The firm's expansion created twenty new jobs. | La expansión de la empresa creó veinte empleos.
+heavily | adv | mucho, intensamente | It snowed heavily during the night. | Nevó muchísimo durante la noche.
+significantly | adv | considerablemente | House prices are significantly lower up north. | En el norte las casas son considerablemente más baratas.
+wet | adj | mojado / lluvioso | Don't sit there, the bench is wet. | No te sientes ahí, que el banco está mojado.
+widely | adv | ampliamente, muy (extendido) | English is widely spoken in the Netherlands. | El inglés se habla muchísimo en los Países Bajos.
+worldwide | adv | en todo el mundo | Her books have sold millions of copies worldwide. | Sus libros han vendido millones de ejemplares en todo el mundo.
+guitar | s | guitarra | He's teaching himself to play the guitar. | Está aprendiendo a tocar la guitarra por su cuenta.
+trigger | v | provocar, desencadenar | Strong perfume can trigger her headaches. | Un perfume fuerte puede provocarle dolor de cabeza.
+plain | adj | sencillo, liso, sin adornos | I'd like a plain white shirt, please. | Quería una camisa blanca lisa, por favor.
+thread | s | hilo (de coser, de mensajes) | Have you got any blue thread for this button? | ¿Tienes hilo azul para este botón?
+achievement | s | logro | Finishing the marathon was a huge achievement. | Terminar el maratón fue todo un logro.
+immigrant | s | inmigrante | His grandparents were immigrants from Jamaica. | Sus abuelos eran inmigrantes jamaicanos.
+employer | s | empresa (que contrata), patrón | You should ask your employer for a letter. | Deberías pedirle una carta a tu empresa.
+suggestion | s | sugerencia | Any suggestions for a rainy afternoon? | ¿Alguna sugerencia para una tarde de lluvia?
+bonus | s | paga extra / ventaja añadida | We all got a small bonus in December. | A todos nos dieron una pequeña paga extra en diciembre.
+intention | s | intención | I had no intention of upsetting you. | No tenía ninguna intención de disgustarte.
+disorder | s | trastorno (médico) / desorden | The clinic treats people with sleep disorders. | La clínica trata a personas con trastornos del sueño.
+tiger | s | tigre | The tiger was asleep under a tree. | El tigre dormía debajo de un árbol.
+medal | s | medalla | She keeps her swimming medals in a shoebox. | Guarda sus medallas de natación en una caja de zapatos.
+enterprise | s | empresa, iniciativa | The village shop is a community enterprise. | La tienda del pueblo es una empresa comunitaria.
+interaction | s | interacción, trato | Babies learn through interaction with adults. | Los bebés aprenden mediante la interacción con los adultos.
+sand | s | arena | I've still got sand in my shoes. | Todavía tengo arena en los zapatos.
+arrange | v | organizar, concertar / ordenar | Can we arrange a meeting for next week? | ¿Podemos concertar una reunión para la semana que viene?
+anniversary | s | aniversario | They celebrated their anniversary in Venice. | Celebraron su aniversario en Venecia.
+attractive | adj | atractivo | The town centre is more attractive without cars. | El centro es más atractivo sin coches.
+closely | adv | de cerca, atentamente | Look closely and you'll see a tiny crack. | Si miras de cerca, verás una grieta diminuta.
+constantly | adv | constantemente | He's constantly losing his glasses. | Está constantemente perdiendo las gafas.
+hardly | adv | apenas, casi no (no «duramente») | I could hardly hear you over the wind. | Apenas te oía con el viento.
+officially | adv | oficialmente | The new library officially opens on the tenth. | La nueva biblioteca abre oficialmente el día diez.
+princess | s | princesa | The princess in this story saves the prince. | La princesa de este cuento salva al príncipe.
+raw | adj | crudo, sin cocinar | I love raw carrots with hummus. | Me encanta la zanahoria cruda con hummus.
+retirement | s | jubilación | He took up painting after his retirement. | Empezó a pintar tras la jubilación.
+secondary | adj | secundario | The colour is secondary; comfort comes first. | El color es secundario; lo primero es la comodidad.
+solar | adj | solar | Solar panels have halved our electricity bills. | Las placas solares han reducido a la mitad nuestras facturas.
+somehow | adv | de algún modo, no se sabe cómo | Somehow the key ended up in the freezer. | No se sabe cómo, la llave acabó en el congelador.
+ultimate | adj | definitivo, máximo | This is the ultimate chocolate cake recipe. | Esta es la receta definitiva de tarta de chocolate.
+unknown | adj | desconocido | I never answer calls from unknown numbers. | Nunca contesto llamadas de números desconocidos.
+divorce | s | divorcio | They stayed good friends after the divorce. | Siguieron siendo buenos amigos tras el divorcio.
+ghost | s | fantasma | They say a ghost lives in the old pub. | Dicen que en el viejo pub vive un fantasma.
+decrease | v | disminuir, bajar | The number of visitors decreases in winter. | El número de visitantes disminuye en invierno.
+cabinet | s | vitrina, armario / consejo de ministros | Gran keeps her best plates in that cabinet. | La abuela guarda sus mejores platos en esa vitrina.
+coin | s | moneda (pieza) | Have you got a pound coin for the trolley? | ¿Tienes una moneda de una libra para el carrito?
+dig | v | cavar, excavar | The dog keeps digging holes under the fence. | El perro no para de cavar agujeros debajo de la valla.
+habit | s | costumbre, hábito | Biting your nails is a hard habit to break. | Morderse las uñas es una costumbre difícil de quitar.
+discovery | s | descubrimiento, hallazgo | The discovery of the letters changed everything. | El descubrimiento de las cartas lo cambió todo.
+mystery | s | misterio | It's a mystery where all my pens go. | Es un misterio adónde van a parar todos mis bolis.
+filter | s | filtro | Change the water filter every three months. | Cambia el filtro del agua cada tres meses.
+sum | s | suma, cantidad (de dinero) | That's a large sum of money for a bike. | Es una suma de dinero muy grande para una bici.
+restore | v | restaurar, restablecer | They spent years restoring the old windmill. | Pasaron años restaurando el viejo molino de viento.
+ideal | adj | ideal | A flask is ideal for cold winter walks. | Un termo es ideal para los paseos de invierno.
+bat | s | murciélago / bate | Bats come out of the barn at dusk. | Al anochecer salen murciélagos del granero.
+dispute | s | conflicto, disputa | The dispute over the hedge lasted ten years. | La disputa por el seto duró diez años.
+critic | s | crítico, crítica (persona) | The critics hated it, but audiences loved it. | Los críticos la odiaron, pero al público le encantó.
+initiative | s | iniciativa | She showed real initiative during her first week. | Demostró mucha iniciativa en su primera semana.
+tap | s | grifo / golpecito | Turn the tap off while you brush your teeth. | Cierra el grifo mientras te lavas los dientes.
+advocate | s | defensor, partidario (de una causa) | He's a keen advocate of the four-day week. | Es un gran defensor de la semana de cuatro días.
+export | v | exportar | Scotland exports whisky all over the world. | Escocia exporta whisky a todo el mundo.
+moral | adj | moral / moraleja (s) | I felt I had a moral duty to help. | Sentí que tenía el deber moral de ayudar.
+explanation | s | explicación | There must be a simple explanation for this. | Tiene que haber una explicación sencilla para esto.
+establishment | s | establecimiento, local | This establishment does not accept cash. | Este establecimiento no acepta efectivo.
+temple | s | templo / sien | We took our shoes off outside the temple. | Nos quitamos los zapatos a la entrada del templo.
+trace | s | rastro, huella | She left without a trace. | Se marchó sin dejar rastro.
+thin | adj | delgado, fino | Cut the potatoes into thin slices. | Corta las patatas en rodajas finas.
+automatically | adv | automáticamente | The lights come on automatically when it's dark. | Las luces se encienden automáticamente cuando oscurece.
+breath | s | aliento, respiración | Take a deep breath and count to five. | Respira hondo y cuenta hasta cinco.
+chest | s | pecho / arcón | I've had a bad chest for a week. | Llevo una semana mal del pecho.
+external | adj | externo, exterior | Save a copy on an external hard drive. | Guarda una copia en un disco duro externo.
+immediate | adj | inmediato | The medicine had an immediate effect. | La medicina tuvo un efecto inmediato.
+introduction | s | introducción / presentación | The introduction is longer than the first chapter. | La introducción es más larga que el primer capítulo.
+pink | adj | rosa | The sky turned pink just before sunset. | El cielo se puso rosa justo antes del atardecer.
+regularly | adv | con regularidad | Water the plants regularly but not too much. | Riega las plantas con regularidad, pero sin pasarte.
+steam | s | vapor | Steam from the kettle covered the window. | El vapor del hervidor cubrió la ventana.
+nail | s | uña / clavo | I broke a nail opening that tin. | Me rompí una uña abriendo esa lata.
+craft | s | artesanía, oficio (artesanal) | There's a craft fair in the church hall. | Hay una feria de artesanía en el salón parroquial.
+commitment | s | compromiso (dedicación) | Having a dog is a big commitment. | Tener perro es un gran compromiso.
+shell | s | concha / cáscara, caparazón | We collected shells along the shore. | Recogimos conchas por la orilla.
+construct | v | construir (formal) | The bridge was constructed in under a year. | El puente se construyó en menos de un año.
+lab | s | laboratorio (informal) | Never eat or drink in the lab. | No comas ni bebas nunca en el laboratorio.
+lion | s | león | The lions were fed at three o'clock. | A los leones les dieron de comer a las tres.
+honour | s | honor | It's an honour to be here tonight. | Es un honor estar aquí esta noche.
+bury | v | enterrar | Our dog buries his bones in the flower bed. | Nuestro perro entierra los huesos en el parterre.
+researcher | s | investigador, investigadora | Researchers asked us about our sleeping habits. | Los investigadores nos preguntaron por nuestros hábitos de sueño.
+opponent | s | adversario, contrincante | Her opponent in the final was only fifteen. | Su contrincante en la final tenía solo quince años.
+urge | v | instar, animar encarecidamente | Doctors urge everyone to walk more. | Los médicos instan a todo el mundo a caminar más.
+thick | adj | grueso, espeso | Thick fog delayed all the morning ferries. | Una niebla espesa retrasó todos los ferris de la mañana.
+mouse | s | ratón | There's a mouse living behind the cooker. | Hay un ratón viviendo detrás de la cocina.
+transition | s | transición, paso (de una etapa a otra) | The transition from school to work isn't easy. | El paso del instituto al trabajo no es fácil.
+reporter | s | reportero, reportera | A reporter from the local paper took our picture. | Una reportera del periódico local nos hizo una foto.
+wolf | s | lobo | The wolf disappeared from Scotland centuries ago. | El lobo desapareció de Escocia hace siglos.
+preserve | v | conservar (que no se estropee), preservar | Salt was used to preserve fish for months. | La sal se usaba para conservar el pescado durante meses.
+harm | s | daño, perjuicio | A little rain won't do you any harm. | Un poco de lluvia no te hará ningún daño.
+graphic | adj | gráfico | She studied graphic design in Edinburgh. | Estudió diseño gráfico en Edimburgo.
+mask | s | máscara, mascarilla | Everyone wore a mask at the carnival. | En el carnaval todos llevaban máscara.
+childhood | s | infancia, niñez | He spent his childhood on a farm in Devon. | Pasó la infancia en una granja de Devon.
+clinical | adj | clínico | The new drug is still in clinical trials. | El nuevo medicamento está aún en ensayos clínicos.
+comedy | s | comedia | I'm in the mood for a silly comedy. | Me apetece ver una comedia tonta.
+defence | s | defensa | The castle walls were its best defence. | Las murallas del castillo eran su mejor defensa.
+democracy | s | democracia | A free press is essential in a democracy. | La prensa libre es esencial en una democracia.
+entitled | adj | con derecho (a) | You're entitled to twenty-eight days' holiday. | Tienes derecho a veintiocho días de vacaciones.
+exact | adj | exacto | I can't remember the exact date. | No recuerdo la fecha exacta.
+injured | adj | herido, lesionado | Luckily, nobody was injured in the crash. | Por suerte, nadie resultó herido en el choque.
+musical | adj | musical / (teatro) musical (s) | Megan comes from a very musical family. | Megan viene de una familia muy musical.
+nose | s | nariz | My nose goes red when it's cold. | Se me pone la nariz roja cuando hace frío.
+valuable | adj | valioso | Don't leave anything valuable in the car. | No dejes nada valioso en el coche.
+wealth | s | riqueza | The region's wealth came from wool. | La riqueza de la región venía de la lana.
+dynamic | adj | dinámico | We're looking for someone young and dynamic. | Buscamos a alguien joven y dinámico.
+developer | s | desarrollador / promotor (inmobiliario) | She's a software developer and works from home. | Es desarrolladora de software y trabaja desde casa.
+discount | s | descuento | Do you offer a discount for students? | ¿Hacen descuento a estudiantes?
+kit | s | equipación (deportiva), kit | I forgot my football kit again. | He vuelto a olvidarme la equipación de fútbol.
+lover | s | amante | This shop is paradise for book lovers. | Esta tienda es un paraíso para los amantes de los libros.
+twist | v | torcer, girar | I twisted my ankle running for the bus. | Me torcí el tobillo corriendo para coger el autobús.
+crush | v | aplastar / flechazo, cuelgue (s) | The eggs got crushed at the bottom of the bag. | Los huevos se aplastaron en el fondo de la bolsa.
+screw | s | tornillo | There's a screw missing from this chair. | A esta silla le falta un tornillo.
+tale | s | cuento, relato | Grandad loves telling tales about his navy days. | Al abuelo le encanta contar historias de cuando estaba en la marina.
+boost | v | impulsar, aumentar | A walk in the sun boosts my mood. | Un paseo al sol me sube el ánimo.
+angle | s | ángulo | From this angle, it looks like a whale. | Desde este ángulo parece una ballena.
+rail | s | barandilla / raíl, ferrocarril | Hold on to the rail, the steps are icy. | Agárrate a la barandilla, que los escalones están helados.
+belt | s | cinturón | These trousers fall down without a belt. | Estos pantalones se me caen sin cinturón.
+jet | s | avión a reacción / chorro | A private jet landed on the tiny island. | Un avión privado aterrizó en la diminuta isla.
+recommendation | s | recomendación | We chose the restaurant on Kwame's recommendation. | Elegimos el restaurante por recomendación de Kwame.
+deposit | s | fianza, señal, depósito | We'll get our deposit back when we move out. | Nos devolverán la fianza cuando dejemos el piso.
+cheer | v | vitorear, animar | The whole street cheered as the runners passed. | Toda la calle vitoreó a los corredores al pasar.
+promotion | s | ascenso (laboral) / promoción | Her promotion means a longer commute. | Con el ascenso le toca un trayecto más largo.
+exception | s | excepción | We can't make an exception for you. | No podemos hacer una excepción contigo.
+contrast | s | contraste | I like the contrast between the two colours. | Me gusta el contraste entre los dos colores.
+ceremony | s | ceremonia | The ceremony lasted less than half an hour. | La ceremonia duró menos de media hora.
+virus | s | virus | Half the class is off with a virus. | Media clase falta por culpa de un virus.
+tube | s | tubo / metro (de Londres) | It's quicker by tube than by taxi. | Se llega antes en metro que en taxi.
+approval | s | aprobación, visto bueno | We need the landlord's approval to paint the walls. | Necesitamos el visto bueno del casero para pintar las paredes.
+equivalent | s | equivalente | There's no exact equivalent in English. | No hay un equivalente exacto en inglés.
+fairly | adv | bastante / con justicia | The exam was fairly easy this time. | El examen fue bastante fácil esta vez.
+inner | adj | interior, de dentro | He keeps his passport in an inner pocket. | Lleva el pasaporte en un bolsillo interior.
+monthly | adj | mensual | The monthly fee includes the pool and sauna. | La cuota mensual incluye la piscina y la sauna.
+outstanding | adj | excepcional, destacado / pendiente | The food was good, but the service was outstanding. | La comida estuvo bien, pero el servicio fue excepcional.
+permission | s | permiso (para hacer algo) | You can't use my photos without permission. | No puedes usar mis fotos sin permiso.
+rid | adj | libre (de) (get rid of: deshacerse de) | It's time to get rid of that old sofa. | Ya es hora de deshacerse de ese sofá viejo.
+symbol | s | símbolo | The oak is a symbol of strength. | El roble es símbolo de fuerza.
+celebrity | s | famoso, celebridad | A local celebrity opened the summer fair. | Un famoso de la zona inauguró la feria de verano.
+maker | s | creador, fabricante (artesano) | My uncle is a furniture maker in Kent. | Mi tío es fabricante de muebles en Kent.
+eliminate | v | eliminar (del todo) | Opening the windows eliminates most of the smell. | Abrir las ventanas elimina casi todo el olor.
+owe | v | deber (dinero, un favor) | You owe me five pounds for the pizza. | Me debes cinco libras de la pizza.
+accompany | v | acompañar | Children must be accompanied by an adult. | Los niños deben ir acompañados de un adulto.
+incorporate | v | incorporar, integrar | Try to incorporate more fruit into your breakfast. | Intenta incorporar más fruta al desayuno.
+passion | s | pasión | She talks about birds with such passion. | Habla de los pájaros con una pasión tremenda.
+boundary | s | límite, linde | The stream marks the boundary of the farm. | El arroyo marca el límite de la granja.
+actress | s | actriz | The actress signed autographs outside the theatre. | La actriz firmó autógrafos a la salida del teatro.
+bull | s | toro | Don't cross that field, there's a bull in it. | No cruces ese prado, que hay un toro.
+crystal | s | cristal (mineral, vidrio fino) | Salt crystals formed at the bottom of the glass. | Se formaron cristales de sal en el fondo del vaso.
+participant | s | participante | Each participant will receive a T-shirt. | Cada participante recibirá una camiseta.
+advise | v | aconsejar (no «avisar») | My dentist advised me to change my toothbrush. | Mi dentista me aconsejó cambiar de cepillo.
+breast | s | pecho, seno / pechuga | Fry the chicken breasts for six minutes. | Fríe las pechugas de pollo seis minutos.
+castle | s | castillo | The castle is only open during the summer. | El castillo solo abre en verano.
+forum | s | foro | I found the answer on a gardening forum. | Encontré la respuesta en un foro de jardinería.
+fool | s | tonto, necio | I was a fool to believe him. | Fui un tonto por creerle.
+investor | s | inversor, inversora | They need an investor to open a second shop. | Necesitan un inversor para abrir otra tienda.
+nut | s | fruto seco / tuerca | Does this cake contain nuts? | ¿Este bizcocho lleva frutos secos?
+reverse | v | dar marcha atrás / invertir | He reversed into the neighbour's gate. | Dio marcha atrás y chocó con la verja del vecino.
+warn | v | advertir, avisar (de un peligro) | They warned us about the traffic near Bath. | Nos avisaron del tráfico que había cerca de Bath.
+barely | adv | apenas, a duras penas | I was so tired I could barely stand. | Estaba tan cansada que a duras penas me tenía en pie.
+chocolate | s | chocolate | Who ate the last piece of chocolate? | ¿Quién se ha comido el último trozo de chocolate?
+coal | s | carbón (mineral) | They still heat the cottage with coal. | Aún calientan la casita con carbón.
+contemporary | adj | contemporáneo | The museum shows contemporary art from Africa. | El museo expone arte contemporáneo africano.
+effectively | adv | con eficacia / en la práctica | Good managers communicate effectively with their teams. | Los buenos jefes se comunican con eficacia con sus equipos.
+extensive | adj | extenso, amplio | The hotel has extensive gardens by the lake. | El hotel tiene unos amplios jardines junto al lago.
+historic | adj | histórico (memorable) | It was a historic win for a small club. | Fue una victoria histórica para un club pequeño.
+initially | adv | al principio, inicialmente | Initially, I didn't like the flat at all. | Al principio el piso no me gustó nada.
+junior | adj | de menor rango, subalterno / juvenil | She started as a junior designer last May. | Empezó como diseñadora júnior en mayo.
+jury | s | jurado | The jury took two days to decide. | El jurado tardó dos días en decidirse.
+philosophy | s | filosofía | He did philosophy at university and loved it. | Estudió Filosofía en la universidad y le encantó.
+pride | s | orgullo | Her eyes were shining with pride. | Le brillaban los ojos de orgullo.
+rough | adj | áspero / aproximado / agitado (mar) | My hands get rough when I work outdoors. | Se me ponen las manos ásperas al trabajar al aire libre.
+universal | adj | universal | Music is a universal language. | La música es un lenguaje universal.
+vast | adj | inmenso, vasto (no «basto») | A vast forest once covered the whole valley. | Un bosque inmenso cubría antes todo el valle.
+replacement | s | sustituto, recambio | It won't be easy to find a replacement for Nadia. | No será fácil encontrar una sustituta para Nadia.
+insist | v | insistir | Mum insisted on paying for everyone. | Mamá insistió en pagar lo de todos.
+pot | s | olla, cazuela / maceta | There's a big pot of soup on the cooker. | Hay una olla grande de sopa en el fuego.
+column | s | columna | Write the prices in the second column. | Escribe los precios en la segunda columna.
+infection | s | infección | He's off work with an ear infection. | Está de baja por una infección de oído.
+marry | v | casarse (con) | She married a sailor from Cardiff. | Se casó con un marinero de Cardiff.
+clock | s | reloj (de pared, de mesa) | The kitchen clock is ten minutes fast. | El reloj de la cocina va diez minutos adelantado.
+poem | s | poema | He wrote a short poem for their wedding. | Escribió un poema breve para su boda.
+creature | s | criatura, ser vivo | Strange creatures live at the bottom of the ocean. | En el fondo del océano viven criaturas extrañas.
+salary | s | sueldo, salario (mensual) | My salary is paid on the last Friday of the month. | Me ingresan el sueldo el último viernes de mes.
+resolve | v | resolver (un conflicto) | We resolved the problem over a cup of coffee. | Resolvimos el problema tomando un café.
+blast | s | explosión / ráfaga (de aire) | A blast of cold air came through the door. | Por la puerta entró una ráfaga de aire frío.
+arrival | s | llegada | Please ring the bell on arrival. | Toque el timbre a su llegada, por favor.
+possession | s | posesión, pertenencia | That violin is her most precious possession. | Ese violín es su posesión más preciada.
+impress | v | impresionar, causar buena impresión | He cooked paella to impress her parents. | Cocinó una paella para impresionar a los padres de ella.
+illness | s | enfermedad (estado de enfermo) | She missed a month of school through illness. | Perdió un mes de clase por enfermedad.
+translate | v | traducir | Could you translate this menu for me? | ¿Me puedes traducir esta carta?
+distribute | v | distribuir, repartir | Volunteers distribute hot meals every evening. | Unos voluntarios reparten comidas calientes todas las noches.
+pose | v | posar (para una foto) / plantear | They posed for photos in front of the fountain. | Posaron para las fotos delante de la fuente.
+shout | v | gritar (para que te oigan) | There's no need to shout, I can hear you. | No hace falta gritar, que te oigo.
+disaster | s | desastre, catástrofe | My first attempt at making bread was a disaster. | Mi primer intento de hacer pan fue un desastre.
+horror | s | horror, terror | I can't sleep after watching horror films. | No puedo dormir después de ver películas de terror.
+consistent | adj | constante, coherente (no «consistente») | He isn't brilliant, but he's very consistent. | No es brillante, pero es muy constante.
+grey | adj | gris | Our cat has very soft grey fur. | Nuestro gato tiene el pelo gris y muy suave.
+meanwhile | adv | mientras tanto | Boil the pasta. Meanwhile, chop the tomatoes. | Cuece la pasta. Mientras tanto, pica los tomates.
+naturally | adv | de forma natural / naturalmente | Let your hair dry naturally if you can. | Si puedes, deja que el pelo se seque de forma natural.
+necessarily | adv | necesariamente | Expensive doesn't necessarily mean better. | Más caro no significa necesariamente mejor.
+percentage | s | porcentaje | What percentage of your pay goes on rent? | ¿Qué porcentaje del sueldo se te va en el alquiler?
+practical | adj | práctico | High heels aren't very practical for the countryside. | Los tacones no son muy prácticos para el campo.
+primarily | adv | principalmente, ante todo | The course is primarily aimed at beginners. | El curso va dirigido principalmente a principiantes.
+regardless | adv | a pesar de todo / sin tener en cuenta | It was pouring, but we carried on regardless. | Diluviaba, pero seguimos a pesar de todo.
+sharp | adj | afilado / agudo | You need a sharp knife for tomatoes. | Para los tomates hace falta un cuchillo afilado.
+goalkeeper | s | portero, portera (de fútbol) | The goalkeeper saved two penalties in a row. | La portera paró dos penaltis seguidos.
+stable | adj | estable / cuadra, establo (s) | Make sure the ladder is stable before you climb. | Comprueba que la escalera es estable antes de subir.
+symptoms | s | síntomas | The symptoms usually disappear after three days. | Los síntomas suelen desaparecer a los tres días.
+temporary | adj | temporal, provisional | It's only a temporary job until September. | Es solo un trabajo temporal hasta septiembre.
+alien | s | extraterrestre | My son is convinced that aliens exist. | Mi hijo está convencido de que existen los extraterrestres.
+snap | v | partirse, romperse (con un chasquido) | The branch snapped under his weight. | La rama se partió bajo su peso.
+amendment | s | enmienda, modificación | They made a small amendment to the contract. | Hicieron una pequeña modificación en el contrato.
+eagle | s | águila | We watched an eagle circle above the cliffs. | Vimos un águila volar en círculos sobre los acantilados.
+avenue | s | avenida | The avenue is lined with old lime trees. | La avenida está bordeada de viejos tilos.
+soil | s | tierra (de cultivo), suelo | Roses grow well in this kind of soil. | Las rosas crecen bien en este tipo de tierra.
+carrier | s | transportista, compañía / portador | The carrier left the parcel with a neighbour. | El transportista le dejó el paquete a un vecino.
+pin | s | alfiler / chincheta | Use a pin to hold the hem in place. | Usa un alfiler para sujetar el dobladillo.
+freak | s | bicho raro / fanático (de algo) | He's a real fitness freak these days. | Últimamente es un auténtico fanático del ejercicio.
+comfort | s | comodidad / consuelo | I always choose comfort over style. | Siempre elijo la comodidad antes que el estilo.
+deck | s | cubierta (de barco) / baraja | We sat on deck and watched the dolphins. | Nos sentamos en cubierta a ver los delfines.
+translation | s | traducción | The Spanish translation is better than the original. | La traducción al español es mejor que el original.
+adjust | v | ajustar / adaptarse | You can adjust the height of the seat. | Se puede ajustar la altura del asiento.
+dish | s | plato (comida o recipiente) | My favourite dish is my gran's lamb stew. | Mi plato favorito es el guiso de cordero de mi abuela.
+pen | s | bolígrafo, boli | Can I borrow a pen to sign this? | ¿Me dejas un boli para firmar esto?
+civilian | s | civil (no militar) | He found life as a civilian rather dull. | La vida de civil le pareció bastante aburrida.
+drawback | s | inconveniente, desventaja | The only drawback of the flat is the noise. | El único inconveniente del piso es el ruido.
+clothing | s | ropa (en general, formal) | Bring warm clothing and a decent waterproof. | Trae ropa de abrigo y un buen chubasquero.
+complicated | adj | complicado | The rules of cricket are terribly complicated. | Las reglas del críquet son complicadísimas.
+confused | adj | confundido, desconcertado | I'm confused: is it today or tomorrow? | Estoy confundida: ¿es hoy o mañana?
+everyday | adj | cotidiano, de diario | These are just my everyday shoes. | Estos son simplemente mis zapatos de diario.
+extent | s | alcance, medida, grado | To some extent, I agree with you. | Hasta cierto punto, estoy de acuerdo contigo.
+healthcare | s | asistencia sanitaria, sanidad | Everyone should have access to good healthcare. | Todo el mundo debería tener acceso a una buena sanidad.
+immigration | s | inmigración | There was a long queue at immigration. | Había una cola larguísima en el control de inmigración.
+impressive | adj | impresionante | The view from the tower is really impressive. | La vista desde la torre es realmente impresionante.
+membership | s | condición de socio, afiliación | My gym membership runs out this month. | Este mes se me acaba el abono del gimnasio.
+parking | s | aparcamiento (acción o espacio) | Parking is a nightmare on market days. | Aparcar es una pesadilla los días de mercado.
+recognition | s | reconocimiento | She deserves recognition for all her hard work. | Merece un reconocimiento por todo su esfuerzo.
+reputation | s | reputación, fama | The café has a reputation for its scones. | La cafetería tiene fama por sus scones.
+shortly | adv | en breve, dentro de poco | The doctor will be with you shortly. | El médico le atenderá en breve.
+strongly | adv | firmemente, encarecidamente | I strongly recommend booking a table. | Recomiendo encarecidamente reservar mesa.
+sequence | s | secuencia, orden | Follow the steps in the correct sequence. | Sigue los pasos en el orden correcto.
+desert | s | desierto | Nights in the desert can be freezing. | Las noches en el desierto pueden ser gélidas.
+walker | s | senderista, caminante | The pub is popular with walkers and cyclists. | El pub tiene éxito entre senderistas y ciclistas.
+regret | v | arrepentirse de, lamentar | I regret selling my old camera. | Me arrepiento de haber vendido mi vieja cámara.
+sacrifice | s | sacrificio | They made many sacrifices to buy that house. | Hicieron muchos sacrificios para comprar esa casa.
+mortgage | s | hipoteca | We've nearly paid off the mortgage. | Ya casi hemos terminado de pagar la hipoteca.
+predict | v | predecir, pronosticar | Nobody could have predicted such a warm winter. | Nadie podría haber predicho un invierno tan cálido.
+mechanism | s | mecanismo | The mechanism inside the clock is tiny. | El mecanismo de dentro del reloj es diminuto.
+elite | s | élite | Skiing was once only for the elite. | Esquiar era antes solo para la élite.
+alarm | s | alarma / despertador | I set my alarm for half past six. | Puse el despertador a las seis y media.
+clip | s | clip (de papel o vídeo), pinza | She sent me a clip of her cat dancing. | Me mandó un clip de su gato bailando.
+friendship | s | amistad (la relación) | Their friendship began on a school trip. | Su amistad empezó en una excursión del colegio.
+import | v | importar (del extranjero) | Britain imports most of its bananas. | Gran Bretaña importa la mayoría de sus plátanos.
+assign | v | asignar | We were assigned seats at opposite ends. | Nos asignaron asientos en extremos opuestos.
+colleague | s | compañero de trabajo (no «colega») | A colleague gave me a lift to the station. | Un compañero de trabajo me llevó a la estación.
+resort | s | centro turístico (de playa, de esquí) | We stayed at a quiet seaside resort in Cornwall. | Nos alojamos en un tranquilo centro turístico de la costa de Cornualles.
+essay | s | redacción, trabajo (académico), ensayo | I've got to hand in my history essay tomorrow. | Mañana tengo que entregar el trabajo de Historia.
+uniform | s | uniforme | Do you have to wear a uniform at work? | ¿Tienes que llevar uniforme en el trabajo?
+alliance | s | alianza | The two schools formed an alliance to save money. | Los dos colegios formaron una alianza para ahorrar.
+genetic | adj | genético | The condition is genetic, so we were all tested. | La enfermedad es genética, así que nos hicieron pruebas a todos.

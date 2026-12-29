@@ -1,86 +1,1892 @@
 {
  "cities": {
-  "london":{"n":"London","es":"Londres","reg":"London","ll":[-0.177,51.516],"lbl":"t","fact":"Su metro, inaugurado en 1863, es el más antiguo del mundo y todos lo llaman *the Tube*. Tu tren sale de Paddington, la estación que da nombre al oso del cuento.","clue":"Tiene el metro más antiguo del mundo, y sus vecinos lo llaman «the Tube»."},
-  "windsor":{"n":"Windsor","es":"Windsor","reg":"South East","ll":[-0.610,51.483],"lbl":"t","fact":"Su castillo, fundado por Guillermo el Conquistador, es el castillo habitado más grande del mundo. La familia real cambió su apellido alemán por el de esta ciudad en 1917.","clue":"La familia real británica tomó su apellido del castillo de esta ciudad."},
-  "reading":{"n":"Reading","es":"Reading","reg":"South East","ll":[-0.972,51.459],"lbl":"b","fact":"Se pronuncia *redding*, no como el verbo leer. Oscar Wilde estuvo preso aquí y escribió sobre su cárcel; hoy es famosa por su festival de música de agosto.","clue":"Se escribe como «leyendo», pero se pronuncia «redding»."},
-  "oxford":{"n":"Oxford","es":"Oxford","reg":"South East","ll":[-1.270,51.753],"lbl":"r","fact":"Tiene la universidad más antigua del mundo anglosajón: ya se daban clases en 1096. En sus *colleges* se rodaron escenas de Harry Potter, y Tolkien y C. S. Lewis se reunían en uno de sus pubs.","clue":"Tiene la universidad más antigua del mundo de habla inglesa."},
-  "moreton":{"n":"Moreton-in-Marsh","es":"Moreton-in-Marsh","reg":"South West","ll":[-1.700,51.992],"lbl":"r","fact":"Es la puerta de los Cotswolds, colinas llenas de pueblos de piedra color miel. Cada martes monta uno de los mercados al aire libre más grandes de la zona.","clue":"Pueblo de piedra color miel, puerta de los Cotswolds, con mercado los martes."},
-  "worcester":{"n":"Worcester","es":"Worcester","reg":"West Midlands","ll":[-2.221,52.195],"lbl":"t","fact":"Se pronuncia *wúster*: se come media palabra. De aquí es la salsa que en España llamamos Perrins, que se fabrica en la ciudad desde el siglo XIX.","clue":"De aquí es la salsa Perrins, y su nombre se pronuncia «wúster»."},
-  "bath":{"n":"Bath","es":"Bath","reg":"South West","ll":[-2.357,51.378],"lbl":"b","fact":"Los romanos construyeron aquí unas termas sobre las únicas aguas realmente calientes de Gran Bretaña. Es Patrimonio de la Humanidad, y Jane Austen vivió en ella unos años.","clue":"Su nombre significa «baño»: los romanos levantaron aquí unas termas."},
-  "bristol":{"n":"Bristol","es":"Bristol","reg":"South West","ll":[-2.581,51.449],"lbl":"t","fact":"Es la ciudad de Banksy y del puente colgante de Clifton, sobre un cañón de más de setenta metros. Brunel diseñó aquí su estación, Temple Meads, y el barco SS Great Britain.","clue":"Ciudad de Banksy y del puente colgante de Clifton."},
-  "exeter":{"n":"Exeter","es":"Exeter","reg":"South West","ll":[-3.543,50.729],"lbl":"r","fact":"Su catedral tiene la bóveda gótica continua más larga del mundo. Bajo el centro se pueden recorrer unos pasadizos medievales que llevaban agua limpia a la ciudad.","clue":"Su catedral tiene la bóveda gótica continua más larga del mundo."},
-  "plymouth":{"n":"Plymouth","es":"Plymouth","reg":"South West","ll":[-4.143,50.378],"lbl":"b","fact":"De su puerto zarpó el Mayflower hacia América en 1620. Cuenta la leyenda que Drake terminó aquí su partida de bolos antes de salir a enfrentarse a la Armada española.","clue":"De aquí zarpó el Mayflower hacia América en 1620."},
-  "penzance":{"n":"Penzance","es":"Penzance","reg":"South West","ll":[-5.533,50.122],"lbl":"r","fact":"Es la última estación del suroeste, en Cornualles, la tierra de las leyendas de piratas y del rey Arturo. Al lado está St Michael's Mount, una isla a la que se llega andando con marea baja.","clue":"Final de la línea en Cornualles, junto a una isla a la que se va andando con marea baja."},
-  "brighton":{"n":"Brighton","es":"Brighton","reg":"South East","ll":[-0.141,50.829],"lbl":"b","fact":"Su palacio, el Royal Pavilion, parece traído de la India. Tiene playa de piedras, un muelle con atracciones y uno de los Prides más grandes del país.","clue":"Playa de piedras, un muelle con atracciones y un palacio que parece indio."},
-  "hastings":{"n":"Hastings","es":"Hastings","reg":"South East","ll":[0.576,50.858],"lbl":"b","fact":"Da nombre a la batalla de 1066 en la que los normandos conquistaron Inglaterra. Desde entonces el inglés está lleno de palabras francesas.","clue":"Da nombre a la batalla de 1066 que llenó el inglés de palabras francesas."},
-  "dover":{"n":"Dover","es":"Dover","reg":"South East","ll":[1.305,51.126],"lbl":"b","fact":"Sus acantilados blancos de creta son lo primero que se ve de Inglaterra al llegar en ferry. Francia está a unos 33 kilómetros: en días claros se distingue la costa.","clue":"Acantilados blancos, y Francia a la vista en los días claros."},
-  "canterbury":{"n":"Canterbury","es":"Canterbury","reg":"South East","ll":[1.076,51.276],"lbl":"t","fact":"Su catedral es la sede de la Iglesia anglicana. Los peregrinos de Chaucer venían aquí contando cuentos, en uno de los primeros grandes libros escritos en inglés.","clue":"Los peregrinos de Chaucer viajaban a su catedral contando cuentos."},
-  "cambridge":{"n":"Cambridge","es":"Cambridge","reg":"East of England","ll":[0.137,52.194],"lbl":"l","fact":"En el pub The Eagle se anunció que se había descubierto la estructura del ADN. Los estudiantes recorren el río en *punts*, barcas planas que se empujan con una pértiga.","clue":"Aquí se pasea en «punt» por el río y se descubrió la estructura del ADN."},
-  "norwich":{"n":"Norwich","es":"Norwich","reg":"East of England","ll":[1.306,52.627],"lbl":"t","fact":"Se pronuncia *nórich*. Conserva más de treinta iglesias medievales, y fue la primera ciudad inglesa nombrada Ciudad de la Literatura por la UNESCO.","clue":"Primera Ciudad de la Literatura UNESCO de Inglaterra; la «w» de su nombre no suena."},
-  "stratford":{"n":"Stratford-upon-Avon","es":"Stratford-upon-Avon","reg":"West Midlands","ll":[-1.716,52.194],"lbl":"b","fact":"Aquí nació y está enterrado Shakespeare. La Royal Shakespeare Company representa sus obras junto al río Avon.","clue":"Aquí nació y está enterrado William Shakespeare."},
-  "birmingham":{"n":"Birmingham","es":"Birmingham","reg":"West Midlands","ll":[-1.899,52.478],"lbl":"l","fact":"Es la segunda ciudad del país y presume de tener más kilómetros de canales que Venecia. En sus barrios nació el *balti*, un curry muy británico, y a su gente se la llama *brummies*.","clue":"Segunda ciudad del país: presume de más canales que Venecia."},
-  "nottingham":{"n":"Nottingham","es":"Nottingham","reg":"East Midlands","ll":[-1.146,52.947],"lbl":"b","fact":"La ciudad de Robin Hood y del malvado sheriff. Bajo sus calles hay cientos de cuevas excavadas en la arenisca, y algunos pubs las usan de bodega.","clue":"La ciudad del sheriff que perseguía a Robin Hood."},
-  "lincoln":{"n":"Lincoln","es":"Lincoln","reg":"East Midlands","ll":[-0.540,53.226],"lbl":"r","fact":"De su catedral gótica se cuenta que fue el edificio más alto del mundo durante más de dos siglos, hasta que cayó la aguja. Para llegar a ella hay que subir una calle llamada, con razón, Steep Hill.","clue":"Se dice que su catedral fue el edificio más alto del mundo hasta que cayó la aguja."},
-  "sheffield":{"n":"Sheffield","es":"Sheffield","reg":"Yorkshire and the Humber","ll":[-1.462,53.378],"lbl":"t","fact":"La ciudad del acero: aquí se desarrolló el acero inoxidable en 1913. También es tierra de bandas, como Pulp y Arctic Monkeys, y tiene un trozo del Peak District dentro del municipio.","clue":"La ciudad del acero inoxidable, y de Pulp y Arctic Monkeys."},
-  "liverpool":{"n":"Liverpool","es":"Liverpool","reg":"North West","ll":[-2.978,53.407],"lbl":"b","fact":"Los Beatles tocaron casi trescientas veces en The Cavern. En 1830 se inauguró la línea a Manchester, la primera del mundo entre dos ciudades con trenes de vapor y horario.","clue":"La ciudad de los Beatles, junto al río Mersey."},
-  "manchester":{"n":"Manchester","es":"Mánchester","reg":"North West","ll":[-2.231,53.477],"lbl":"b","fact":"La primera gran ciudad industrial del mundo; la llamaban *Cottonopolis* por el algodón. La abeja obrera es su símbolo: búscala en papeleras, bolardos y murales.","clue":"La llamaban «Cottonopolis» y su símbolo es una abeja obrera."},
-  "hebden":{"n":"Hebden Bridge","es":"Hebden Bridge","reg":"Yorkshire and the Humber","ll":[-2.009,53.738],"lbl":"t","fact":"Antiguo pueblo textil encajado en un valle tan estrecho que construyeron las casas unas encima de otras. Hoy es un pueblo de artistas, cafés y senderistas.","clue":"Pueblo textil en un valle tan estrecho que las casas se apilan unas sobre otras."},
-  "leeds":{"n":"Leeds","es":"Leeds","reg":"Yorkshire and the Humber","ll":[-1.547,53.795],"lbl":"b","fact":"Creció con la lana y hoy es famosa por sus galerías comerciales victorianas. En ella nació Marks & Spencer, que empezó como un puesto de mercado en 1884.","clue":"Marks & Spencer empezó aquí como un puesto de mercado."},
-  "york":{"n":"York","es":"York","reg":"Yorkshire and the Humber","ll":[-1.093,53.958],"lbl":"r","fact":"Los vikingos la llamaban Jórvík, y por eso muchas calles acaban en *-gate* («calle»). Tiene murallas, una de las mayores catedrales góticas del norte de Europa y el Museo Nacional del Ferrocarril.","clue":"Los vikingos la llamaban Jórvík; tiene murallas y el Museo Nacional del Ferrocarril."},
-  "durham":{"n":"Durham","es":"Durham","reg":"North East","ll":[-1.582,54.779],"lbl":"r","fact":"Se pronuncia *dárram*. Su catedral normanda, sobre un meandro del río Wear, fue pionera en cubrir una nave con bóvedas de crucería de piedra. El castillo es una residencia de estudiantes.","clue":"Catedral normanda sobre un meandro, y un castillo donde viven estudiantes."},
-  "newcastle":{"n":"Newcastle","es":"Newcastle","reg":"North East","ll":[-1.617,54.968],"lbl":"t","fact":"Sus vecinos, los *geordies*, tienen uno de los acentos más queridos del país. Siete puentes cruzan el Tyne, entre ellos uno para peatones que se inclina para dejar pasar los barcos.","clue":"La ciudad de los «geordies» y de los siete puentes sobre el Tyne."},
-  "hexham":{"n":"Hexham","es":"Hexham","reg":"North East","ll":[-2.095,54.973],"lbl":"b","fact":"Pueblo con abadía junto al Muro de Adriano, los 117 kilómetros de muralla que marcaron la frontera norte del Imperio romano.","clue":"Pueblo con abadía, base para visitar el Muro de Adriano."},
-  "carlisle":{"n":"Carlisle","es":"Carlisle","reg":"North West","ll":[-2.933,54.891],"lbl":"l","fact":"Última ciudad antes de Escocia. Su castillo sufrió más asedios que casi ningún otro del país, y por la zona cabalgaban los *Border Reivers*, clanes de ladrones de ganado.","clue":"Última ciudad inglesa antes de Escocia, con un castillo asediado muchas veces."},
-  "penrith":{"n":"Penrith","es":"Penrith","reg":"North West","ll":[-2.758,54.662],"lbl":"r","fact":"Pueblo de arenisca roja, puerta norte del Distrito de los Lagos. Cerca está Long Meg and Her Daughters, uno de los círculos de piedras más grandes de Inglaterra.","clue":"Pueblo de arenisca roja, puerta norte de los Lagos, junto a un gran círculo de piedras."},
-  "windermere":{"n":"Windermere","es":"Windermere","reg":"North West","ll":[-2.904,54.380],"lbl":"l","fact":"Está junto al lago natural más grande de Inglaterra. Aquí cerca vivieron el poeta Wordsworth y Beatrix Potter, la autora de Peter Rabbit, que dejó sus granjas al National Trust.","clue":"Junto al lago natural más grande de Inglaterra, tierra de Beatrix Potter."}
+  "london": {
+   "n": "London",
+   "es": "Londres",
+   "reg": "London",
+   "ll": [
+    -0.177,
+    51.516
+   ],
+   "lbl": "t",
+   "fact": "Su metro, inaugurado en 1863, es el más antiguo del mundo y todos lo llaman *the Tube*. Tu tren sale de Paddington, la estación que da nombre al oso del cuento.",
+   "clue": "Tiene el metro más antiguo del mundo, y sus vecinos lo llaman «the Tube»."
+  },
+  "windsor": {
+   "n": "Windsor",
+   "es": "Windsor",
+   "reg": "South East",
+   "ll": [
+    -0.61,
+    51.483
+   ],
+   "lbl": "t",
+   "fact": "Su castillo, fundado por Guillermo el Conquistador, es el castillo habitado más grande del mundo. La familia real cambió su apellido alemán por el de esta ciudad en 1917.",
+   "clue": "La familia real británica tomó su apellido del castillo de esta ciudad."
+  },
+  "reading": {
+   "n": "Reading",
+   "es": "Reading",
+   "reg": "South East",
+   "ll": [
+    -0.972,
+    51.459
+   ],
+   "lbl": "b",
+   "fact": "Se pronuncia *redding*, no como el verbo leer. Oscar Wilde estuvo preso aquí y escribió sobre su cárcel; hoy es famosa por su festival de música de agosto.",
+   "clue": "Se escribe como «leyendo», pero se pronuncia «redding»."
+  },
+  "oxford": {
+   "n": "Oxford",
+   "es": "Oxford",
+   "reg": "South East",
+   "ll": [
+    -1.27,
+    51.753
+   ],
+   "lbl": "r",
+   "fact": "Tiene la universidad más antigua del mundo anglosajón: ya se daban clases en 1096. En sus *colleges* se rodaron escenas de Harry Potter, y Tolkien y C. S. Lewis se reunían en uno de sus pubs.",
+   "clue": "Tiene la universidad más antigua del mundo de habla inglesa."
+  },
+  "moreton": {
+   "n": "Moreton-in-Marsh",
+   "es": "Moreton-in-Marsh",
+   "reg": "South West",
+   "ll": [
+    -1.7,
+    51.992
+   ],
+   "lbl": "r",
+   "fact": "Es la puerta de los Cotswolds, colinas llenas de pueblos de piedra color miel. Cada martes monta uno de los mercados al aire libre más grandes de la zona.",
+   "clue": "Pueblo de piedra color miel, puerta de los Cotswolds, con mercado los martes."
+  },
+  "worcester": {
+   "n": "Worcester",
+   "es": "Worcester",
+   "reg": "West Midlands",
+   "ll": [
+    -2.221,
+    52.195
+   ],
+   "lbl": "t",
+   "fact": "Se pronuncia *wúster*: se come media palabra. De aquí es la salsa que en España llamamos Perrins, que se fabrica en la ciudad desde el siglo XIX.",
+   "clue": "De aquí es la salsa Perrins, y su nombre se pronuncia «wúster»."
+  },
+  "bath": {
+   "n": "Bath",
+   "es": "Bath",
+   "reg": "South West",
+   "ll": [
+    -2.357,
+    51.378
+   ],
+   "lbl": "b",
+   "fact": "Los romanos construyeron aquí unas termas sobre las únicas aguas realmente calientes de Gran Bretaña. Es Patrimonio de la Humanidad, y Jane Austen vivió en ella unos años.",
+   "clue": "Su nombre significa «baño»: los romanos levantaron aquí unas termas."
+  },
+  "bristol": {
+   "n": "Bristol",
+   "es": "Bristol",
+   "reg": "South West",
+   "ll": [
+    -2.581,
+    51.449
+   ],
+   "lbl": "t",
+   "fact": "Es la ciudad de Banksy y del puente colgante de Clifton, sobre un cañón de más de setenta metros. Brunel diseñó aquí su estación, Temple Meads, y el barco SS Great Britain.",
+   "clue": "Ciudad de Banksy y del puente colgante de Clifton."
+  },
+  "exeter": {
+   "n": "Exeter",
+   "es": "Exeter",
+   "reg": "South West",
+   "ll": [
+    -3.543,
+    50.729
+   ],
+   "lbl": "r",
+   "fact": "Su catedral tiene la bóveda gótica continua más larga del mundo. Bajo el centro se pueden recorrer unos pasadizos medievales que llevaban agua limpia a la ciudad.",
+   "clue": "Su catedral tiene la bóveda gótica continua más larga del mundo."
+  },
+  "plymouth": {
+   "n": "Plymouth",
+   "es": "Plymouth",
+   "reg": "South West",
+   "ll": [
+    -4.143,
+    50.378
+   ],
+   "lbl": "b",
+   "fact": "De su puerto zarpó el Mayflower hacia América en 1620. Cuenta la leyenda que Drake terminó aquí su partida de bolos antes de salir a enfrentarse a la Armada española.",
+   "clue": "De aquí zarpó el Mayflower hacia América en 1620."
+  },
+  "penzance": {
+   "n": "Penzance",
+   "es": "Penzance",
+   "reg": "South West",
+   "ll": [
+    -5.533,
+    50.122
+   ],
+   "lbl": "r",
+   "fact": "Es la última estación del suroeste, en Cornualles, la tierra de las leyendas de piratas y del rey Arturo. Al lado está St Michael's Mount, una isla a la que se llega andando con marea baja.",
+   "clue": "Final de la línea en Cornualles, junto a una isla a la que se va andando con marea baja."
+  },
+  "brighton": {
+   "n": "Brighton",
+   "es": "Brighton",
+   "reg": "South East",
+   "ll": [
+    -0.141,
+    50.829
+   ],
+   "lbl": "b",
+   "fact": "Su palacio, el Royal Pavilion, parece traído de la India. Tiene playa de piedras, un muelle con atracciones y uno de los Prides más grandes del país.",
+   "clue": "Playa de piedras, un muelle con atracciones y un palacio que parece indio."
+  },
+  "hastings": {
+   "n": "Hastings",
+   "es": "Hastings",
+   "reg": "South East",
+   "ll": [
+    0.576,
+    50.858
+   ],
+   "lbl": "b",
+   "fact": "Da nombre a la batalla de 1066 en la que los normandos conquistaron Inglaterra. Desde entonces el inglés está lleno de palabras francesas.",
+   "clue": "Da nombre a la batalla de 1066 que llenó el inglés de palabras francesas."
+  },
+  "dover": {
+   "n": "Dover",
+   "es": "Dover",
+   "reg": "South East",
+   "ll": [
+    1.305,
+    51.126
+   ],
+   "lbl": "b",
+   "fact": "Sus acantilados blancos de creta son lo primero que se ve de Inglaterra al llegar en ferry. Francia está a unos 33 kilómetros: en días claros se distingue la costa.",
+   "clue": "Acantilados blancos, y Francia a la vista en los días claros."
+  },
+  "canterbury": {
+   "n": "Canterbury",
+   "es": "Canterbury",
+   "reg": "South East",
+   "ll": [
+    1.076,
+    51.276
+   ],
+   "lbl": "t",
+   "fact": "Su catedral es la sede de la Iglesia anglicana. Los peregrinos de Chaucer venían aquí contando cuentos, en uno de los primeros grandes libros escritos en inglés.",
+   "clue": "Los peregrinos de Chaucer viajaban a su catedral contando cuentos."
+  },
+  "cambridge": {
+   "n": "Cambridge",
+   "es": "Cambridge",
+   "reg": "East of England",
+   "ll": [
+    0.137,
+    52.194
+   ],
+   "lbl": "l",
+   "fact": "En el pub The Eagle se anunció que se había descubierto la estructura del ADN. Los estudiantes recorren el río en *punts*, barcas planas que se empujan con una pértiga.",
+   "clue": "Aquí se pasea en «punt» por el río y se descubrió la estructura del ADN."
+  },
+  "norwich": {
+   "n": "Norwich",
+   "es": "Norwich",
+   "reg": "East of England",
+   "ll": [
+    1.306,
+    52.627
+   ],
+   "lbl": "t",
+   "fact": "Se pronuncia *nórich*. Conserva más de treinta iglesias medievales, y fue la primera ciudad inglesa nombrada Ciudad de la Literatura por la UNESCO.",
+   "clue": "Primera Ciudad de la Literatura UNESCO de Inglaterra; la «w» de su nombre no suena."
+  },
+  "stratford": {
+   "n": "Stratford-upon-Avon",
+   "es": "Stratford-upon-Avon",
+   "reg": "West Midlands",
+   "ll": [
+    -1.716,
+    52.194
+   ],
+   "lbl": "b",
+   "fact": "Aquí nació y está enterrado Shakespeare. La Royal Shakespeare Company representa sus obras junto al río Avon.",
+   "clue": "Aquí nació y está enterrado William Shakespeare."
+  },
+  "birmingham": {
+   "n": "Birmingham",
+   "es": "Birmingham",
+   "reg": "West Midlands",
+   "ll": [
+    -1.899,
+    52.478
+   ],
+   "lbl": "l",
+   "fact": "Es la segunda ciudad del país y presume de tener más kilómetros de canales que Venecia. En sus barrios nació el *balti*, un curry muy británico, y a su gente se la llama *brummies*.",
+   "clue": "Segunda ciudad del país: presume de más canales que Venecia."
+  },
+  "nottingham": {
+   "n": "Nottingham",
+   "es": "Nottingham",
+   "reg": "East Midlands",
+   "ll": [
+    -1.146,
+    52.947
+   ],
+   "lbl": "b",
+   "fact": "La ciudad de Robin Hood y del malvado sheriff. Bajo sus calles hay cientos de cuevas excavadas en la arenisca, y algunos pubs las usan de bodega.",
+   "clue": "La ciudad del sheriff que perseguía a Robin Hood."
+  },
+  "lincoln": {
+   "n": "Lincoln",
+   "es": "Lincoln",
+   "reg": "East Midlands",
+   "ll": [
+    -0.54,
+    53.226
+   ],
+   "lbl": "r",
+   "fact": "De su catedral gótica se cuenta que fue el edificio más alto del mundo durante más de dos siglos, hasta que cayó la aguja. Para llegar a ella hay que subir una calle llamada, con razón, Steep Hill.",
+   "clue": "Se dice que su catedral fue el edificio más alto del mundo hasta que cayó la aguja."
+  },
+  "sheffield": {
+   "n": "Sheffield",
+   "es": "Sheffield",
+   "reg": "Yorkshire and the Humber",
+   "ll": [
+    -1.462,
+    53.378
+   ],
+   "lbl": "t",
+   "fact": "La ciudad del acero: aquí se desarrolló el acero inoxidable en 1913. También es tierra de bandas, como Pulp y Arctic Monkeys, y tiene un trozo del Peak District dentro del municipio.",
+   "clue": "La ciudad del acero inoxidable, y de Pulp y Arctic Monkeys."
+  },
+  "liverpool": {
+   "n": "Liverpool",
+   "es": "Liverpool",
+   "reg": "North West",
+   "ll": [
+    -2.978,
+    53.407
+   ],
+   "lbl": "b",
+   "fact": "Los Beatles tocaron casi trescientas veces en The Cavern. En 1830 se inauguró la línea a Manchester, la primera del mundo entre dos ciudades con trenes de vapor y horario.",
+   "clue": "La ciudad de los Beatles, junto al río Mersey."
+  },
+  "manchester": {
+   "n": "Manchester",
+   "es": "Mánchester",
+   "reg": "North West",
+   "ll": [
+    -2.231,
+    53.477
+   ],
+   "lbl": "b",
+   "fact": "La primera gran ciudad industrial del mundo; la llamaban *Cottonopolis* por el algodón. La abeja obrera es su símbolo: búscala en papeleras, bolardos y murales.",
+   "clue": "La llamaban «Cottonopolis» y su símbolo es una abeja obrera."
+  },
+  "hebden": {
+   "n": "Hebden Bridge",
+   "es": "Hebden Bridge",
+   "reg": "Yorkshire and the Humber",
+   "ll": [
+    -2.009,
+    53.738
+   ],
+   "lbl": "t",
+   "fact": "Antiguo pueblo textil encajado en un valle tan estrecho que construyeron las casas unas encima de otras. Hoy es un pueblo de artistas, cafés y senderistas.",
+   "clue": "Pueblo textil en un valle tan estrecho que las casas se apilan unas sobre otras."
+  },
+  "leeds": {
+   "n": "Leeds",
+   "es": "Leeds",
+   "reg": "Yorkshire and the Humber",
+   "ll": [
+    -1.547,
+    53.795
+   ],
+   "lbl": "b",
+   "fact": "Creció con la lana y hoy es famosa por sus galerías comerciales victorianas. En ella nació Marks & Spencer, que empezó como un puesto de mercado en 1884.",
+   "clue": "Marks & Spencer empezó aquí como un puesto de mercado."
+  },
+  "york": {
+   "n": "York",
+   "es": "York",
+   "reg": "Yorkshire and the Humber",
+   "ll": [
+    -1.093,
+    53.958
+   ],
+   "lbl": "r",
+   "fact": "Los vikingos la llamaban Jórvík, y por eso muchas calles acaban en *-gate* («calle»). Tiene murallas, una de las mayores catedrales góticas del norte de Europa y el Museo Nacional del Ferrocarril.",
+   "clue": "Los vikingos la llamaban Jórvík; tiene murallas y el Museo Nacional del Ferrocarril."
+  },
+  "durham": {
+   "n": "Durham",
+   "es": "Durham",
+   "reg": "North East",
+   "ll": [
+    -1.582,
+    54.779
+   ],
+   "lbl": "r",
+   "fact": "Se pronuncia *dárram*. Su catedral normanda, sobre un meandro del río Wear, fue pionera en cubrir una nave con bóvedas de crucería de piedra. El castillo es una residencia de estudiantes.",
+   "clue": "Catedral normanda sobre un meandro, y un castillo donde viven estudiantes."
+  },
+  "newcastle": {
+   "n": "Newcastle",
+   "es": "Newcastle",
+   "reg": "North East",
+   "ll": [
+    -1.617,
+    54.968
+   ],
+   "lbl": "t",
+   "fact": "Sus vecinos, los *geordies*, tienen uno de los acentos más queridos del país. Siete puentes cruzan el Tyne, entre ellos uno para peatones que se inclina para dejar pasar los barcos.",
+   "clue": "La ciudad de los «geordies» y de los siete puentes sobre el Tyne."
+  },
+  "hexham": {
+   "n": "Hexham",
+   "es": "Hexham",
+   "reg": "North East",
+   "ll": [
+    -2.095,
+    54.973
+   ],
+   "lbl": "b",
+   "fact": "Pueblo con abadía junto al Muro de Adriano, los 117 kilómetros de muralla que marcaron la frontera norte del Imperio romano.",
+   "clue": "Pueblo con abadía, base para visitar el Muro de Adriano."
+  },
+  "carlisle": {
+   "n": "Carlisle",
+   "es": "Carlisle",
+   "reg": "North West",
+   "ll": [
+    -2.933,
+    54.891
+   ],
+   "lbl": "l",
+   "fact": "Última ciudad antes de Escocia. Su castillo sufrió más asedios que casi ningún otro del país, y por la zona cabalgaban los *Border Reivers*, clanes de ladrones de ganado.",
+   "clue": "Última ciudad inglesa antes de Escocia, con un castillo asediado muchas veces."
+  },
+  "penrith": {
+   "n": "Penrith",
+   "es": "Penrith",
+   "reg": "North West",
+   "ll": [
+    -2.758,
+    54.662
+   ],
+   "lbl": "r",
+   "fact": "Pueblo de arenisca roja, puerta norte del Distrito de los Lagos. Cerca está Long Meg and Her Daughters, uno de los círculos de piedras más grandes de Inglaterra.",
+   "clue": "Pueblo de arenisca roja, puerta norte de los Lagos, junto a un gran círculo de piedras."
+  },
+  "windermere": {
+   "n": "Windermere",
+   "es": "Windermere",
+   "reg": "North West",
+   "ll": [
+    -2.904,
+    54.38
+   ],
+   "lbl": "l",
+   "fact": "Está junto al lago natural más grande de Inglaterra. Aquí cerca vivieron el poeta Wordsworth y Beatrix Potter, la autora de Peter Rabbit, que dejó sus granjas al National Trust.",
+   "clue": "Junto al lago natural más grande de Inglaterra, tierra de Beatrix Potter."
+  },
+  "scarborough": {
+   "n": "Scarborough",
+   "es": "Scarborough",
+   "reg": "Yorkshire and the Humber",
+   "ll": [
+    -0.406,
+    54.28
+   ],
+   "lbl": "t",
+   "fact": "Uno de los primeros destinos de playa del país: la gente venía a beber sus aguas y a bañarse por salud desde el siglo XVII. Aquí está enterrada Anne Brontë, la menor de las hermanas escritoras.",
+   "clue": "Playa con castillo donde está enterrada Anne Brontë."
+  },
+  "beverley": {
+   "n": "Beverley",
+   "es": "Beverley",
+   "reg": "Yorkshire and the Humber",
+   "ll": [
+    -0.423,
+    53.842
+   ],
+   "lbl": "l",
+   "fact": "Su iglesia, Beverley Minster, es tan grande y tan fina que muchas catedrales la envidiarían. Tiene dos plazas de mercado con nombre de día: *Saturday Market* y *Wednesday Market*.",
+   "clue": "Tiene dos plazas llamadas Mercado del Sábado y Mercado del Miércoles."
+  },
+  "hull": {
+   "n": "Hull",
+   "es": "Hull",
+   "reg": "Yorkshire and the Humber",
+   "ll": [
+    -0.346,
+    53.744
+   ],
+   "lbl": "r",
+   "fact": "Es la única ciudad del país con cabinas de teléfono color crema, porque tuvo compañía propia. El poeta Philip Larkin dirigió durante treinta años la biblioteca de su universidad.",
+   "clue": "La ciudad de las cabinas de teléfono color crema."
+  },
+  "middlesbrough": {
+   "n": "Middlesbrough",
+   "es": "Middlesbrough",
+   "reg": "North East",
+   "ll": [
+    -1.235,
+    54.579
+   ],
+   "lbl": "t",
+   "fact": "Del acero de esta ciudad se hizo buena parte del puente de la bahía de Sídney. Su Transporter Bridge, de 1911, cruzaba los coches en una barquilla colgante. El capitán Cook nació aquí al lado.",
+   "clue": "De su acero está hecho buena parte del puente de Sídney."
+  },
+  "whitby": {
+   "n": "Whitby",
+   "es": "Whitby",
+   "reg": "Yorkshire and the Humber",
+   "ll": [
+    -0.615,
+    54.484
+   ],
+   "lbl": "r",
+   "fact": "Bram Stoker situó aquí el desembarco de Drácula. Para llegar a las ruinas de la abadía hay que subir 199 escalones, y cada año la ciudad se llena de góticos en su festival.",
+   "clue": "Aquí desembarca Drácula, bajo una abadía en ruinas."
+  },
+  "lancaster": {
+   "n": "Lancaster",
+   "es": "Lancaster",
+   "reg": "North West",
+   "ll": [
+    -2.807,
+    54.049
+   ],
+   "lbl": "l",
+   "fact": "Su castillo fue cárcel hasta 2011. En él se celebró en 1612 el juicio de las brujas de Pendle, el más famoso de Inglaterra.",
+   "clue": "En su castillo, que fue cárcel hasta 2011, se juzgó a las brujas de Pendle."
+  },
+  "blackpool": {
+   "n": "Blackpool",
+   "es": "Blackpool",
+   "reg": "North West",
+   "ll": [
+    -3.049,
+    53.822
+   ],
+   "lbl": "l",
+   "fact": "Su torre, de 1894, se inspiró en la Eiffel. Fue la playa de los obreros del norte, y todavía cada otoño enciende kilómetros de luces, las *Illuminations*.",
+   "clue": "Playa con una torre inspirada en la Eiffel y kilómetros de luces en otoño."
+  },
+  "chester": {
+   "n": "Chester",
+   "es": "Chester",
+   "reg": "North West",
+   "ll": [
+    -2.879,
+    53.197
+   ],
+   "lbl": "l",
+   "fact": "Conserva el circuito completo de murallas, de origen romano. Sus *Rows* son galerías comerciales medievales de dos pisos: un centro comercial de hace setecientos años.",
+   "clue": "Murallas completas y tiendas medievales en dos pisos, las «Rows»."
+  },
+  "shrewsbury": {
+   "n": "Shrewsbury",
+   "es": "Shrewsbury",
+   "reg": "West Midlands",
+   "ll": [
+    -2.75,
+    52.712
+   ],
+   "lbl": "r",
+   "fact": "Aquí nació Charles Darwin. Los propios vecinos discuten si se dice *shrows-bury* o *shroos-bury*. Muy cerca está Ironbridge, con el primer gran puente de hierro del mundo.",
+   "clue": "Ciudad natal de Darwin, cerca del primer gran puente de hierro."
+  },
+  "ludlow": {
+   "n": "Ludlow",
+   "es": "Ludlow",
+   "reg": "West Midlands",
+   "ll": [
+    -2.716,
+    52.371
+   ],
+   "lbl": "r",
+   "fact": "Pueblo de castillo y casas de entramado de madera, conocido por lo bien que se come. Su festival gastronómico, uno de los pioneros del país, se celebra en el castillo.",
+   "clue": "Pueblo con castillo famoso por lo bien que se come."
+  },
+  "hereford": {
+   "n": "Hereford",
+   "es": "Hereford",
+   "reg": "West Midlands",
+   "ll": [
+    -2.708,
+    52.061
+   ],
+   "lbl": "l",
+   "fact": "Su catedral guarda el *Mappa Mundi*, el mayor mapa medieval que se conserva, y una biblioteca con los libros encadenados. Alrededor, manzanos: es tierra de sidra.",
+   "clue": "Guarda el mayor mapa medieval del mundo y una biblioteca encadenada."
+  },
+  "gloucester": {
+   "n": "Gloucester",
+   "es": "Gloucester",
+   "reg": "South West",
+   "ll": [
+    -2.238,
+    51.866
+   ],
+   "lbl": "r",
+   "fact": "En el claustro de su catedral, con unas de las primeras bóvedas de abanico que se hicieron, se rodaron pasillos de Hogwarts. Se pronuncia *glóster*.",
+   "clue": "Su claustro hizo de pasillo de Hogwarts, y su nombre se pronuncia «glóster»."
+  },
+  "salisbury": {
+   "n": "Salisbury",
+   "es": "Salisbury",
+   "reg": "South West",
+   "ll": [
+    -1.806,
+    51.071
+   ],
+   "lbl": "t",
+   "fact": "La aguja de su catedral, de 123 metros, es la más alta del Reino Unido. Dentro se guarda el ejemplar mejor conservado de la Carta Magna, y Stonehenge queda a unos kilómetros.",
+   "clue": "Tiene la aguja más alta del país y Stonehenge al lado."
+  },
+  "dorchester": {
+   "n": "Dorchester",
+   "es": "Dorchester",
+   "reg": "South West",
+   "ll": [
+    -2.436,
+    50.709
+   ],
+   "lbl": "b",
+   "fact": "Es la Casterbridge de las novelas de Thomas Hardy, que nació y vivió por aquí. En las afueras está Maiden Castle, una de las mayores fortalezas de la Edad del Hierro de Europa.",
+   "clue": "La Casterbridge de Thomas Hardy, junto a una enorme fortaleza de la Edad del Hierro."
+  },
+  "winchester": {
+   "n": "Winchester",
+   "es": "Winchester",
+   "reg": "South East",
+   "ll": [
+    -1.32,
+    51.067
+   ],
+   "lbl": "r",
+   "fact": "Fue la capital de Wessex, el reino de Alfredo el Grande. En la catedral está enterrada Jane Austen, y en el Great Hall cuelga una «mesa redonda» del rey Arturo que en realidad es medieval.",
+   "clue": "Capital del rey Alfredo, con la tumba de Jane Austen y una mesa redonda."
+  },
+  "portsmouth": {
+   "n": "Portsmouth",
+   "es": "Portsmouth",
+   "reg": "South East",
+   "ll": [
+    -1.108,
+    50.797
+   ],
+   "lbl": "b",
+   "fact": "En sus muelles están el HMS Victory de Nelson y el Mary Rose de Enrique VIII. Aquí nació Dickens, y aquí un médico con pocos pacientes, Conan Doyle, inventó a Sherlock Holmes.",
+   "clue": "Puerto del barco de Nelson, donde nació Dickens."
+  },
+  "bletchley": {
+   "n": "Bletchley",
+   "es": "Bletchley",
+   "reg": "South East",
+   "ll": [
+    -0.736,
+    51.995
+   ],
+   "lbl": "l",
+   "fact": "En Bletchley Park, Alan Turing y miles de personas, la mayoría mujeres, descifraron los mensajes alemanes de la Segunda Guerra Mundial. Guardaron el secreto durante décadas.",
+   "clue": "Aquí se descifraron en secreto los mensajes de la máquina Enigma."
+  },
+  "coventry": {
+   "n": "Coventry",
+   "es": "Coventry",
+   "reg": "West Midlands",
+   "ll": [
+    -1.513,
+    52.401
+   ],
+   "lbl": "b",
+   "fact": "La catedral moderna se levantó junto a las ruinas de la antigua, bombardeada en 1940. *Send someone to Coventry* significa dejar de hablarle a alguien, y Lady Godiva cabalgó por sus calles, dice la leyenda.",
+   "clue": "Catedral nueva junto a la bombardeada, y Lady Godiva a caballo."
+  },
+  "leicester": {
+   "n": "Leicester",
+   "es": "Leicester",
+   "reg": "East Midlands",
+   "ll": [
+    -1.125,
+    52.631
+   ],
+   "lbl": "r",
+   "fact": "En 2012 encontraron al rey Ricardo III enterrado bajo un aparcamiento. Celebra una de las mayores fiestas de Diwali fuera de la India. Se pronuncia *léster*.",
+   "clue": "Encontraron a un rey bajo un aparcamiento; se pronuncia «léster»."
+  },
+  "ely": {
+   "n": "Ely",
+   "es": "Ely",
+   "reg": "East of England",
+   "ll": [
+    0.266,
+    52.391
+   ],
+   "lbl": "t",
+   "fact": "A su catedral la llaman «el barco de los Fens», porque asoma sobre la llanura como un barco en el mar. Su nombre viene probablemente de las anguilas (*eels*) que se pescaban aquí.",
+   "clue": "«El barco de los Fens»: una catedral enorme en tierra de anguilas."
+  },
+  "colchester": {
+   "n": "Colchester",
+   "es": "Colchester",
+   "reg": "East of England",
+   "ll": [
+    0.893,
+    51.901
+   ],
+   "lbl": "r",
+   "fact": "Presume de ser la ciudad más antigua de la que hay constancia escrita en Gran Bretaña, y fue la primera capital romana. Los normandos construyeron su castillo sobre los restos de un templo romano.",
+   "clue": "Primera capital romana de Britania, con un castillo sobre un templo."
+  },
+  "greenwich": {
+   "n": "Greenwich",
+   "es": "Greenwich",
+   "reg": "London",
+   "ll": [
+    -0.005,
+    51.478
+   ],
+   "lbl": "r",
+   "fact": "Aquí está el meridiano cero: puedes poner un pie en cada mitad del mundo. Se pronuncia *grénich*. Final de trayecto, y desde aquí se mide la hora de todos los demás.",
+   "clue": "El meridiano cero: aquí pones un pie en cada mitad del mundo."
+  }
  },
  "routes": [
-  {"id":"r1","num":1,"lvl":"A1","name":"Thames & Cotswolds","tag":"Del Támesis a las colinas","regions":["London","South East","South West","West Midlands"],"desc":"Remontas el Támesis desde Londres: un castillo, una universidad y los pueblos de piedra dorada de los Cotswolds. Es la línea real de Paddington a Worcester.",
-   "stops":["london","windsor","reading","oxford","moreton","worcester"],
-   "legs":[{"via":[[-0.30,51.508],[-0.591,51.512]],"info":"Desde Paddington hasta Slough y cambio al trenecito de Windsor, que tarda 6 minutos · unos 35 min"},
-    {"via":[[-0.591,51.512],[-0.722,51.519],[-0.87,51.50]],"info":"Vuelta a Slough y tren hacia el oeste por Maidenhead · unos 45 min"},
-    {"via":[[-1.076,51.485],[-1.133,51.523],[-1.243,51.611]],"info":"Junto al Támesis, por Didcot · unos 25 min"},
-    {"via":[[-1.36,51.80],[-1.48,51.872],[-1.63,51.90]],"info":"La Cotswold Line, entre campos y pueblos de piedra · unos 35 min"},
-    {"via":[[-1.78,52.05],[-1.947,52.098],[-2.07,52.113]],"info":"Por Evesham, tierra de frutales y espárragos · unos 40 min"}]},
-  {"id":"r2","num":2,"lvl":"A2","name":"Great Western","tag":"Hasta el fin de la tierra","regions":["South West"],"desc":"La línea que Brunel llevó hasta el Atlántico. Entre Exeter y Plymouth el tren va pegado al mar, y termina en Cornualles, donde se acaba Inglaterra.",
-   "stops":["bath","bristol","exeter","plymouth","penzance"],
-   "legs":[{"via":[[-2.49,51.413]],"info":"Un salto por el valle del Avon · unos 12 min"},
-    {"via":[[-2.80,51.36],[-2.97,51.32],[-3.0,51.10],[-3.103,51.023],[-3.39,50.86]],"info":"Por Taunton, cruzando los llanos de Somerset · alrededor de 1 h"},
-    {"via":[[-3.444,50.62],[-3.464,50.58],[-3.60,50.53],[-3.69,50.43],[-3.95,50.39]],"info":"Por Dawlish, con las olas al lado de la vía · alrededor de 1 h"},
-    {"via":[[-4.21,50.407],[-4.46,50.446],[-4.79,50.34],[-5.065,50.264],[-5.30,50.21],[-5.42,50.17]],"info":"Cruza el puente de Brunel sobre el Tamar y entra en Cornualles · unas 2 h"}]},
-  {"id":"r3","num":3,"lvl":"A2","name":"Coast & Fens","tag":"Acantilados y llanuras","regions":["South East","East of England"],"desc":"De la playa de Brighton a los acantilados de Dover y, pasando por Londres, a las tierras llanas del este: los Fens y Norfolk.",
-   "stops":["brighton","hastings","dover","canterbury","cambridge","norwich"],
-   "legs":[{"via":[[0.01,50.875],[0.281,50.769],[0.47,50.84]],"info":"Por Lewes y Eastbourne, cerca de los acantilados de Seven Sisters · alrededor de 1 h"},
-    {"via":[[0.73,50.952],[0.874,51.143],[1.16,51.08]],"info":"Por las marismas de Rye y cambio en Ashford · alrededor de 1 h 30"},
-    {"via":[[1.20,51.20]],"info":"Directo por el campo de Kent · unos 25 min"},
-    {"via":[[0.875,51.145],[0.33,51.44],[-0.125,51.531],[-0.19,51.80],[-0.02,52.05]],"info":"Tren rápido a St Pancras, cruzas la calle hasta King's Cross y sigues al norte · unas 2 h 15"},
-    {"via":[[0.266,52.391],[0.75,52.418],[1.04,52.49]],"info":"Por Ely, con su catedral como un barco sobre la llanura · unos 1 h 20"}]},
-  {"id":"r4","num":4,"lvl":"B1","name":"Heart of England","tag":"De Shakespeare al acero","regions":["West Midlands","East Midlands","Yorkshire and the Humber"],"desc":"El centro del país: teatro, canales, leyendas de forajidos, una catedral altísima y la ciudad del acero.",
-   "stops":["stratford","birmingham","nottingham","lincoln","sheffield"],
-   "legs":[{"via":[[-1.78,52.30],[-1.82,52.41]],"info":"Tren de cercanías hasta el centro · unos 50 min"},
-    {"via":[[-1.70,52.63],[-1.46,52.916],[-1.27,52.89]],"info":"Por Derby · unos 1 h 15"},
-    {"via":[[-0.81,53.08],[-0.70,53.17]],"info":"Por Newark, siguiendo el río Trent · alrededor de 1 h"},
-    {"via":[[-0.773,53.40],[-0.95,53.311],[-1.12,53.31]],"info":"Por Gainsborough y Worksop · unos 1 h 20"}]},
-  {"id":"r5","num":5,"lvl":"B1","name":"Trans-Pennine","tag":"De mar a murallas","regions":["North West","Yorkshire and the Humber"],"desc":"Cruzas los Peninos, la espina dorsal de Inglaterra, desde el puerto de Liverpool hasta las murallas de York, pasando por los valles de la revolución industrial.",
-   "stops":["liverpool","manchester","hebden","leeds","york"],
-   "legs":[{"via":[[-2.72,53.45],[-2.45,53.47]],"info":"Por la línea de 1830, la primera entre dos ciudades · unos 40 min"},
-    {"via":[[-2.15,53.61],[-2.09,53.71]],"info":"Desde Manchester Victoria por el valle del Calder · unos 40 min"},
-    {"via":[[-1.854,53.721],[-1.745,53.79]],"info":"Por Halifax y Bradford · unos 50 min"},
-    {"via":[[-1.35,53.80],[-1.20,53.88]],"info":"Directo por la llanura de York · unos 25 min"}]},
-  {"id":"r6","num":6,"lvl":"B2","name":"Hadrian & Lakes","tag":"Del Muro a los lagos","regions":["North East","North West"],"desc":"Catedral, puentes, el Muro de Adriano y la frontera escocesa, para acabar entre montañas junto al lago más grande de Inglaterra.",
-   "stops":["durham","newcastle","hexham","carlisle","penrith","windermere"],
-   "legs":[{"via":[[-1.58,54.88]],"info":"Al llegar cruzas el Tyne con todos sus puentes a la vista · unos 15 min"},
-    {"via":[[-1.85,54.965]],"info":"La Tyne Valley Line, río arriba · unos 35 min"},
-    {"via":[[-2.46,54.968],[-2.70,54.92]],"info":"En paralelo al Muro de Adriano, por Haltwhistle · unos 50 min"},
-    {"via":[[-2.84,54.77]],"info":"Hacia el sur por la línea principal de la costa oeste · unos 15 min"},
-    {"via":[[-2.65,54.50],[-2.722,54.305],[-2.83,54.36]],"info":"Hasta Oxenholme y cambio al ramal de Windermere · unos 55 min"}]}
+  {
+   "id": "r1",
+   "num": 1,
+   "lvl": "A1",
+   "name": "Thames & Cotswolds",
+   "tag": "Del Támesis a las colinas",
+   "regions": [
+    "London",
+    "South East",
+    "South West",
+    "West Midlands"
+   ],
+   "desc": "Remontas el Támesis desde Londres: un castillo, una universidad y los pueblos de piedra dorada de los Cotswolds. Es la línea real de Paddington a Worcester.",
+   "stops": [
+    "london",
+    "windsor",
+    "reading",
+    "oxford",
+    "moreton",
+    "worcester"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       -0.3,
+       51.508
+      ],
+      [
+       -0.591,
+       51.512
+      ]
+     ],
+     "info": "Desde Paddington hasta Slough y cambio al trenecito de Windsor, que tarda 6 minutos · unos 35 min"
+    },
+    {
+     "via": [
+      [
+       -0.591,
+       51.512
+      ],
+      [
+       -0.722,
+       51.519
+      ],
+      [
+       -0.87,
+       51.5
+      ]
+     ],
+     "info": "Vuelta a Slough y tren hacia el oeste por Maidenhead · unos 45 min"
+    },
+    {
+     "via": [
+      [
+       -1.076,
+       51.485
+      ],
+      [
+       -1.133,
+       51.523
+      ],
+      [
+       -1.243,
+       51.611
+      ]
+     ],
+     "info": "Junto al Támesis, por Didcot · unos 25 min"
+    },
+    {
+     "via": [
+      [
+       -1.36,
+       51.8
+      ],
+      [
+       -1.48,
+       51.872
+      ],
+      [
+       -1.63,
+       51.9
+      ]
+     ],
+     "info": "La Cotswold Line, entre campos y pueblos de piedra · unos 35 min"
+    },
+    {
+     "via": [
+      [
+       -1.78,
+       52.05
+      ],
+      [
+       -1.947,
+       52.098
+      ],
+      [
+       -2.07,
+       52.113
+      ]
+     ],
+     "info": "Por Evesham, tierra de frutales y espárragos · unos 40 min"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "num": 2,
+   "lvl": "A2",
+   "name": "Great Western",
+   "tag": "Hasta el fin de la tierra",
+   "regions": [
+    "South West"
+   ],
+   "desc": "La línea que Brunel llevó hasta el Atlántico. Entre Exeter y Plymouth el tren va pegado al mar, y termina en Cornualles, donde se acaba Inglaterra.",
+   "stops": [
+    "bath",
+    "bristol",
+    "exeter",
+    "plymouth",
+    "penzance"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       -2.49,
+       51.413
+      ]
+     ],
+     "info": "Un salto por el valle del Avon · unos 12 min"
+    },
+    {
+     "via": [
+      [
+       -2.8,
+       51.36
+      ],
+      [
+       -2.97,
+       51.32
+      ],
+      [
+       -3.0,
+       51.1
+      ],
+      [
+       -3.103,
+       51.023
+      ],
+      [
+       -3.39,
+       50.86
+      ]
+     ],
+     "info": "Por Taunton, cruzando los llanos de Somerset · alrededor de 1 h"
+    },
+    {
+     "via": [
+      [
+       -3.444,
+       50.62
+      ],
+      [
+       -3.464,
+       50.58
+      ],
+      [
+       -3.6,
+       50.53
+      ],
+      [
+       -3.69,
+       50.43
+      ],
+      [
+       -3.95,
+       50.39
+      ]
+     ],
+     "info": "Por Dawlish, con las olas al lado de la vía · alrededor de 1 h"
+    },
+    {
+     "via": [
+      [
+       -4.21,
+       50.407
+      ],
+      [
+       -4.46,
+       50.446
+      ],
+      [
+       -4.79,
+       50.34
+      ],
+      [
+       -5.065,
+       50.264
+      ],
+      [
+       -5.3,
+       50.21
+      ],
+      [
+       -5.42,
+       50.17
+      ]
+     ],
+     "info": "Cruza el puente de Brunel sobre el Tamar y entra en Cornualles · unas 2 h"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "num": 3,
+   "lvl": "A2",
+   "name": "Coast & Fens",
+   "tag": "Acantilados y llanuras",
+   "regions": [
+    "South East",
+    "East of England"
+   ],
+   "desc": "De la playa de Brighton a los acantilados de Dover y, pasando por Londres, a las tierras llanas del este: los Fens y Norfolk.",
+   "stops": [
+    "brighton",
+    "hastings",
+    "dover",
+    "canterbury",
+    "cambridge",
+    "norwich"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       0.01,
+       50.875
+      ],
+      [
+       0.281,
+       50.769
+      ],
+      [
+       0.47,
+       50.84
+      ]
+     ],
+     "info": "Por Lewes y Eastbourne, cerca de los acantilados de Seven Sisters · alrededor de 1 h"
+    },
+    {
+     "via": [
+      [
+       0.73,
+       50.952
+      ],
+      [
+       0.874,
+       51.143
+      ],
+      [
+       1.16,
+       51.08
+      ]
+     ],
+     "info": "Por las marismas de Rye y cambio en Ashford · alrededor de 1 h 30"
+    },
+    {
+     "via": [
+      [
+       1.2,
+       51.2
+      ]
+     ],
+     "info": "Directo por el campo de Kent · unos 25 min"
+    },
+    {
+     "via": [
+      [
+       0.875,
+       51.145
+      ],
+      [
+       0.33,
+       51.44
+      ],
+      [
+       -0.125,
+       51.531
+      ],
+      [
+       -0.19,
+       51.8
+      ],
+      [
+       -0.02,
+       52.05
+      ]
+     ],
+     "info": "Tren rápido a St Pancras, cruzas la calle hasta King's Cross y sigues al norte · unas 2 h 15"
+    },
+    {
+     "via": [
+      [
+       0.266,
+       52.391
+      ],
+      [
+       0.75,
+       52.418
+      ],
+      [
+       1.04,
+       52.49
+      ]
+     ],
+     "info": "Por Ely, con su catedral como un barco sobre la llanura · unos 1 h 20"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "num": 4,
+   "lvl": "B1",
+   "name": "Heart of England",
+   "tag": "De Shakespeare al acero",
+   "regions": [
+    "West Midlands",
+    "East Midlands",
+    "Yorkshire and the Humber"
+   ],
+   "desc": "El centro del país: teatro, canales, leyendas de forajidos, una catedral altísima y la ciudad del acero.",
+   "stops": [
+    "stratford",
+    "birmingham",
+    "nottingham",
+    "lincoln",
+    "sheffield"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       -1.78,
+       52.3
+      ],
+      [
+       -1.82,
+       52.41
+      ]
+     ],
+     "info": "Tren de cercanías hasta el centro · unos 50 min"
+    },
+    {
+     "via": [
+      [
+       -1.7,
+       52.63
+      ],
+      [
+       -1.46,
+       52.916
+      ],
+      [
+       -1.27,
+       52.89
+      ]
+     ],
+     "info": "Por Derby · unos 1 h 15"
+    },
+    {
+     "via": [
+      [
+       -0.81,
+       53.08
+      ],
+      [
+       -0.7,
+       53.17
+      ]
+     ],
+     "info": "Por Newark, siguiendo el río Trent · alrededor de 1 h"
+    },
+    {
+     "via": [
+      [
+       -0.773,
+       53.4
+      ],
+      [
+       -0.95,
+       53.311
+      ],
+      [
+       -1.12,
+       53.31
+      ]
+     ],
+     "info": "Por Gainsborough y Worksop · unos 1 h 20"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "num": 5,
+   "lvl": "B1",
+   "name": "Trans-Pennine",
+   "tag": "De mar a murallas",
+   "regions": [
+    "North West",
+    "Yorkshire and the Humber"
+   ],
+   "desc": "Cruzas los Peninos, la espina dorsal de Inglaterra, desde el puerto de Liverpool hasta las murallas de York, pasando por los valles de la revolución industrial.",
+   "stops": [
+    "liverpool",
+    "manchester",
+    "hebden",
+    "leeds",
+    "york"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       -2.72,
+       53.45
+      ],
+      [
+       -2.45,
+       53.47
+      ]
+     ],
+     "info": "Por la línea de 1830, la primera entre dos ciudades · unos 40 min"
+    },
+    {
+     "via": [
+      [
+       -2.15,
+       53.61
+      ],
+      [
+       -2.09,
+       53.71
+      ]
+     ],
+     "info": "Desde Manchester Victoria por el valle del Calder · unos 40 min"
+    },
+    {
+     "via": [
+      [
+       -1.854,
+       53.721
+      ],
+      [
+       -1.745,
+       53.79
+      ]
+     ],
+     "info": "Por Halifax y Bradford · unos 50 min"
+    },
+    {
+     "via": [
+      [
+       -1.35,
+       53.8
+      ],
+      [
+       -1.2,
+       53.88
+      ]
+     ],
+     "info": "Directo por la llanura de York · unos 25 min"
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "num": 6,
+   "lvl": "B1",
+   "name": "Yorkshire Coast",
+   "tag": "Gaviotas, puertos y vampiros",
+   "regions": [
+    "Yorkshire and the Humber",
+    "North East"
+   ],
+   "desc": "Ampliación de B1. De la playa de Scarborough al estuario del Humber, y por los páramos hasta la abadía de Drácula.",
+   "stops": [
+    "scarborough",
+    "beverley",
+    "hull",
+    "middlesbrough",
+    "whitby"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       -0.416,
+       54.24
+      ],
+      [
+       -0.293,
+       54.21
+      ],
+      [
+       -0.199,
+       54.084
+      ],
+      [
+       -0.435,
+       54.0
+      ]
+     ],
+     "info": "La Yorkshire Coast Line, por Filey y Bridlington · alrededor de 1 h 15"
+    },
+    {
+     "via": [
+      [
+       -0.406,
+       53.78
+      ]
+     ],
+     "info": "Un paseo por la llanura · unos 15 min"
+    },
+    {
+     "via": [
+      [
+       -0.57,
+       53.727
+      ],
+      [
+       -1.06,
+       53.78
+      ],
+      [
+       -1.093,
+       53.958
+      ],
+      [
+       -1.34,
+       54.23
+      ],
+      [
+       -1.35,
+       54.52
+      ]
+     ],
+     "info": "Con cambio en York, otra vez hacia el norte · unas 2 h 30"
+    },
+    {
+     "via": [
+      [
+       -1.17,
+       54.49
+      ],
+      [
+       -1.09,
+       54.46
+      ],
+      [
+       -0.91,
+       54.465
+      ],
+      [
+       -0.73,
+       54.437
+      ]
+     ],
+     "info": "La Esk Valley Line, entre páramos y pueblos diminutos · unos 1 h 30"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "num": 7,
+   "lvl": "B2",
+   "name": "Hadrian & Lakes",
+   "tag": "Del Muro a los lagos",
+   "regions": [
+    "North East",
+    "North West"
+   ],
+   "desc": "Catedral, puentes, el Muro de Adriano y la frontera escocesa, para acabar entre montañas junto al lago más grande de Inglaterra.",
+   "stops": [
+    "durham",
+    "newcastle",
+    "hexham",
+    "carlisle",
+    "penrith",
+    "windermere"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       -1.58,
+       54.88
+      ]
+     ],
+     "info": "Al llegar cruzas el Tyne con todos sus puentes a la vista · unos 15 min"
+    },
+    {
+     "via": [
+      [
+       -1.85,
+       54.965
+      ]
+     ],
+     "info": "La Tyne Valley Line, río arriba · unos 35 min"
+    },
+    {
+     "via": [
+      [
+       -2.46,
+       54.968
+      ],
+      [
+       -2.7,
+       54.92
+      ]
+     ],
+     "info": "En paralelo al Muro de Adriano, por Haltwhistle · unos 50 min"
+    },
+    {
+     "via": [
+      [
+       -2.84,
+       54.77
+      ]
+     ],
+     "info": "Hacia el sur por la línea principal de la costa oeste · unos 15 min"
+    },
+    {
+     "via": [
+      [
+       -2.65,
+       54.5
+      ],
+      [
+       -2.722,
+       54.305
+      ],
+      [
+       -2.83,
+       54.36
+      ]
+     ],
+     "info": "Hasta Oxenholme y cambio al ramal de Windermere · unos 55 min"
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "num": 8,
+   "lvl": "B2",
+   "name": "Coast & Marches",
+   "tag": "Por la frontera de Gales",
+   "regions": [
+    "North West",
+    "West Midlands"
+   ],
+   "desc": "Ampliación de B2. De un castillo con brujas a las luces de Blackpool, y luego hacia el sur por las Marches, la antigua frontera con Gales.",
+   "stops": [
+    "lancaster",
+    "blackpool",
+    "chester",
+    "shrewsbury",
+    "ludlow",
+    "hereford"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       -2.707,
+       53.755
+      ],
+      [
+       -2.87,
+       53.79
+      ]
+     ],
+     "info": "Con cambio en Preston · alrededor de 1 h"
+    },
+    {
+     "via": [
+      [
+       -2.87,
+       53.79
+      ],
+      [
+       -2.707,
+       53.755
+      ],
+      [
+       -2.64,
+       53.545
+      ],
+      [
+       -2.6,
+       53.386
+      ],
+      [
+       -2.72,
+       53.3
+      ]
+     ],
+     "info": "Con cambio en Preston y en Warrington · unas 2 h"
+    },
+    {
+     "via": [
+      [
+       -3.003,
+       53.05
+      ],
+      [
+       -3.05,
+       52.93
+      ],
+      [
+       -2.98,
+       52.87
+      ]
+     ],
+     "info": "Directo por Wrexham: un rato por Gales sin salir del tren · unos 55 min"
+    },
+    {
+     "via": [
+      [
+       -2.808,
+       52.538
+      ],
+      [
+       -2.83,
+       52.437
+      ]
+     ],
+     "info": "La Welsh Marches Line, entre colinas · unos 30 min"
+    },
+    {
+     "via": [
+      [
+       -2.739,
+       52.228
+      ]
+     ],
+     "info": "Por Leominster, entre manzanos · unos 25 min"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "num": 9,
+   "lvl": "C1",
+   "name": "Wessex",
+   "tag": "El reino de Alfredo y de Hardy",
+   "regions": [
+    "South West",
+    "South East"
+   ],
+   "desc": "El viejo reino de Wessex: catedrales, piedras de cinco mil años, novelas de campo y el puerto de Nelson. Empieza el C1.",
+   "stops": [
+    "gloucester",
+    "salisbury",
+    "dorchester",
+    "winchester",
+    "portsmouth"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       -2.45,
+       51.62
+      ],
+      [
+       -2.55,
+       51.5
+      ],
+      [
+       -2.357,
+       51.378
+      ],
+      [
+       -2.199,
+       51.267
+      ],
+      [
+       -1.95,
+       51.1
+      ]
+     ],
+     "info": "Por Bristol y Bath, con algún cambio · unas 2 h 15"
+    },
+    {
+     "via": [
+      [
+       -1.49,
+       50.99
+      ],
+      [
+       -1.414,
+       50.907
+      ],
+      [
+       -1.57,
+       50.818
+      ],
+      [
+       -1.864,
+       50.727
+      ],
+      [
+       -2.11,
+       50.687
+      ]
+     ],
+     "info": "Con cambio en Southampton, cruzando el New Forest · unas 2 h 15"
+    },
+    {
+     "via": [
+      [
+       -2.11,
+       50.687
+      ],
+      [
+       -1.864,
+       50.727
+      ],
+      [
+       -1.57,
+       50.818
+      ],
+      [
+       -1.414,
+       50.907
+      ],
+      [
+       -1.36,
+       50.96
+      ]
+     ],
+     "info": "Directo, en el tren de Londres · alrededor de 1 h 40"
+    },
+    {
+     "via": [
+      [
+       -1.356,
+       50.969
+      ],
+      [
+       -1.192,
+       50.853
+      ],
+      [
+       -1.08,
+       50.84
+      ]
+     ],
+     "info": "Por Eastleigh y Fareham hasta los muelles · alrededor de 1 h"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "num": 10,
+   "lvl": "C1",
+   "name": "Meridian",
+   "tag": "De Enigma al meridiano cero",
+   "regions": [
+    "South East",
+    "West Midlands",
+    "East Midlands",
+    "East of England",
+    "London"
+   ],
+   "desc": "La última línea: descifradores de códigos, una catedral que renació, un rey bajo un aparcamiento y las llanuras del este, hasta donde empieza la hora.",
+   "stops": [
+    "bletchley",
+    "coventry",
+    "leicester",
+    "ely",
+    "colchester",
+    "greenwich"
+   ],
+   "legs": [
+    {
+     "via": [
+      [
+       -0.774,
+       52.034
+      ],
+      [
+       -0.9,
+       52.12
+      ],
+      [
+       -1.25,
+       52.379
+      ]
+     ],
+     "info": "Por Milton Keynes y Rugby · alrededor de 1 h"
+    },
+    {
+     "via": [
+      [
+       -1.464,
+       52.526
+      ],
+      [
+       -1.37,
+       52.54
+      ]
+     ],
+     "info": "Con cambio en Nuneaton · alrededor de 1 h"
+    },
+    {
+     "via": [
+      [
+       -0.885,
+       52.763
+      ],
+      [
+       -0.725,
+       52.67
+      ],
+      [
+       -0.48,
+       52.65
+      ],
+      [
+       -0.25,
+       52.575
+      ],
+      [
+       0.08,
+       52.55
+      ]
+     ],
+     "info": "Directo por Peterborough, cada vez más llano · alrededor de 1 h 45"
+    },
+    {
+     "via": [
+      [
+       0.44,
+       52.32
+      ],
+      [
+       0.71,
+       52.254
+      ],
+      [
+       1.0,
+       52.19
+      ],
+      [
+       1.144,
+       52.051
+      ],
+      [
+       1.045,
+       51.942
+      ]
+     ],
+     "info": "Por Bury St Edmunds y cambio en Ipswich · unas 2 h"
+    },
+    {
+     "via": [
+      [
+       0.64,
+       51.806
+      ],
+      [
+       0.47,
+       51.737
+      ],
+      [
+       0.33,
+       51.63
+      ],
+      [
+       -0.003,
+       51.541
+      ]
+     ],
+     "info": "Hasta Stratford, en Londres, y de ahí en el metro ligero, el DLR · alrededor de 1 h 15"
+    }
+   ]
+  }
  ],
  "transfers": [
-  {"via":[[-2.24,51.87],[-2.45,51.62],[-2.55,51.50]],"info":"Cambio de línea: de Worcester a Bath por Gloucester y Bristol, unas 2 h."},
-  {"via":[[-5.065,50.264],[-4.46,50.446],[-3.60,50.53],[-3.103,51.023],[-2.20,51.20],[-0.972,51.459],[-0.15,51.49],[-0.16,51.16]],"info":"Cambio de línea: de Penzance a Londres en el tren nocturno Night Riviera y, desde Victoria, 1 h más hasta Brighton."},
-  {"via":[[0.75,52.418],[0.266,52.391],[-0.25,52.575],[-0.725,52.67],[-1.13,52.63],[-1.48,52.52],[-1.82,52.41]],"info":"Cambio de línea: de Norwich a Ely, tren a Birmingham y cercanías a Stratford, unas 5 h."},
-  {"via":[[-1.68,53.34],[-1.90,53.36],[-2.16,53.41],[-2.60,53.39]],"info":"Cambio de línea: de Sheffield a Liverpool, directo, cruzando el Peak District por Edale, algo menos de 2 h."},
-  {"via":[[-1.35,54.23],[-1.553,54.52]],"info":"Cambio de línea: de York a Durham por la línea principal de la costa este, unos 50 min."}
+  {
+   "via": [
+    [
+     -2.24,
+     51.87
+    ],
+    [
+     -2.45,
+     51.62
+    ],
+    [
+     -2.55,
+     51.5
+    ]
+   ],
+   "info": "Cambio de línea: de Worcester a Bath por Gloucester y Bristol, unas 2 h."
+  },
+  {
+   "via": [
+    [
+     -5.065,
+     50.264
+    ],
+    [
+     -4.46,
+     50.446
+    ],
+    [
+     -3.6,
+     50.53
+    ],
+    [
+     -3.103,
+     51.023
+    ],
+    [
+     -2.2,
+     51.2
+    ],
+    [
+     -0.972,
+     51.459
+    ],
+    [
+     -0.15,
+     51.49
+    ],
+    [
+     -0.16,
+     51.16
+    ]
+   ],
+   "info": "Cambio de línea: de Penzance a Londres en el tren nocturno Night Riviera y, desde Victoria, 1 h más hasta Brighton."
+  },
+  {
+   "via": [
+    [
+     0.75,
+     52.418
+    ],
+    [
+     0.266,
+     52.391
+    ],
+    [
+     -0.25,
+     52.575
+    ],
+    [
+     -0.725,
+     52.67
+    ],
+    [
+     -1.13,
+     52.63
+    ],
+    [
+     -1.48,
+     52.52
+    ],
+    [
+     -1.82,
+     52.41
+    ]
+   ],
+   "info": "Cambio de línea: de Norwich a Ely, tren a Birmingham y cercanías a Stratford, unas 5 h."
+  },
+  {
+   "via": [
+    [
+     -1.68,
+     53.34
+    ],
+    [
+     -1.9,
+     53.36
+    ],
+    [
+     -2.16,
+     53.41
+    ],
+    [
+     -2.6,
+     53.39
+    ]
+   ],
+   "info": "Cambio de línea: de Sheffield a Liverpool, directo, cruzando el Peak District por Edale, algo menos de 2 h."
+  },
+  {
+   "via": [
+    [
+     -0.795,
+     54.134
+    ]
+   ],
+   "info": "Cambio de línea: de York a Scarborough, directo, unos 50 min."
+  },
+  {
+   "via": [
+    [
+     -0.91,
+     54.465
+    ],
+    [
+     -1.235,
+     54.579
+    ],
+    [
+     -1.547,
+     54.52
+    ]
+   ],
+   "info": "Cambio de línea: de Whitby a Durham por Middlesbrough y Darlington, unas 3 h."
+  },
+  {
+   "via": [
+    [
+     -2.83,
+     54.36
+    ],
+    [
+     -2.722,
+     54.305
+    ],
+    [
+     -2.77,
+     54.13
+    ]
+   ],
+   "info": "Cambio de línea: de Windermere a Lancaster por Oxenholme, unos 45 min."
+  },
+  {
+   "via": [
+    [
+     -3.0,
+     51.83
+    ],
+    [
+     -3.0,
+     51.59
+    ],
+    [
+     -2.67,
+     51.64
+    ],
+    [
+     -2.5,
+     51.75
+    ]
+   ],
+   "info": "Cambio de línea: de Hereford a Gloucester, rodeando por Newport, en Gales, unas 2 h."
+  },
+  {
+   "via": [
+    [
+     -0.98,
+     50.85
+    ],
+    [
+     -0.72,
+     51.09
+    ],
+    [
+     -0.58,
+     51.237
+    ],
+    [
+     -0.11,
+     51.503
+    ],
+    [
+     -0.133,
+     51.528
+    ],
+    [
+     -0.396,
+     51.663
+    ],
+    [
+     -0.622,
+     51.8
+    ]
+   ],
+   "info": "Cambio de línea: de Portsmouth a Londres y, desde Euston, hasta Bletchley, unas 3 h."
+  }
  ],
- "seas":[{"n":"North Sea","ll":[1.3,54.4]},{"n":"Irish Sea","ll":[-4.75,53.85]},{"n":"English Channel","ll":[-1.9,50.25]},{"n":"Celtic Sea","ll":[-5.8,51.0]}]
+ "seas": [
+  {
+   "n": "North Sea",
+   "ll": [
+    1.3,
+    54.4
+   ]
+  },
+  {
+   "n": "Irish Sea",
+   "ll": [
+    -4.75,
+    53.85
+   ]
+  },
+  {
+   "n": "English Channel",
+   "ll": [
+    -1.9,
+    50.25
+   ]
+  },
+  {
+   "n": "Celtic Sea",
+   "ll": [
+    -5.8,
+    51.0
+   ]
+  }
+ ]
 }

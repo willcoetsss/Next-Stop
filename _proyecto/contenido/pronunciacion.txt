@@ -269,3 +269,106 @@ q: *Read* en pasado suena como… | red ; reed ; raid | Se escribe igual, pero s
 q: *Busy* empieza como… | bit ; bus ; boot | /ˈbɪzi/: «bísi», con s sonora. | busy
 q: *Blood* rima con… | mud ; food ; good | /blʌd/. | blood
 q: *Tough* significa duro y suena… | taf ; tou ; tof | /tʌf/. | tough
+
+@@ diptongos | əʊ | Diptongos | got y goat, pen y pain
+Un diptongo es una vocal que se mueve: empieza en un sitio y acaba en otro. El español también los tiene (*rey*, *causa*), así que el problema no es hacerlos, es acordarse de que están ahí. *No* no es «no»: es «nóu», con el principio relajado.
+
+|Diptongo|Se parece a|Ejemplos
+|/eɪ/|«ei» de rey|day, train, great
+|/aɪ/|«ai» de aire|my, light, buy
+|/ɔɪ/|«oi» de hoy|boy, coin
+|/aʊ/|«au» de causa|now, house
+|/əʊ/|«ou» con la boca floja|go, home, know
+|/eə/, /ɪə/|una vocal que se apaga en schwa|hair, here
+
+> El /əʊ/ británico empieza en schwa. En EE. UU. empieza en una *o* de verdad: /oʊ/.
+tip: Fíjate en si la vocal se queda quieta o se mueve hacia i o hacia u.
+w: home = həʊm = casa, hogar; know = nəʊ = saber; train = treɪn = tren; now = naʊ = ahora; coin = kɔɪn = moneda; light = laɪt = luz; hair = heə = pelo; phone = fəʊn = teléfono; don't = dəʊnt = no (auxiliar); allow = əˈlaʊ = permitir
+p: got, ɡɒt, conseguí; goat, ɡəʊt, cabra
+p: not, nɒt, no; note, nəʊt, nota
+p: want, wɒnt, querer; won't, wəʊnt, no (futuro)
+p: cost, kɒst, costar; coast, kəʊst, costa
+p: pen, pen, bolígrafo; pain, peɪn, dolor
+p: wet, wet, mojado; wait, weɪt, esperar
+p: sell, sel, vender; sail, seɪl, navegar a vela
+p: west, west, oeste; waste, weɪst, desperdiciar
+p: walk, wɔːk, andar; woke, wəʊk, desperté
+p: bought, bɔːt, compré; boat, bəʊt, barco
+p: ran, ræn, corrió; rain, reɪn, lluvia
+q: ¿Cómo empieza el /əʊ/ británico de *home*? | con la boca relajada, en schwa ; con una o muy redonda ; con una a abierta | /həʊm/. La *o* redonda del principio suena americana. | home
+q: *Want* y *won't* se diferencian en… | la vocal: want es corta y won't se mueve ; la t final ; nada, suenan igual | /wɒnt/ y /wəʊnt/.
+q: ¿Cuál lleva diptongo? | waste ; west ; vest | *Waste* /weɪst/. *West* lleva una e corta y quieta.
+q: ¿Con qué rima *allow*? | now ; know ; low | /əˈlaʊ/, con el «au» de *now*. | allow
+q: ¿Qué has oído? | I want to go. ; I won't go. | La vocal no se mueve: *want*. | I want to go.
+
+@@ finales | b/p | Finales sonoros y sordos | back y bag, ice y eyes
+Al final de palabra, un español tiende a ensordecer la consonante o a comérsela. En inglés distingue palabras. El truco no está en la consonante, sino en **la vocal de antes**: delante de b, d, g, v y z la vocal dura más.
+
+|Vocal corta|Vocal más larga
+|back /k/|bag /ɡ/
+|seat /t/|seed /d/
+|leaf /f/|leave /v/
+|ice /s/|eyes /z/
+
+- No hace falta que la consonante final vibre mucho. Alarga la vocal y te entenderán.
+- *House* acaba en /s/, pero el plural *houses* y el verbo *to house* llevan /z/.
+tip: Si la vocal se alarga, la consonante final es sonora (b, d, g, v, z).
+w: bag = bæɡ = bolsa; leave = liːv = irse; eyes = aɪz = ojos; dogs = dɒɡz = perros; prize = praɪz = premio; houses = ˈhaʊzɪz = casas; advice = ədˈvaɪs = consejo (nombre); advise = ədˈvaɪz = aconsejar (verbo)
+p: back, bæk, espalda; bag, bæɡ, bolsa
+p: seat, siːt, asiento; seed, siːd, semilla
+p: leaf, liːf, hoja; leave, liːv, irse
+p: ice, aɪs, hielo; eyes, aɪz, ojos
+p: price, praɪs, precio; prize, praɪz, premio
+p: rope, rəʊp, cuerda; robe, rəʊb, bata
+p: cap, kæp, gorra; cab, kæb, taxi
+p: bet, bet, apuesta; bed, bed, cama
+p: safe, seɪf, seguro; save, seɪv, ahorrar
+p: hurt, hɜːt, doler; heard, hɜːd, oí
+p: loose, luːs, suelto; lose, luːz, perder
+q: ¿Qué te dice que alguien ha dicho *bag* y no *back*? | la vocal dura más ; la b es más fuerte ; la palabra tiene dos sílabas | La duración de la vocal es la mejor pista.
+q: *Advice* y *advise*: ¿cuál acaba en /z/? | advise, el verbo ; advice, el nombre ; las dos | Pasa lo mismo con *use*: nombre con /s/, verbo con /z/. | to advise
+q: *Loose* y *lose* se distinguen en… | la consonante final: /s/ y /z/ ; la o, que es doble ; el acento | /luːs/, suelto. /luːz/, perder. | lose
+q: ¿Cómo suena la *s* final de *dogs*? | /z/ ; /s/ ; no suena | Tras un sonido sonoro, la s del plural es /z/. | dogs
+q: ¿Qué has oído? | It's a good price. ; It's a good prize. | Vocal corta y /s/ final: *price*, el precio. | It's a good price.
+
+@@ entonacion | ↘ | Entonación | cómo sonar amable y no enfadado
+El inglés británico dice mucho con la melodía. Una frase plana, normal en español, puede sonar aburrida o seca. La regla de oro: **sube el tono en la palabra importante y déjalo caer al final**.
+
+|Tipo de frase|Final|Ejemplo
+|Afirmación|baja ↘|I live in ↘Leeds.
+|Pregunta con wh-|baja ↘|Where do you ↘live?
+|Pregunta de sí o no|sube ↗|Are you ↗ready?
+|Lista|suben todas y baja la última|↗tea, ↗coffee or ↘juice
+|Cortesía, «pero…»|baja y sube ↘↗|It's ↘↗nice…
+
+- **Question tags**: si baja (*isn't it? ↘*), solo busco que me des la razón. Si sube (*isn't it? ↗*), pregunto de verdad.
+- El *baja y sube* deja algo sin decir. *It's quite ↘↗good* avisa de que viene un «pero».
+
+> *Sorry ↗* es «¿perdona?, ¿cómo dices?». *Sorry ↘* es «lo siento».
+w: Where do you live? = = ¿Dónde vives? (baja); Are you ready? = = ¿Estás lista? (sube); It's cold, isn't it? = = Hace frío, ¿verdad?; Would you like tea or coffee? = = ¿Quieres té o café? (sube y baja); I'd love to, but I can't. = = Me encantaría, pero no puedo.; Really? = = ¿De verdad?; That's a shame. = = Qué pena.
+q: ¿Cómo acaba normalmente *What's your name?* | bajando ; subiendo ; plano | Las preguntas con *what, where, when…* bajan. Si subes, suena a que no lo has oído bien. | What's your name?
+q: *Lovely day, isn't it?*, bajando al final, quiere decir… | que busca tu acuerdo ; que no sabe si hace buen día ; que está enfadado | Es charla: la respuesta es *Yes, it is*. | Lovely day, isn't it?
+q: *You're coming, aren't you?*, subiendo al final… | es una pregunta de verdad ; es una orden ; es una afirmación segura | Al subir, admite que quizá digas que no.
+q: Si un inglés dice *It's quite nice…* con un baja y sube… | hay un «pero» que no te está diciendo ; le ha encantado ; no te ha oído | El tono que vuelve a subir deja la frase abierta.
+q: En la lista *red, green and blue*, ¿qué hace la voz en *blue*? | baja, porque termina ; sube, como en las demás ; se queda plana | La bajada avisa de que la lista se ha acabado.
+q: *Sorry?*, subiendo, significa… | ¿cómo dices? ; lo siento mucho ; no me importa | Bajando es una disculpa.
+
+@@ lugares | wʊs | Nombres que engañan | Leicester, Greenwich, Thames
+Los nombres ingleses no se leen, se saben. Hay unos pocos patrones que resuelven casi todos los de tu ruta, y con ellos quedas mejor que muchos turistas.
+
+|Final escrito|Suena|Ejemplos
+|-cester|«stə»|Leicester, Gloucester, Worcester
+|-ham|«əm»|Birmingham, Nottingham, Durham
+|-wich|«ich», sin w|Norwich, Greenwich
+|-shire|«shə»|Yorkshire, Oxfordshire
+|-borough, -burgh|«brə»|Middlesbrough, Edinburgh
+|-mouth|«məθ»|Plymouth, Portsmouth
+
+> Excepción: *Cirencester* y *Manchester* sí pronuncian todo, y *Ipswich* conserva la w.
+w: Leicester = ˈlestə = Léster; Gloucester = ˈɡlɒstə = Glóster; Worcester = ˈwʊstə = Wúster; Greenwich = ˈɡrenɪtʃ = Grénich; Norwich = ˈnɒrɪtʃ = Nórich; Birmingham = ˈbɜːmɪŋəm = Birmingham; Edinburgh = ˈedɪnbrə = Edimburgo; Yorkshire = ˈjɔːkʃə = condado de York; Portsmouth = ˈpɔːtsməθ = Portsmouth; Thames = temz = Támesis; Reading = ˈredɪŋ = Reading; Derby = ˈdɑːbi = Derby
+q: *Leicester* tiene… | dos sílabas ; tres sílabas ; cuatro sílabas | /ˈlestə/: «Léster». | Leicester
+q: *Reading*, la ciudad, empieza como… | red ; read (leer) ; raid | /ˈredɪŋ/. El verbo es /ˈriːdɪŋ/. | Reading
+q: ¿Qué letra no suena en *Greenwich*? | la w ; la g ; la n | /ˈɡrenɪtʃ/. | Greenwich
+q: *Portsmouth* termina como… | «məθ», muy flojo ; mouth, la boca ; «mut» | /ˈpɔːtsməθ/. | Portsmouth
+q: ¿Cuál se pronuncia más o menos como se escribe? | Manchester ; Worcester ; Gloucester | /ˈmæntʃɪstə/. Las otras dos se comen media palabra. | Manchester
+q: *Derby* se dice en Inglaterra… | «dáabi» ; «dérbi» ; «díirbi» | /ˈdɑːbi/, igual que *clerk* suena /klɑːk/. | Derby

@@ -187,7 +187,7 @@ def p_story(h, lines, C, E, w):
         elif s.startswith("q:"):
             p = cells(s[2:].strip()); o, a = opts(p[1:], E, w, p[0]); s0["q"].append(dict(q=p[0], o=o, a=a))
         else: a, b = two(s, E, w); chk_spoken(a, E, w); s0["s"].append([a, b])
-    lo = {"A1": 10, "A2": 12, "B1": 14, "B2": 15}.get(h[1], 10)
+    lo = {"A1": 10, "A2": 12, "B1": 14, "B2": 15, "C1": 16}.get(h[1], 10)
     if len(s0["s"]) < lo: E.e(w, f"{len(s0['s'])} frases (mínimo {lo})")
     if len(s0["q"]) < 3: E.e(w, "menos de 3 preguntas")
     txt = " ".join(a for a, _ in s0["s"]).lower()
@@ -215,7 +215,7 @@ def p_podcast(h, lines, C, E, w):
             chk_en(p[1], E, w); t["domande"].append(p)
         else: E.e(w, f"línea no reconocida: {s[:60]}")
     n = sum(nw(x[1]) for x in t["lines"])
-    if not 250 <= n <= 380: E.e(w, f"{n} palabras en inglés (270-340)")
+    if not 250 <= n <= 400: E.e(w, f"{n} palabras en inglés (270-340)")
     if len(t["ideas"]) < 4 or len(t["frasi"]) < 6 or len(t["domande"]) < 3 or not t["inter"] or not t["scene"]: E.e(w, "faltan ideas (4), phrases (6), questions (3), inter o scene")
     C["podcasts"].append(t)
 

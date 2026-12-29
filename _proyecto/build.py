@@ -5,7 +5,7 @@ H = pathlib.Path(__file__).parent; R = H.parent; sys.path.insert(0, str(H)); sys
 import contenido as C, geomap
 from audio.textos import audio_id
 errs = []; D = dict(decks=[], grammar=[], placement=[], culture=[], dialogs=[], stories=[], podcasts=[])
-for f in sorted((H / "contenido").glob("b*.txt")) + [H / "contenido/comun.txt"]:
+for f in sorted((H / "contenido").glob("b*.txt"), key=lambda f: int(f.stem[1:])) + [H / "contenido/comun.txt"]:
     c, e = C.parse(f.read_text(encoding="utf8"), f.name); errs += e
     for k in D: D[k] += c[k]
 words = []
@@ -94,6 +94,6 @@ if AD.exists(): (AD / "lista.json").write_text(json.dumps({"mb": round(sum(p.sta
 v = (H / "version.txt").read_text().strip()
 (R / "sw.js").write_text((S / "sw.js").read_text().replace("__V__", v))
 (R / "dunno.svg").write_text((H / "logo/dunno.svg").read_text()); (R / ".nojekyll").write_text("")
-(R / "manifest.webmanifest").write_text(json.dumps({"name": "Next Stop", "short_name": "Next Stop", "description": "Inglés británico A1–B2: un viaje en tren por Inglaterra.", "start_url": "./", "scope": "./", "id": "./", "display": "standalone", "background_color": "#16191C", "theme_color": "#16191C", "lang": "es",
+(R / "manifest.webmanifest").write_text(json.dumps({"name": "Next Stop", "short_name": "Next Stop", "description": "Inglés británico A1–C1: un viaje en tren por Inglaterra.", "start_url": "./", "scope": "./", "id": "./", "display": "standalone", "background_color": "#16191C", "theme_color": "#16191C", "lang": "es",
   "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}, {"src": "dunno.svg", "sizes": "any", "type": "image/svg+xml"}]}, ensure_ascii=False, indent=1))
 print(f"v{v} · index.html {len(html)//1024} KB · {len(units)} paradas · {len(words)} palabras · " + " · ".join(f"{k} {len(v)}" for k, v in D.items()) + f" · ejercicios {sum(len(t['ex']) for t in D['grammar'])} · audios {len(have)}")

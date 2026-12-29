@@ -1,0 +1,810 @@
+@@ deck traditions | C1 | Costumbres y rarezas
+quirky | peculiar, con un punto raro que hace gracia | It's a quirky little museum with a whole room devoted to teapots. | Es un museíto peculiar, con una sala entera dedicada a las teteras.
+barmy | chiflado, de locos (informal) | My uncle has this barmy plan to cross the Severn in a bathtub. | Mi tío tiene el plan descabellado de cruzar el Severn en una bañera.
+time-honoured | consagrado por la tradición, de toda la vida | We settled it in the time-honoured fashion: we tossed a coin. | Lo resolvimos como se ha hecho toda la vida: a cara o cruz.
+to hand down | transmitir, pasar de generación en generación | The costumes have been handed down from one team to the next. | Los trajes han ido pasando de un equipo al siguiente.
+a rite of passage | un rito de paso, algo por lo que hay que pasar | Getting lost at a festival is practically a rite of passage. | Perderse en un festival es casi un rito de paso.
+to die out | perderse, extinguirse | The custom nearly died out during the war. | La costumbre estuvo a punto de perderse durante la guerra.
+to catch on | cuajar, ponerse de moda | I said pickled-egg ice cream would never catch on, and I was right. | Dije que el helado de huevo en vinagre no cuajaría nunca, y acerté.
+a laughing stock | el hazmerreír | If we lose to the infant school again, we'll be the laughing stock of the county. | Si volvemos a perder contra los de infantil, seremos el hazmerreír del condado.
+tongue-in-cheek | irónico, medio en broma | Half the readers didn't realise the article was tongue-in-cheek. | La mitad de los lectores no se dio cuenta de que el artículo iba medio en broma.
+to take the biscuit | ser el colmo, llevarse la palma | I've heard some excuses in my time, but that one takes the biscuit. | He oído muchas excusas en mi vida, pero esa se lleva la palma.
+to keep a straight face | aguantarse la risa | I don't know how the vicar managed to keep a straight face. | No sé cómo consiguió el párroco aguantarse la risa.
+to go to great lengths | tomarse muchísimas molestias | They go to great lengths to make it look spontaneous. | Se toman muchísimas molestias para que parezca espontáneo.
+to be set in your ways | tener costumbres muy fijas, no cambiar ni a tiros | Grandad's too set in his ways to try a different brand of tea. | El abuelo es demasiado de costumbres fijas como para probar otra marca de té.
+to make a fool of yourself | hacer el ridículo | The only way to enjoy it is not to mind making a fool of yourself. | La única forma de disfrutarlo es que no te importe hacer el ridículo.
+to raise eyebrows | dar que hablar, causar extrañeza | A mayor in a chicken suit raised a few eyebrows, even here. | Un alcalde disfrazado de pollo dio que hablar, incluso aquí.
+bragging rights | el derecho a presumir | There's no prize money, just bragging rights until next year. | No hay premio en metálico, solo el derecho a presumir hasta el año que viene.
+
+@@ deck time | C1 | El paso del tiempo y las pruebas
+to stand the test of time | resistir el paso del tiempo | Few of those tower blocks have stood the test of time. | Pocos de aquellos bloques de pisos han resistido el paso del tiempo.
+to date back to | remontarse a, datar de | The oldest part of the wall dates back to Roman times. | La parte más antigua de la muralla se remonta a la época romana.
+to shed light on | arrojar luz sobre | The letters shed new light on their marriage. | Las cartas arrojan nueva luz sobre su matrimonio.
+conclusive | concluyente | The results are promising, but far from conclusive. | Los resultados prometen, pero distan mucho de ser concluyentes.
+to unearth | desenterrar, sacar a la luz | A farmer unearthed the statue while planting leeks. | Un agricultor desenterró la estatua mientras plantaba puerros.
+a hunch | una corazonada, un pálpito | I had a hunch she'd be back, so I kept her mug. | Tenía el pálpito de que volvería, así que guardé su taza.
+to jump to conclusions | sacar conclusiones precipitadas | Let's not jump to conclusions: there may be an innocent explanation. | No saquemos conclusiones precipitadas: quizá haya una explicación inocente.
+to debunk | desmontar (un mito, una teoría) | It took historians decades to debunk that story. | Los historiadores tardaron décadas en desmontar esa historia.
+in the nick of time | justo a tiempo, por los pelos | They photographed the painting in the nick of time, a day before the roof fell in. | Fotografiaron la pintura justo a tiempo, un día antes de que se hundiera el techo.
+in hindsight | viéndolo ahora, a toro pasado | In hindsight, lending him the van was a mistake. | A toro pasado, prestarle la furgoneta fue un error.
+since time immemorial | desde tiempos inmemoriales | Sheep have grazed here since time immemorial. | Aquí han pastado ovejas desde tiempos inmemoriales.
+to be none the wiser | quedarse igual, seguir sin enterarse | I read the instructions twice and I was still none the wiser. | Leí las instrucciones dos veces y me quedé igual.
+to overlook | pasar por alto | The one thing everybody had overlooked was the date on the envelope. | Lo único que todos habían pasado por alto era la fecha del sobre.
+a bygone era | una época pasada, otros tiempos | With its brass lamps and velvet seats, the carriage belongs to a bygone era. | Con sus lámparas de latón y sus asientos de terciopelo, el vagón es de otra época.
+to hold water | sostenerse (un argumento, una teoría) | It's a lovely theory, but it doesn't hold water. | Es una teoría preciosa, pero no se sostiene.
+painstaking | minucioso, concienzudo | Putting the vase back together was slow, painstaking work. | Recomponer el jarrón fue un trabajo lento y minucioso.
+
+@@ deck literature | C1 | Libros y crítica
+a page-turner | un libro que engancha, que no puedes soltar | It's hardly great literature, but it's a real page-turner. | No es gran literatura, pero engancha una barbaridad.
+to read between the lines | leer entre líneas | If you read between the lines, he's asking for his job back. | Si lees entre líneas, está pidiendo que le devuelvan el trabajo.
+an unreliable narrator | un narrador poco fiable | You only realise halfway through that she's an unreliable narrator. | Hasta la mitad no te das cuenta de que es una narradora poco fiable.
+thought-provoking | que da que pensar | The ending is thought-provoking without being preachy. | El final da que pensar sin caer en el sermón.
+heavy going | denso, que cuesta leer | I found the first hundred pages rather heavy going. | Las primeras cien páginas se me hicieron bastante cuesta arriba.
+to skim through | leer por encima | I only had time to skim through the report on the bus. | Solo me dio tiempo a leer el informe por encima en el autobús.
+dog-eared | con las esquinas dobladas, muy manoseado | He gave me his own dog-eared copy, full of notes. | Me regaló su propio ejemplar, todo manoseado y lleno de notas.
+a blurb | el texto de la contraportada | The blurb gives away far too much. | El texto de la contraportada cuenta demasiado.
+to be lost on someone | no captarlo alguien, resbalarle | The irony was completely lost on him. | No captó la ironía en absoluto.
+poignant | conmovedor (con un punto de tristeza) | There's a poignant scene where she sets the table for two. | Hay una escena conmovedora en la que pone la mesa para dos.
+bleak | desolador, sombrío | The novel is bleak, but oddly comforting. | La novela es desoladora, pero reconforta de una forma rara.
+long-winded | que se enrolla, farragoso | His emails are so long-winded that nobody gets to the end. | Sus correos son tan farragosos que nadie llega al final.
+well-read | leído, con muchas lecturas | She's incredibly well-read, but she never shows off about it. | Es una persona leidísima, pero nunca presume de ello.
+to strike a chord | tocar la fibra, hacer que te identifiques | The chapter about his father struck a chord with me. | El capítulo sobre su padre me tocó la fibra.
+to judge a book by its cover | juzgar por las apariencias | I know you shouldn't judge a book by its cover, but look at that tie. | Ya sé que no hay que juzgar por las apariencias, pero mira qué corbata.
+to gloss over | pasar de puntillas por, quitar importancia a | The biography glosses over his years in prison. | La biografía pasa de puntillas por sus años en la cárcel.
+
+@@ deck ethics | C1 | Derecho y dilemas
+to turn a blind eye to | hacer la vista gorda con | The teachers turned a blind eye to the odd paper plane. | Los profesores hacían la vista gorda con algún que otro avión de papel.
+a grey area | una zona gris, terreno ambiguo | Reading your partner's messages isn't a grey area: it's wrong. | Leer los mensajes de tu pareja no es una zona gris: está mal.
+the lesser of two evils | el mal menor | Selling the house was the lesser of two evils. | Vender la casa fue el mal menor.
+to be in breach of | incumplir, infringir (un contrato, una norma) | The company is clearly in breach of contract. | Está claro que la empresa incumple el contrato.
+a loophole | un vacío legal, una laguna | They found a loophole and paid no tax for years. | Encontraron un vacío legal y no pagaron impuestos durante años.
+a will | un testamento | He died without making a will, and chaos followed. | Murió sin hacer testamento, y luego fue el caos.
+an heir | un heredero | The only heir turned out to be a distant cousin in Toronto. | El único heredero resultó ser un primo lejano de Toronto.
+to sue | demandar, llevar a juicio | She threatened to sue the hairdresser. | Amenazó con demandar a la peluquera.
+to settle out of court | llegar a un acuerdo sin ir a juicio | In the end both sides agreed to settle out of court. | Al final las dos partes acordaron no ir a juicio.
+to give someone the benefit of the doubt | darle a alguien el beneficio de la duda | I'll give him the benefit of the doubt this time. | Esta vez le daré el beneficio de la duda.
+not to have a leg to stand on | no tener a qué agarrarse, tener todas las de perder | Without a receipt, you don't have a leg to stand on. | Sin el recibo tienes todas las de perder.
+a slippery slope | un terreno resbaladizo, el principio del fin | One biscuit before breakfast is a slippery slope. | Una galleta antes del desayuno es el principio del fin.
+a clear conscience | la conciencia tranquila | I handed in the wallet and went home with a clear conscience. | Entregué la cartera y me fui a casa con la conciencia tranquila.
+double standards | doble rasero | It's double standards: he's allowed to be late, but we aren't. | Es un doble rasero: él puede llegar tarde y nosotros no.
+to come clean | confesar, decir la verdad de una vez | It's time to come clean about who ate the trifle. | Ya es hora de confesar quién se comió el postre.
+in good faith | de buena fe | We signed the agreement in good faith. | Firmamos el acuerdo de buena fe.
+
+@@ deck sea | C1 | Modismos del mar
+to show someone the ropes | enseñarle a alguien cómo va todo | Rukhsana will show you the ropes on your first day. | Rukhsana te enseñará cómo va todo el primer día.
+plain sailing | coser y cantar, sin complicaciones | Once we'd got the visa, it was plain sailing. | Una vez que tuvimos el visado, fue coser y cantar.
+to be taken aback | quedarse de piedra, desconcertarse | I was taken aback by how blunt she was. | Me quedé de piedra al ver lo directa que era.
+by and large | en general, a grandes rasgos | By and large, the neighbours keep themselves to themselves. | En general, los vecinos van a lo suyo.
+to be all at sea | estar perdidísimo | I'm all at sea with this new software. | Estoy perdidísimo con este programa nuevo.
+to rock the boat | crear problemas, remover las cosas | He disagreed, but he didn't want to rock the boat. | No estaba de acuerdo, pero no quería crear problemas.
+to be in the same boat | estar en la misma situación | Nobody's been paid yet, so we're all in the same boat. | Todavía no ha cobrado nadie, así que estamos todos igual.
+to push the boat out | tirar la casa por la ventana | It's your fortieth, so let's push the boat out. | Cumples cuarenta, así que vamos a tirar la casa por la ventana.
+a drop in the ocean | una gota de agua en el mar | Fifty pounds is a drop in the ocean, but every little helps. | Cincuenta libras son una gota en el mar, pero todo suma.
+to keep your head above water | mantenerse a flote, ir tirando | The café is just about keeping its head above water. | La cafetería se mantiene a flote por los pelos.
+to run a tight ship | llevarlo todo con mano firme | Our head chef runs a tight ship: nobody's ever late twice. | Nuestra jefa de cocina lo lleva todo con mano firme: nadie llega tarde dos veces.
+to batten down the hatches | prepararse para lo que viene | The in-laws arrive on Friday, so batten down the hatches. | El viernes llegan mis suegros, así que hay que prepararse para lo que viene.
+the coast is clear | no hay moros en la costa | Tell me when the coast is clear and I'll bring in the cake. | Avísame cuando no haya moros en la costa y meto la tarta.
+to sail close to the wind | jugar con fuego, rozar el límite | You're sailing close to the wind with those expenses claims. | Estás jugando con fuego con esas notas de gastos.
+a loose cannon | un bala perdida, alguien imprevisible | He's brilliant on camera, but he's a bit of a loose cannon. | Ante la cámara es brillante, pero es un poco bala perdida.
+there are plenty more fish in the sea | hay más peces en el mar | Forget him: there are plenty more fish in the sea. | Olvídate de él: hay más peces en el mar.
+
+@@ grammar c1-1 | C1 | Inversión enfática | Never have I, not only did he y compañía
+Si abres la frase con una expresión negativa o restrictiva, el inglés coloca el auxiliar **delante del sujeto**, como en una pregunta. En español basta con mover palabras: «Nunca he visto nada igual». En inglés, *Never have I seen anything like it*.
+
+|Empiezas por|Ejemplo|Traducción
+|Never, Rarely, Seldom|Rarely does she lose.|Rara vez pierde.
+|Not only|Not only did he sing, he danced.|No solo cantó: también bailó.
+|Hardly… when|Hardly had I sat down when it rang.|Acababa de sentarme cuando sonó.
+|No sooner… than|No sooner had we left than it closed.|Nada más irnos, cerró.
+|Under no circumstances|Under no circumstances should you reply.|No contestes bajo ningún concepto.
+|Little|Little did I know.|Qué poco me imaginaba yo.
+
+Si no hay auxiliar, aparece *do, does* o *did* y el verbo vuelve a su forma base: *Not once did he smile* = No sonrió ni una vez.
+
+Con *only when*, *only after* y *not until*, la inversión no está al principio: va en la **oración principal**. *Only when I got home did I notice* = Solo al llegar a casa me di cuenta.
+
+*So* + adjetivo y *such* + *be* también invierten: *So bad was the coffee that…*, *Such was the noise that…*
+
+**¿Natural o pomposo?** Al hablar son normales *Not only…*, *Not once…*, *Little did I know* y la muy coloquial *No way am I doing that* = Ni de broma hago yo eso. *Under no circumstances* es de carteles y normas. *Hardly had…*, *Seldom* y *Such was…* son más de escritura: en una charla suenan literarios.
+
+> Si lo negativo es el sujeto, no hay inversión: *Nobody knew*, *Only Rosa knew*.
+err:
+- «Nunca he visto…» con *never* delante es *Never have I seen*, no *Never I have seen*.
+- *Under no circumstances* ya niega: *should you open it*, no *shouldn't you open it*.
+- Con *did*, el verbo va en forma base: *Not only did he arrive late*, no *did he arrived*.
+- *Only when I got home did I notice*, no *Only when did I get home I noticed*.
+- Las parejas son fijas: *no sooner… than* y *hardly… when*.
+ex:
+gap | Never ___ I ___ (see, present perfect) a longer queue than this one here. | have // seen | Hablas de toda tu vida hasta ahora: present perfect con el auxiliar delante del sujeto.
+mc | Not only ___ late, but he also forgot the tickets. | he arrived ; *did he arrive ; he did arrive ; did he arrived | Tras *not only* al principio, *did* + sujeto + forma base.
+gap | Little ___ he know that the whole office was listening. | did | *Little did he know* es una fórmula hecha para contar historias con intriga.
+gap | Not only ___ she ___ (speak, presente simple) Welsh, she teaches it as well. | does // speak | Sin otro auxiliar, tercera persona: *does* + forma base.
+mc | Under no circumstances ___ this door. | you should open ; shouldn't you open ; *should you open ; do you should open | La negación ya está en *no*: el verbo va en afirmativo y delante del sujeto.
+table | Dale la vuelta | Orden normal, Orden enfático | I have never seen = Never have I seen ; She rarely sings = Rarely does she sing ; They seldom agree = Seldom do they agree ; He had hardly eaten = Hardly had he eaten ; We had barely left = Barely had we left | El adverbio salta al principio y arrastra al auxiliar. Si no lo hay, *do* o *does*.
+gap | No sooner had I hung up ___ the phone rang again. | than | *Sooner* es un comparativo y por eso pide *than*.
+mc | No sooner ___ the washing out than it started to pour. | I had hung ; did I hung ; *had I hung ; I hung | *Had* + sujeto + participio para lo que pasó justo antes.
+order | Acabábamos de llegar cuando empezó a llover. | Hardly had we arrived when it started to rain. | *Hardly had…* suena a relato. Hablando: *We'd only just arrived when…*
+gap | Hardly had we sat down ___ the fire alarm went off. | when ; before | La pareja habitual es *hardly… when*. También se encuentra *before*, pero nunca *than*.
+mc | Only when the lights came on ___ how many people were there. | we did see ; saw we ; *did we see ; we saw | Con *only when*, se invierte la oración principal, no la de *when*.
+gap | Not until I got home ___ I realise I was wearing odd shoes. | did | *Not until* + frase normal y luego la inversión: *did I realise*.
+gap | ___ loud was the music that the neighbours' dog started howling. (so o such) | So | Delante de un adjetivo solo, *so*. Es de estilo literario.
+gap | ___ was her talent that nobody dared to play after her. (so o such) | Such | *Such* + *be* + nombre: «era tal su talento que…».
+mc | My brother wrecked my last car. No way ___ him this one. | am I lend ; do I lending ; I lending ; *am I lending | *No way* al principio invierte igual que *never*, pero es totalmente coloquial.
+gap | In two hours, not once ___ he ___ (say, pasado simple) sorry. | did // say | *Not once* es «ni una sola vez» y se usa mucho al hablar.
+order | En ningún caso se devolverá el dinero. | Under no circumstances will money be refunded. | Típico de un cartel. En la caja te dirán *Sorry, we don't do refunds*.
+gap | He doesn't eat meat, and ___ does his wife. | neither ; nor | Llevas tiempo invirtiendo sin saberlo: *neither does she* funciona igual.
+order | Qué poco sospechaban lo que les esperaba. | Little did they suspect what was coming.
+tr | Rara vez llega tarde. (ella; empieza por Rarely) | Rarely does she arrive late. ; Rarely is she late. ; Rarely does she get here late. ; Rarely does she get there late. ; Rarely does she turn up late. ; Rarely does she come late. ; Rarely does she show up late. | Con *arrive* necesitas *does*. Con *be*, el propio verbo cambia de sitio.
+tr | Nunca he comido tan bien. (empieza por Never) | Never have I eaten so well. ; Never have I eaten this well. ; Never have I eaten as well as this. ; Never have I eaten as well. ; Never have I eaten so well before. | *Never have I…* suena a crítica entusiasta. Normal: *I've never eaten so well*.
+tr | No solo es caro, sino que además es feo. (empieza por Not only) | Not only is it expensive, but it's also ugly. ; Not only is it expensive, it's also ugly. ; Not only is it expensive, but it's ugly too. ; Not only is it expensive, it's ugly too. ; Not only is it expensive, but it's ugly as well. ; Not only is it expensive, it's ugly as well. ; Not only is it expensive, but also ugly. ; Not only is it pricey, but it's also ugly. | *Is* pasa delante de *it*. El *but* es opcional y al hablar suele caer.
+
+@@ grammar c1-2 | C1 | Oraciones hendidas y foco | What I need is…, it was Ana who… y el do enfático
+Al hablar señalamos lo importante con la voz. Además, puedes partir la frase en dos y poner el foco donde quieras. En español lo haces a diario: «lo que necesito es…», «fue Ana quien…».
+
+|Foco|Ejemplo|Traducción
+|What… is|What I need is a coffee.|Lo que necesito es un café.
+|All… is|All I want is some peace.|Lo único que quiero es paz.
+|It is/was… who/that|It was Ana who rang.|Fue Ana quien llamó.
+|The reason (why)… is that|The reason I'm here is that I'm lost.|Estoy aquí porque me he perdido.
+|What… did was|What he did was hide.|Lo que hizo fue esconderse.
+|do, does, did|I do like it.|Sí que me gusta.
+
+**What y all.** Dentro va una frase con su orden normal y detrás, solo *is* o *was*. «Todo lo que quiero» es *all I want*, sin *what*.
+
+**It was… that.** Sirve para corregir o contrastar: *It was in Leeds that we met, not in York*. Con tiempos y lugares, *that*, aunque en español digas «donde» o «cuando».
+
+**Do enfático.** Es el «sí que» español. Lleva el acento de la frase: *She DID tell you* = Sí que te lo dijo. Ante un imperativo es hospitalidad: *Do sit down*.
+
+**¿Natural o pomposo?** *What I mean is…*, *All I'm saying is…* y *The thing is…* son puro inglés hablado: además te dan tiempo para pensar. *It was then that…* huele a narración. *It is I who am responsible* es correcto y suena a teatro. La gente dice *It's me who's responsible* o, sin más, *I'm responsible*.
+
+> Tres hendidas seguidas cansan. Guarda el foco para lo que de verdad importa.
+err:
+- «Lo que necesito es» es *What I need is*, no *What I need it's*.
+- «Todo lo que sé» es *All I know*, no *All what I know*.
+- «Fue Ana la que llamó» es *It was Ana who rang*, no *It was Ana the one who rang* ni *Was Ana who rang*.
+- «Fue en Leeds donde nos conocimos»: *It was in Leeds that we met*, mejor que *where*.
+- «Sí que me gusta» es *I do like it*, no *I yes like it* ni *Yes that I like it*.
+ex:
+gap | ___ I need is a good night's sleep. (lo que) | What | «Lo que», cuando no hay nada antes, es *what*.
+mc | ___ I want is a bit of peace and quiet. | All what ; *All ; The all ; It all | «Lo único que» o «todo lo que» es *all*, sin *what* detrás.
+gap | Back in 1998, it ___ (be) my grandmother who taught me to swim, not my father. | was | El *it* es obligatorio y el verbo concuerda con el tiempo de la historia.
+mc | It was Nigel ___ broke the window. | the one who ; what ; he who ; *who | «Fue Nigel el que» se queda en *It was Nigel who*. El «el» sobra.
+gap | I ___ like your haircut. It just took me by surprise. (auxiliar para «sí que», en presente) | do | *Do* en una afirmativa equivale a «sí que». Al hablar lleva el golpe de voz.
+mc | What annoys me ___ the way he talks to waiters. | it's ; that is ; *is ; are | El sujeto ya es *what annoys me*: no hace falta otro *it*.
+table | Pon el foco | Frase normal, Con what | I need time = What I need is time ; She hates waiting = What she hates is waiting ; They sell cheese = What they sell is cheese ; We saw a fox = What we saw was a fox ; He wanted a hug = What he wanted was a hug | Si la frase está en pasado, el *is* del medio pasa a *was*.
+gap | What he ___ (do) was climb out of the window. | did | Para enfocar una acción entera: *what he did was* + verbo, con o sin *to*.
+order | Fue entonces cuando lo entendí todo. | It was then that I understood everything. | «Cuando» aquí es *that*.
+gap | The reason ___ I'm calling is that we've had a complaint. (una palabra) | why ; that | *The reason why* o *the reason that*. Al hablar se omite sin problema.
+mc | The reason he left ___ he couldn't stand the noise. | it was that ; *was that ; was for ; that was | *The reason… was that*. Oirás *was because*, que mucha gente critica por redundante.
+gap | It wasn't until Friday ___ they told us. | that | *It wasn't until… that*: «hasta el viernes no nos lo dijeron».
+order | Lo único que hizo fue quejarse. | All he did was complain. | Tras *all he did was*, el verbo va en forma base.
+gap | What ___ (happen, pasado simple) was that they'd both booked the same table. | happened | *What happened was…* es la forma más natural de arrancar una explicación.
+mc | Where did we meet? ___ in Hull that we met, believe it or not. | Was ; There was ; *It was ; That was | En una hendida, el sujeto vacío es siempre *it*.
+gap | It's you ___ I'm worried about, not the car. (una palabra) | who ; that ; whom | *Who* o *that*, y la preposición al final. *Whom* es correcto, pero aquí suena tieso.
+gap | Do ___ (sit) down! You must be shattered. | sit | *Do* + imperativo es una invitación cálida, no una orden.
+gap | Where I disagree with you ___ (be) on the price. | is | También puedes enfocar con *where*: «en lo que no estoy de acuerdo es en…».
+order | El que me da pena es el perro. | It's the dog I feel sorry for. | Sin relativo y con *for* al final: así se dice en la calle.
+tr | Lo que me preocupa es el precio. (empieza por What) | What worries me is the price. ; What concerns me is the price. ; What I'm worried about is the price. ; What's worrying me is the price. ; What bothers me is the price. ; What I worry about is the price. ; What I'm concerned about is the price. ; What worries me is the cost. | *What worries me* es el sujeto entero, y luego *is* sin *it*.
+tr | Fue mi hermano quien llamó. (empieza por It) | It was my brother who called. ; It was my brother who rang. ; It was my brother who phoned. ; It was my brother that called. ; It was my brother that rang. ; It was my brother that phoned. | *Who* con personas. *That* también se oye.
+tr | Sí que me gusta, pero es caro. (usa do) | I do like it, but it's expensive. ; I do like it, but it's pricey. ; I do like it, but it's dear. ; I really do like it, but it's expensive. ; It's expensive, but I do like it. | «Sí que» es *do* delante del verbo, no *yes*.
+
+@@ grammar c1-3 | C1 | Participios y oraciones sin sujeto | Having finished, seen from above, with the shops closed
+Un participio te permite encajar una idea dentro de otra sin repetir sujeto ni conjunción. *I didn't know what to say, so I smiled* se convierte en *Not knowing what to say, I smiled* = Sin saber qué decir, sonreí.
+
+|Forma|Cuándo|Ejemplo
+|-ing|a la vez, o la causa|Walking home, I saw a fox.
+|having + participio|antes|Having eaten, we left.
+|participio pasado|sentido pasivo|Seen from above, it's tiny.
+|not + -ing|en negativo|Not wanting to argue, he left.
+|with + nombre + participio|circunstancia|With the shops closed, we starved.
+|on + -ing|«al» + infinitivo|On hearing the news, she cried.
+
+**La regla de oro.** El sujeto que falta es el de la oración principal. *Walking home, I saw a fox*: quien camina soy yo. *Walking home, a fox crossed the road* dice que quien volvía a casa era el zorro. Es el famoso *dangling participle*, el participio suelto, y en un examen o un correo queda fatal.
+
+Se libran algunas fórmulas ya hechas: *generally speaking* (en general), *judging by* (a juzgar por), *considering*, *given* (dado) y *having said that* (dicho esto).
+
+**¿Natural o pomposo?** *With the kids away…*, *Having said that…* y *Being a nurse, she knew what to do* se dicen todos los días. *Having finished dinner, we went out* es de texto escrito: hablando, *When we'd finished dinner*. *The meeting being over…*, sin *with*, es correcto, pero suena muy literario.
+
+> *With* es tu comodín: «con mis padres fuera», *with my parents away*. «Con la tele puesta», *with the telly on*.
+err:
+- «Estando lloviendo, nos quedamos» no es *Being raining, we stayed in*. Falta el sujeto: *As it was raining, we stayed in*.
+- «Una vez terminada la reunión» es *Once the meeting was over*, no *Once finished the meeting*.
+- «Después de terminar» es *After finishing* o *Having finished*, no *After finished*.
+- «Al entrar, se apagó la luz» no es *Entering, the light went out*: la luz no entró. *As I went in, the light went out*.
+- El *not* va delante: *Not knowing*, *Not having slept*.
+ex:
+gap | ___ (walk, una palabra) home last night, I found a twenty-pound note. | Walking | Dos acciones a la vez con el mismo sujeto, *I*: -ing.
+gap | ___ (not know) what to say, she just smiled. | Not knowing | La negación va delante del participio: *not* + -ing.
+mc | ___ his homework, he went out to play. | Finished ; Have finished ; *Having finished ; After finished | Una acción completa antes que la otra: *having* + participio.
+gap | ___ (see, una palabra) from the top of the tower, the cars look like toys. | Seen | Los coches son vistos, no ven: participio pasado.
+gap | With three people ___ (talk) at once, I couldn't hear a thing. | talking | *With* + nombre + -ing si el nombre hace la acción.
+mc | With the lift ___, we had to carry the piano up six floors. | was broken ; *broken ; breaks ; to broke | *With* + nombre + participio, sin verbo conjugado.
+table | De la frase completa al participio | Completa, Reducida | When I opened the box = Opening the box ; As I didn't want to wake her = Not wanting to wake her ; After we had eaten = Having eaten ; Because it was built in a hurry = Built in a hurry ; As she had not slept = Not having slept | Quitas la conjunción y el sujeto. El participio cuenta el resto.
+order | Se quedó allí plantado sin decir nada. | He stood there saying nothing. | El «sin decir» español es aquí *saying nothing*.
+gap | ___ (build, una palabra) in the 1880s, the pier has survived two fires. | Built | Al muelle lo construyeron: sentido pasivo, participio pasado.
+mc | Which sentence is correct? | Walking into the room, the smell hit me. ; Walking into the room, my phone rang. ; *Walking into the room, I noticed the smell. | Quien entra en la habitación tiene que ser el sujeto. Ni los olores ni los móviles entran andando.
+gap | On ___ (hear) the news, he burst out laughing. | hearing | *On* + -ing es «al» + infinitivo, con tono algo formal.
+order | Me contestó con la boca llena. | She answered me with her mouth full. | Con partes del cuerpo, posesivo: *her mouth*, no *the mouth*.
+gap | ___ (offer, una palabra) the job on the spot, she asked for a day to think it over. | Offered | Es a ella a quien le ofrecen el puesto: *offered*, no *offering*.
+mc | ___ raining, we had lunch indoors. | Being ; Been ; *As it was ; Having | «Estando lloviendo» no se puede calcar: el tiempo necesita *it*.
+gap | ___ (be, una palabra) left-handed, I've always hated these scissors. | Being | *Being* + característica da la causa: «como soy zurdo».
+gap | Not ___ (be, forma perfecta) there before, we got hopelessly lost. | having been | Causa anterior y negativa: *not having* + participio.
+gap | ___ speaking, the food was better than the company. (general) | Generally | Fórmula hecha: no hace falta que coincida el sujeto.
+mc | ___ the amount of coffee he drinks, it's a miracle he ever sleeps. | Considered ; Giving ; To consider ; *Given | *Given* es «teniendo en cuenta, dado». También valdría *considering*.
+order | Me pasé la mañana buscando las gafas. | I spent the morning looking for my glasses. | *Spend* + tiempo + -ing, sin preposición.
+tr | Sin saber qué hacer, llamé a mi madre. (empieza por Not) | Not knowing what to do, I called my mum. ; Not knowing what to do, I rang my mum. ; Not knowing what to do, I phoned my mum. ; Not knowing what to do, I called my mother. ; Not knowing what to do, I rang my mother. ; Not knowing what to do, I phoned my mother. ; Not sure what to do, I called my mum. ; Not sure what to do, I rang my mum. ; Not sure what to do, I phoned my mum. ; Not sure what to do, I called my mother. ; Not sure what to do, I rang my mother. ; Not sure what to do, I phoned my mother. | «Sin saber» es *not knowing*. *Without knowing* significa más bien «sin ser consciente».
+tr | Con las tiendas cerradas, no pudimos comprar pan. (empieza por With) | With the shops closed, we couldn't buy bread. ; With the shops closed, we couldn't buy any bread. ; With the shops shut, we couldn't buy bread. ; With the shops shut, we couldn't buy any bread. ; With the shops closed, we couldn't get any bread. ; With the shops shut, we couldn't get any bread. ; With the shops closed, we couldn't get bread. ; With the shops shut, we couldn't get bread. ; With the shops closed, we weren't able to buy any bread. ; With the shops closed, we weren't able to buy bread. ; With the shops shut, we weren't able to buy any bread. ; With the shops shut, we weren't able to buy bread. | *With* + nombre + participio. Aquí el sujeto puede ser distinto.
+tr | Habiendo leído el libro, no quiero ver la película. (empieza por Having) | Having read the book, I don't want to see the film. ; Having read the book, I don't want to watch the film. ; Having read the book, I have no wish to see the film. ; Having read the book, I've no desire to see the film. ; Having read the book, I have no desire to see the film. | Leer va antes y el sujeto es el mismo: *having* + participio.
+
+@@ grammar c1-4 | C1 | Condicionales avanzados e inversión | Had I known, should you need, but for
+Ya dominas el *if*. Ahora toca quitarlo. En tres casos puedes borrar *if* y poner el auxiliar delante del sujeto.
+
+|Con if|Sin if|Traducción
+|If I had known|Had I known|De haberlo sabido
+|If you should need help|Should you need help|Si necesitara ayuda
+|If I were to resign|Were I to resign|Si yo dimitiera
+
+El *should* de aquí no es «deberías»: es un «si por casualidad». Y en negativo no se contrae: *Had I not seen it*, nunca *Hadn't I seen it*.
+
+**De no ser por…**
+
+|Expresión|Tono
+|if it weren't for / if it hadn't been for|de cada día
+|were it not for / had it not been for|escrito, cuidado
+|but for|breve, de prensa o informe
+
+*But for the rain, it would have been perfect* = De no ser por la lluvia, habría sido perfecto.
+
+**Poner condiciones.** *As long as* es la conversación (*You can stay as long as you're quiet* = Puedes quedarte siempre que no hagas ruido). *Provided (that)* y *on condition that*, el contrato. *Supposing* plantea una hipótesis: *Supposing he says no?* = ¿Y si dice que no? Detrás de todas ellas, presente para hablar del futuro, nunca *will*.
+
+**¿Natural o pomposo?** *Should you have any questions* es normalísimo al cerrar un correo de trabajo, pero a un amigo le escribes *if you need anything*. *Had I known* se oye en gente que cuida lo que dice. *Were I to…* es muy formal. En cambio, *One more word and I'm off* (Una palabra más y me voy) es una condición sin *if* de pura calle.
+
+> *If you happen to see her…* = Si por casualidad la ves… Suaviza cualquier petición.
+err:
+- *Should you need anything*, sin *if* delante: nunca *If should you need*.
+- «De no haber llovido» es *Had it not rained*, no *Hadn't it rained*.
+- «Siempre que vuelvas pronto» (condición) es *as long as you come back early*, no *whenever* ni *as long as you will come*.
+- «Con la condición de que» es *on condition that*, no *with the condition that*.
+- «Si no fuera por ti» es *If it weren't for you*, no *If it wouldn't be for you*.
+ex:
+gap | ___ I known you were vegetarian, I'd have made something else. | Had | Sin *if*, el *had* del past perfect salta al principio.
+mc | ___ you need anything else, just give us a ring. | Would ; If should ; Shall ; *Should | *Should you need* equivale a *if you need*, con un punto de cortesía.
+gap | You can borrow the car as long as you ___ (bring) it back by ten. | bring | Tras *as long as*, presente aunque hables del futuro.
+gap | ___ (be) I in your shoes, I'd ask for it in writing. | Were | *Were I* equivale a *if I were*. Aquí no se usa *was*.
+mc | ___ for the noise, it would be a perfect flat. | Weren't it ; *Were it not ; Was not it ; If not were it | *Were it not for…*: el *not* se queda suelto detrás del sujeto.
+table | Quita el if | Con if, Sin if | If I had known = Had I known ; If you should need help = Should you need help ; If she were here = Were she here ; If we had not met = Had we not met ; If they were to ask = Were they to ask | Solo funciona con *had*, *should* y *were*.
+gap | But ___ the lifeguard, he would have drowned. | for | *But for* + nombre: «de no haber sido por».
+order | ¿Y si nos hubieran visto? | What if they had seen us?
+gap | If it ___ (not be) for my sister's help back then, I'd never have finished the course. | hadn't been ; had not been ; weren't ; were not ; wasn't ; was not | Lo más preciso es *hadn't been*, porque la ayuda es pasada. Con *weren't* o *wasn't* también se dice.
+mc | ___ we not stopped for petrol, we would have seen the start. | *Had ; Hadn't ; If had ; Would | El *not* ya está detrás del sujeto. *Hadn't we stopped* no existe como condicional.
+gap | ___ it rain, we'll move the picnic into the village hall. (un verbo modal) | Should | «Si por lo que sea llueve». El verbo va en forma base: *it rain*, no *it rains*.
+gap | Were you ___ (lose) your job tomorrow, how long could you manage? | to lose | *Were* + sujeto + *to* + verbo: hipótesis delicada o poco probable.
+mc | You can have a dog ___ you walk it yourself. | with the condition that ; so long ; *provided ; in case | *Provided* o *provided that*. *In case* es «por si» y aquí no pinta nada.
+order | Ni aunque me pagaran. | Not even if you paid me. | El inglés pone *you* donde el español usa el «ellos» impersonal.
+gap | I'd never have found the place ___ you not told me where to look. | had | La inversión también cabe en la segunda parte: *had you not told me*.
+gap | One more word from you ___ I'm going home. (una conjunción) | and | Amenaza coloquial sin *if*: orden o nombre + *and* + consecuencia.
+mc | Supposing the landlord ___ no, what's plan B? | will say ; saying ; *says ; to say | *Supposing* funciona como *if*: sin *will* detrás.
+gap | If you ___ (happen) to see Zainab, tell her I'm running late. | happen ; should happen | *Happen to* añade «por casualidad» y quita presión a la petición.
+order | Con la condición de que no se lo cuentes a nadie. | On condition that you don't tell anyone. | «Con la» desaparece: *on condition*, sin artículo.
+tr | De haberlo sabido, no habría venido. (yo; empieza por Had) | Had I known, I wouldn't have come. ; Had I known that, I wouldn't have come. ; Had I known, I would never have come. ; Had I known, I'd never have come. ; Had I known about it, I wouldn't have come. ; Had I known, I'd not have come. | El «lo» no hace falta: *Had I known* se basta solo.
+tr | Si no fuera por ti, me habría rendido. (empieza por If it) | If it weren't for you, I would have given up. ; If it weren't for you, I'd have given up. ; If it wasn't for you, I would have given up. ; If it wasn't for you, I'd have given up. ; If it hadn't been for you, I would have given up. ; If it hadn't been for you, I'd have given up. | «Rendirse» es *give up*. *But for you* sería más seco y más formal.
+tr | Puedes venir siempre que no te quejes. (usa as long as) | You can come as long as you don't complain. ; You can come along as long as you don't complain. ; You can come as long as you don't moan. ; You may come as long as you don't complain. ; You can come with us as long as you don't complain. ; As long as you don't complain, you can come. ; As long as you don't moan, you can come. | Este «siempre que» es una condición, no *whenever*.
+
+@@ grammar c1-5 | C1 | Subjuntivo y pasado irreal | It's vital that he be, it's high time we left
+El inglés también tiene subjuntivo, aunque casi no se ve. Es el **verbo en forma base**, sin -s ni tiempo, y aparece tras palabras que exigen, recomiendan o dicen que algo es vital.
+
+|Tras…|Ejemplo|Traducción
+|insist, demand, recommend, suggest|They insisted that she stay.|Insistieron en que se quedara.
+|vital, essential, crucial|It's vital that he be told.|Es vital que se lo digan.
+|en negativo, not + verbo|I suggest that he not drive.|Sugiero que no conduzca.
+
+En el Reino Unido es muy habitual *should*: *They insisted that she should stay*.
+
+**Pasado irreal.** Un pasado que no habla de ayer, sino de lo que no es real o aún no ocurre.
+
+|Expresión|Ejemplo|Traducción
+|it's (high) time|It's high time we left.|Ya va siendo hora de irnos.
+|would rather / would sooner|I'd sooner you didn't.|Preferiría que no.
+|as if / as though|He talks as if he were a lord.|Habla como si fuera un lord.
+
+Si el sujeto no cambia, *sooner* lleva infinitivo sin *to*: *I'd sooner walk* = Prefiero ir a pie.
+
+**Fósiles vivos:** *if need be* (si hace falta), *come what may* (pase lo que pase), *so be it* (pues que así sea), *as it were* (por así decirlo), *be that as it may* (sea como sea), *far be it from me* (no seré yo quien…).
+
+**¿Natural o pomposo?** *It's vital that he be informed* queda bien en un informe. A un compañero le dices *He really needs to know*. *It's high time* es de cada día y lleva reproche dentro. *Be that as it may* sirve para discrepar con guante blanco, o para reírte un poco de ti mismo.
+
+> No lo uses para todo: «quiero que vengas» sigue siendo *I want you to come*.
+err:
+- «Ya es hora de que nos vayamos» es *It's high time we left*, no *It's high time that we go*.
+- «Como si fuera mi jefe» es *as if he were my boss*, no *as if he would be my boss*.
+- «Es vital que esté aquí» es *It's vital that he be here* o *that he's here*, no *that he will be here*.
+- «Quiero que sea feliz» es *I want her to be happy*. *Want* nunca lleva este subjuntivo.
+- «Prefiero que no vengas» es *I'd sooner you didn't come*, no *I'd sooner that you not to come*.
+ex:
+gap | It's vital that every visitor ___ (sign, subjuntivo) the book. | sign ; should sign | Subjuntivo: forma base, sin -s, aunque el sujeto sea *every visitor*.
+mc | It's high time you ___ yourself a decent coat. | will buy ; would buy ; *bought ; have bought | *It's high time* + pasado simple, aunque el abrigo aún no exista.
+gap | It's high time we ___ (leave). The buses stop at eleven. | left ; were leaving | *Left* es lo habitual. *Were leaving* también vale: «ir saliendo».
+gap | He treats me as if I ___ (be, pasado) five years old. | were ; was | *Were* es lo cuidado. *Was* se oye igual o más al hablar.
+mc | The doctor insisted that she ___ at home. | to stay ; staying ; will stay ; *stay | *Insist that* + sujeto + forma base. También valdría *should stay*.
+gap | If need ___, we can all sleep in the van. | be | Subjuntivo fosilizado: «si hace falta».
+order | Ya va siendo hora de que madure. | It's high time he grew up. | *Grow up* es «madurar» en personas. *Mature* también existe, pero suena más serio y menos a reproche.
+gap | I'd sooner you ___ (not mention) it at tomorrow's meeting. | didn't mention ; did not mention | Distinto sujeto tras *I'd sooner*: pasado simple.
+table | Fórmulas con subjuntivo | Español, Inglés | si hace falta = if need be ; pase lo que pase = come what may ; pues que así sea = so be it ; por así decirlo = as it were ; sea como sea = be that as it may | Se aprenden enteras, sin tocar ni una palabra.
+mc | Far ___ from me to criticise, but that tie is a crime. | is it ; *be it ; it be ; it is | *Far be it from me to…* anuncia justo lo que dices que no vas a hacer.
+gap | She spoke as though she ___ (know) him for years, but they'd met that morning. | had known ; 'd known | Lo irreal es anterior al momento de hablar: past perfect.
+order | Sugirieron que esperara fuera. | They suggested that I wait outside. | *Suggest that* + sujeto + forma base. En el Reino Unido, también *I waited* o *I should wait*.
+gap | The rules require that all dogs ___ (keep, pasiva) on a lead. | be kept ; should be kept ; are kept | El subjuntivo de la pasiva es *be* + participio. *Are kept* es menos formal, pero correcto.
+mc | My mother would rather I ___ nearer home. | would live ; to live ; living ; *lived | *Would rather* + otra persona + pasado simple.
+gap | I'd sooner ___ (walk) than pay for parking. | walk | Mismo sujeto: infinitivo sin *to*, igual que con *would rather*.
+gap | The panel recommended that he ___ (not be, sin should) given a licence. | not be | En negativo no hay *don't*: *not* + forma base.
+mc | You talk about that dog as if he ___ a person. | would be ; be ; had being ; *were | *As if* + pasado irreal. Nunca *would* detrás.
+gap | Come what ___, I'm finishing this marathon. | may | *Come what may*: el verbo delante y *may* al final. Se dice al hablar, con cierto dramatismo.
+order | Me trató como si fuera idiota. | He treated me as if I were an idiot.
+tr | Ya es hora de que te disculpes. (usa high time) | It's high time you apologised. ; It's high time that you apologised. ; It's high time you said sorry. ; It's high time that you said sorry. ; It's high time you made an apology. ; It's high time you said you were sorry. | Pasado simple, no presente. *High* añade el «ya está bien».
+tr | Preferiría que no se lo dijeras a nadie. (empieza por I'd sooner) | I'd sooner you didn't tell anyone. ; I'd sooner you didn't tell anybody. ; I'd sooner you didn't tell anyone about it. ; I'd sooner you didn't tell anybody about it. ; I'd sooner you didn't say anything to anyone. ; I'd sooner you told no one. ; I'd sooner you told nobody. ; I'd sooner that you didn't tell anyone. | Petición educada con pasado irreal: el «no» suena mucho más suave que *Don't tell anyone*.
+tr | Se comporta como si fuera la dueña. (usa as if) | She behaves as if she owned the place. ; She behaves as if she owns the place. ; She acts as if she owned the place. ; She acts as if she owns the place. ; She behaves as if she were the owner. ; She behaves as if she was the owner. ; She acts as if she were the owner. ; She acts as if she was the owner. ; She's behaving as if she owned the place. ; She's acting as if she owned the place. ; She's behaving as if she were the owner. ; She's acting as if she were the owner. | Lo idiomático es *as if she owned the place*. Con *owns* también se dice: suena a que se lo cree.
+
+@@ placement
+c1-1 | Not until the train had left ___ my bag was still on it. | I realised | *did I realise | I did realise | had I realise
+c1-2 | ___ surprised me was how calm everyone seemed. | That | It | *What | The what
+c1-3 | ___ the keys at home, she had to climb in through the window. | Left | To leave | After left | *Having left
+c1-4 | ___ any problems, please contact reception. | *Should you have | If should you have | Would you have | You should have
+c1-5 | It's high time someone ___ him the truth. | tells | *told | will tell | would tell
+
+@@ culture u45 | Rodar tras un queso
+En Cooper's Hill, cerca de Gloucester, se suelta cada primavera un queso colina abajo y un grupo de adultos se tira detrás. La cuesta es tan empinada que casi nadie llega de pie. Gana quien cruza antes la meta, y el premio es el queso. Y no es lo único: hay *morris dancers* con cascabeles y, en Gales, gente que bucea en una zanja de turba (*bog snorkelling*). La regla común es tomarse lo ridículo muy en serio.
+
+@@ culture u46 | Piedras, solsticio y buenos modales
+De Stonehenge se sabe bastante: se levantó por fases, hace entre cuatro y cinco mil años, y algunas piedras vinieron de Gales. También que está alineado con el sol de los solsticios, y por eso cada junio se junta allí una multitud a ver amanecer. El para qué sigue abierto. Ideal para practicar el desacuerdo a la inglesa: *I'm not sure I'd go that far*. Traducción aproximada: no estoy de acuerdo en absoluto.
+
+@@ culture u47 | Hardy, vino blanco y Radio Four
+Thomas Hardy, hijo de esta comarca y arquitecto antes que novelista, convirtió Dorset en el Wessex de sus libros y Dorchester en Casterbridge. Hoy sus novelas son carne de *book club*: seis amigos, una botella y un libro que la mitad no ha terminado. De fondo podría sonar Radio 4, la emisora hablada de la BBC, con sus debates, su radionovela rural (*The Archers*) y el parte para barcos. Escucharla se asocia, con más o menos justicia, a la clase media.
+
+@@ culture u48 | La clase social, sin nombrarla
+Nadie te preguntará de qué clase eres. Lo deducirán por el acento, por el colegio (los *public schools* son los privados más caros, no los públicos) y por palabras sueltas. *Loo* o *lavatory* se asocian a la clase alta y media, y *toilet*, según los más esnobs, delata. La cena puede ser *supper*, *dinner* o *tea*, y cada una cuenta algo de tu familia. Son tópicos cada vez más flojos, pero todo el mundo los conoce. Tú, de fuera, tienes inmunidad.
+
+@@ culture u49 | Un idioma con agua salada
+Portsmouth lleva siglos ligada a la Marina, y el inglés está lleno de cubierta y velas. *To show someone the ropes* sería enseñar los cabos al marinero nuevo. *Taken aback* se decía del barco al que el viento le pegaba las velas contra el mástil. *By and large* mezcla dos formas de navegar respecto al viento, y de ahí «en general». Pero desconfía si alguien ve barcos en cada frase: muchas de esas historias se inventaron en tierra.
+
+@@ dialog cheeserolling | C1 | At the bottom of the hill | Ned | corredor veterano de la carrera del queso | informal | bm_lewis
+desc: Estás al pie de Cooper's Hill, cerca de Gloucester, un rato antes de la carrera del queso. A tu lado, un veterano con la rodilla vendada te mira los zapatos con preocupación.
+vocab: a daft tradition = una tradición absurda ; a hedge = un seto ; bragging rights = el derecho a presumir ; the catchers = los que frenan a los corredores abajo ; to risk your neck = jugarse el cuello ; to knock someone flat = tumbar a alguien
+phrases: What on earth possessed you? = ¿Pero qué te dio? ; I take my hat off to you. = Me quito el sombrero. ; I'm in no position to judge. = No soy quién para juzgar. ; Duly noted. = Tomo nota.
+n1: You're not thinking of running down that in those shoes, are you? || No pensarás bajar corriendo por ahí con esos zapatos, ¿no?
++ Good grief, no. I'm strictly here to watch. || Madre mía, no. Yo he venido a mirar y punto. >> n2
+- No, I'm here in quality of spectator. || No, estoy aquí en calidad de espectador. !! «En calidad de» no se calca: sería *as a spectator*. Y entre barro y queso, lo natural es *I'm just here to watch*.
++ I was, until I saw how steep it is. Should I be worried? || Lo pensaba, hasta que he visto la cuesta. ¿Debería preocuparme? >> n3
+n2: Very wise. That's what I said my first year, and twenty minutes later I was upside down in a hedge. || Muy sensato. Lo mismo dije yo mi primer año, y a los veinte minutos estaba boca abajo en un seto.
++ And yet here you are again. What on earth possessed you? || Y aquí estás otra vez. ¿Pero qué te dio? >> n4
++ Upside down in a hedge? Not quite the heroic finish you had in mind, then. || ¿Boca abajo en un seto? No era el final heroico que tenías pensado, entonces. >> n4
+- How ridiculous! You must have felt really ridiculous. || ¡Qué ridículo! Te sentirías ridículo de verdad. !! Gramaticalmente está bien, pero le llamas ridículo a la cara. Con alguien a quien acabas de conocer, quita hierro con ironía: *Not quite the finish you had in mind, then*.
+n3: Only if you're fond of your ankles. The trick is not to try and stay on your feet. Nobody does. || Solo si les tienes cariño a tus tobillos. El truco es no empeñarse en seguir de pie. Nadie lo consigue.
++ So the whole technique is basically falling with confidence? || ¿O sea, que la técnica consiste básicamente en caerse con convicción? >> n4
+- I see. And which is the sense of doing it? || Ya veo. ¿Y qué sentido tiene hacerlo? !! «Qué sentido tiene» es *What's the point?* Pero así, a secas, suena a que te parece una tontería. Más amable: *So what's the appeal?*
++ Right. And people do this of their own free will? || Ya. ¿Y la gente hace esto por voluntad propia? >> n4
+n4: Go on, laugh. I can't explain it either. You get a cheese and a year's worth of bragging rights, and somehow it's the highlight of my spring. || Venga, ríete. Yo tampoco sé explicarlo. Te llevas un queso y un año entero para presumir, y vete a saber por qué, es lo mejor de mi primavera.
++ I'd sooner buy my cheese in a shop, but I take my hat off to you. || Yo prefiero comprar el queso en una tienda, pero me quito el sombrero. >> n5
+- With all my respects, it seems to me a stupidity. || Con todos mis respetos, me parece una estupidez. !! La fórmula es *with all due respect*, y suele anunciar un ataque. Para opinar con cariño: *It's completely bonkers, and I love it*.
++ Not only do you risk your neck, you do it for cheese. I love it. || No solo te juegas el cuello, sino que lo haces por un queso. Me encanta. >> n5
+n5: That's the nicest thing anyone's said to me all day. What about where you're from? Any daft traditions? || Es lo más bonito que me han dicho en todo el día. ¿Y de donde tú vienes? ¿Alguna tradición absurda?
++ Plenty. We have a town where people throw tomatoes at each other, so I'm in no position to judge. || Un montón. Tenemos un pueblo donde la gente se tira tomates, así que no soy quién para juzgar. >> n6
++ Let's just say some of us run in front of bulls. A cheese seems almost sensible. || Digamos que algunos corren delante de los toros. Un queso parece casi sensato. >> n6
+- Yes, Spain has traditions very rooted and very typical of our folklore. || Sí, España tiene tradiciones muy arraigadas y muy típicas de nuestro folclore. !! El adjetivo va delante (*deep-rooted traditions*), pero lo que chirría es el tono de folleto. Charlando: *Oh, we've got our fair share*.
+n6: Ha! Fair play. Now, see those lads at the bottom? They're the catchers. Whatever you do, don't stand between them and the cheese. || ¡Ja! Bien dicho. ¿Ves a esos chavales de abajo? Son los que nos frenan. Pase lo que pase, no te pongas entre ellos y el queso.
++ Duly noted. And if it comes straight at me? || Tomo nota. ¿Y si viene directo hacia mí? >> n7
+- Understood. I won't put myself in the middle. || Entendido. No me pondré en medio. !! Suena a que no quieres meterte en una discusión. «No estorbaré» es *I'll keep out of the way*.
++ I'll stay well out of it and hold your coat. What if it bounces, though? || Me mantendré bien lejos y te guardo el abrigo. Pero ¿y si rebota? >> n7
+n7: Then you jump, and you don't stop to think about it. That thing's knocked grown men flat. || Entonces saltas, y no te paras a pensarlo. Ese bicho ha tumbado a hombres hechos y derechos.
++ Jump. Got it. I knew there was a reason I'd stretched this morning. || Saltar. Entendido. Ya sabía yo que por algo había estirado esta mañana. >> n8
+- Don't worry. I have very good reflexes and I will dodge it perfectly. || Tranquilo. Tengo muy buenos reflejos y lo esquivaré perfectamente. !! Correcto, pero suena a fanfarronada. Aquí se finge torpeza: *I'll do my best, but don't bet on it*.
++ Flattened by a cheese. Imagine explaining that at work. || Que te aplaste un queso. Imagínate contar eso en el trabajo. >> n8
+n8: That's the spirit! Right, this is my race. Hold my sandwich, would you? And if I'm not back in ten minutes, it's yours. || ¡Así me gusta! Bueno, esta es mi carrera. Sujétame el sándwich, ¿quieres? Y si en diez minutos no he vuelto, es tuyo.
+
+@@ dialog archaeologist | C1 | After the talk | Dr Anstey | arqueóloga que acaba de dar una charla | formal | bf_isabella
+desc: Has ido en Salisbury a una charla sobre Stonehenge. Al final, la arqueóloga, que ha visto tu cara de duda en la tercera fila, se te acerca.
+vocab: sceptical = escéptico ; an antler = un asta de ciervo ; a ditch = una zanja, un foso ; anybody's guess = algo que nadie sabe ; to be wary of = andarse con cuidado con ; a trench = una zanja de excavación
+phrases: To play devil's advocate… = Por hacer de abogado del diablo… ; Point taken. = Entendido, tiene razón en eso. ; One doesn't rule out the other. = Lo uno no quita lo otro. ; Would it be fair to say that…? = ¿Podríamos decir que…?
+n1: You looked rather sceptical during my talk. No, no, I'm delighted. Do tell me why. || Tenía usted cara de escepticismo durante la charla. No, no, si me encanta. Cuénteme por qué.
++ Sceptical is putting it strongly. I was just wondering how sure we can be about the dates. || Escepticismo es mucho decir. Solo me preguntaba hasta qué punto podemos estar seguros de las fechas. >> n2
++ I really enjoyed it. It's just the bit about the druids I'd like to come back to. || Me ha gustado mucho. Es solo la parte de los druidas, que me gustaría retomar. >> n3
+- Because in my opinion you are wrong about the dates. || Porque, en mi opinión, usted se equivoca con las fechas. !! Ni un fallo de gramática, pero *you are wrong* a una experta es una bofetada. Conviértelo en duda: *I was wondering how sure we can be about…*
+n2: A fair question. The dates are fairly solid: they come largely from antlers and bones left in the ditch. What we can't date is the reason. || Buena pregunta. Las fechas son bastante sólidas: salen en gran parte de astas y huesos que quedaron en el foso. Lo que no podemos fechar es el porqué.
++ So we know roughly when, but the why is anybody's guess? || Entonces sabemos más o menos cuándo, pero el porqué no lo sabe nadie. >> n4
+- So, in reality, you don't have any idea of why they made it. || O sea que, en realidad, no tienen ni idea de por qué lo hicieron. !! Suena a acusación. Echa la culpa a la incertidumbre, no a ella: *So the reason is still anybody's guess?* Y para un monumento, mejor *built* que *made*.
++ Would it be fair to say, then, that the purpose is still up in the air? || ¿Podríamos decir, entonces, que la finalidad sigue en el aire? >> n4
+n3: Ah, the druids. It was only in the seventeenth century that people began linking them to the stones, and the stones are far older. || Ah, los druidas. Hasta el siglo diecisiete nadie empezó a relacionarlos con las piedras, y las piedras son mucho más antiguas.
++ So they turned up, what, a couple of thousand years late? || O sea que llegaron, ¿qué, un par de miles de años tarde? >> n4
+- Then I was confused. Thank you for taking me out of my error. || Entonces estaba confundido. Gracias por sacarme de mi error. !! *Confused* es estar hecho un lío, no equivocarse: *I was mistaken*. Y «sacar del error» es *Thanks for putting me right*.
++ That'll teach me to trust films. So nobody knows what the builders believed? || Eso me pasa por fiarme de las películas. ¿Entonces nadie sabe en qué creían los constructores? >> n4
+n4: Precisely. We have a great many facts and very little certainty. Some colleagues say calendar, others say cemetery, and we've been disagreeing for decades, terribly politely. || Eso es. Tenemos muchísimos datos y muy pocas certezas. Unos colegas dicen que calendario, otros que cementerio, y llevamos décadas en desacuerdo, eso sí, educadísimamente.
++ Couldn't it have been both? One doesn't rule out the other. || ¿Y no pudo ser las dos cosas? Lo uno no quita lo otro. >> n5
+- Personally, I would discard the calendar. || Personalmente, yo descartaría el calendario. !! *Discard* es deshacerse de algo que ya no sirve. Descartar una posibilidad es *rule out*: *I'd be tempted to rule out the calendar*.
++ To play devil's advocate: couldn't the purpose have changed over time? || Por hacer de abogado del diablo: ¿no pudo cambiar la finalidad con el tiempo? >> n5
+n5: That's better put than in some of the papers I've read. I'd only be wary of projecting our own ideas onto them. || Eso está mejor expresado que en algunos artículos que he leído. Solo tendría cuidado con proyectar en ellos nuestras propias ideas.
++ Point taken. We'd like them to be just like us, only with bigger stones. || Tiene razón. Nos gustaría que fueran como nosotros, solo que con piedras más grandes. >> n6
+- But you also do it when you call it a temple. You're contradicting yourself. || Pero usted también lo hace cuando lo llama templo. Se contradice. !! La idea es buena y el tono, de interrogatorio. Hazlo pregunta: *But aren't we doing just that when we call it a temple?*
++ That's fair. But aren't we doing just that when we call it a temple? || En eso tiene razón. Pero ¿no hacemos precisamente eso cuando lo llamamos templo? >> n7
+n6: Ha! I may steal that for my next lecture. Tell me, have you been up there at sunrise? || ¡Ja! Puede que se lo robe para mi próxima conferencia. Dígame, ¿ha estado allí al amanecer?
++ Not yet. I'd sooner go when there's nobody about, if such a time exists. || Todavía no. Preferiría ir cuando no haya nadie, si es que existe ese momento. >> n8
+- Not yet, but it makes me a lot of illusion. || Todavía no, pero me hace mucha ilusión. !! La «ilusión» de las ganas no es *illusion*, que es un engaño de los sentidos. Aquí: *Not yet, but I'd love to*.
++ Only once, with several hundred other people and a man playing the didgeridoo. || Solo una vez, con varios cientos de personas y un señor tocando el didyeridú. >> n8
+n7: Touché. "Temple" is doing rather a lot of work in that sentence, I admit. What would you call it? || Touché. Reconozco que la palabra «templo» carga con mucho peso en esa frase. ¿Usted cómo lo llamaría?
++ A monument, perhaps. It's vague, but at least it's honest. || Monumento, quizá. Es impreciso, pero al menos es sincero. >> n8
+- I would put it "the stones" and point. || Yo le pondría «las piedras» y punto. !! «Y punto» es *full stop* o *and leave it at that*. Y poner un nombre es *call*: *I'd call it "the stones" and leave it at that*.
++ I'd settle for "a very large question mark". || Yo me conformaría con «un signo de interrogación enorme». >> n8
+n8: You'd fit in rather well here. We take volunteers on the dig every summer, if you don't mind mud. And please, do keep asking awkward questions. || Encajaría usted muy bien aquí. Todos los veranos cogemos voluntarios para la excavación, si no le importa el barro. Y por favor, siga haciendo preguntas incómodas.
+
+@@ dialog bookclub | C1 | Did you finish it? | Cordelia | anfitriona del club de lectura | informal | bf_emma
+desc: Primera noche en un club de lectura de Dorchester. Tocaba «Lejos del mundanal ruido», de Thomas Hardy. Cordelia te abre la puerta con una copa en la mano.
+vocab: a slow burner = una historia que va cogiendo fuerza poco a poco ; heavy going = denso, que cuesta leer ; to skim = leer por encima ; a blurb = el texto de la contraportada ; bossy = mandón ; livestock = ganado
+phrases: What did you make of it? = ¿Qué te pareció? ; It got under my skin. = Se me metió dentro. ; I'll give you that. = Eso te lo reconozco. ; I'm half persuaded. = Me tienes medio convencido.
+n1: Come in, come in, shoes wherever you like. The wine's on the side. So, be honest: did you finish it? || Pasa, pasa, los zapatos donde quieras. El vino está en la encimera. A ver, con sinceridad: ¿lo has terminado?
++ I did, just. Having read the last page on the bus, I'm still recovering. || Sí, por los pelos. He leído la última página en el autobús y todavía me estoy recuperando. >> n2
++ Define "finish". I skimmed a few chapters about sheep. || Define «terminar». Leí por encima unos cuantos capítulos sobre ovejas. >> n3
+- Yes, although it has cost me a lot. || Sí, aunque me ha costado mucho. !! *It cost me a lot* habla de dinero o de un sacrificio. Un libro que cuesta leer es *heavy going*: *Yes, though it was heavy going in places*.
+n2: Good for you! That makes two of us, out of nine. And? What did you make of it? || ¡Bien hecho! Ya somos dos, de nueve. ¿Y? ¿Qué te pareció?
++ It's a slow burner, but it really got under my skin. || Va cogiendo fuerza poco a poco, pero se me metió dentro. >> n4
+- It's a very achieved novel. || Es una novela muy lograda. !! «Logrado» no es *achieved*. Un crítico diría *It's beautifully done* o *very accomplished*. En un salón con vino, *It's so well done* sobra y basta.
++ Beautifully written, if a touch gloomy. Nobody warned me about the sheep. || Preciosamente escrita, aunque un pelín sombría. Nadie me avisó de lo de las ovejas. >> n4
+n3: Ha! You're in good company. Half of us only ever read the blurb. So what put you off? || ¡Ja! Pues estás en buena compañía. La mitad solo leemos la contraportada. ¿Y qué te echó para atrás?
++ The descriptions, mostly. Three pages on a hill, and we still hadn't reached the top. || Las descripciones, sobre todo. Tres páginas de colina y seguíamos sin llegar arriba. >> n4
+- The rhythm, that is very slow. || El ritmo, que es muy lento. !! El ritmo de una novela es *the pace*. *Rhythm* es el de la música o el de una frase. Di *The pace, mostly. It's a bit slow*.
++ Nothing put me off, exactly. Life just got in the way. || No es que me echara para atrás nada. Es que se cruzó la vida. >> n4
+n4: Well, don't hold back tonight. My theory is that Bathsheba is the only sensible person in the whole book. Discuss. || Bueno, esta noche no te cortes. Mi teoría es que Bathsheba es la única persona sensata de todo el libro. Coméntese.
++ Really? I'd have said the opposite. She marries the one man she shouldn't. || ¿Tú crees? Yo habría dicho lo contrario. Se casa con el único con el que no debería. >> n5
++ I can see that. Everyone else does seem to be waiting for bad news. || Lo entiendo. Los demás sí que parecen estar esperando malas noticias. >> n6
+- I'm not agree with you at all. I don't think like you. || No estoy nada de acuerdo contigo. Yo no pienso como tú. !! *Agree* es verbo: *I don't agree*. Pero además suena a portazo. En un club de lectura: *Hmm, I'm not so sure* o *I read it differently*.
+n5: Ouch! All right, I'll give you Sergeant Troy. But at least she gets it wrong on her own terms. || ¡Uy! Vale, lo del sargento Troy te lo reconozco. Pero al menos se equivoca a su manera.
++ Fair enough. Put like that, I'm half persuaded. || Vale. Dicho así, casi me convences. >> n7
+- Well, that is your opinion. || Bueno, esa es tu opinión. !! *That's your opinion* suena a «y no vale nada». Para discrepar sin enfriar la noche: *I suppose it depends how you read it*.
++ True. Give me a heroine who makes mistakes over a saint any day. || Es verdad. Entre una heroína que mete la pata y una santa, me quedo con la primera. >> n7
+n6: Exactly! Thank you. Malcolm, who's only read the blurb, says I only like her because she's bossy and runs her own farm. || ¡Exacto! Gracias. Malcolm, que solo ha leído la contraportada, dice que me cae bien solo porque es mandona y lleva su propia granja.
++ Coming from a man who's read one paragraph, that's quite something. || Viniendo de alguien que ha leído un párrafo, tiene mérito. >> n7
++ And is he entirely wrong? || ¿Y se equivoca del todo? >> n7
+- What a face Malcolm has! || ¡Qué cara tiene Malcolm! !! La «cara» de caradura es *cheek* o *nerve*: *What a cheek!* o *He's got a nerve!* Lo tuyo comenta sus facciones.
+n7: Oh, I like you. You can come again. Now, somebody has to choose the next one, and I've a feeling it's going to be you. || Ay, me caes bien. Puedes volver. Bueno, alguien tiene que elegir el próximo, y me da a mí que te va a tocar.
++ How about something shorter? And preferably with no livestock. || ¿Qué tal algo más corto? Y a ser posible, sin ganado. >> n8
+- I propose you a very recommendable Spanish novel. || Te propongo una novela española muy recomendable. !! *Propose you* no funciona, y *recommendable* apenas se usa. Mejor: *Can I suggest a Spanish one? It's well worth reading*.
++ In that case, could I tempt you with a Spanish one? In translation, don't panic. || En ese caso, ¿os tienta una española? Traducida, que no cunda el pánico. >> n8
+n8: Perfect. I'll put it on the list, hardly anyone will read it, and we'll have a lovely evening. More wine? || Perfecto. La apunto en la lista, no se la leerá casi nadie y pasaremos una noche estupenda. ¿Más vino?
+
+@@ dialog solicitor | C1 | The second drawer | Mr Lyle | abogado de Winchester | formal | bm_george
+desc: Tu antigua casera de Winchester, la señora Abernethy, te ha dejado en herencia su escritorio. En un cajón has encontrado un sobre lleno de billetes y has ido a ver a su abogado.
+vocab: a will = un testamento ; a drawer = un cajón ; to have a claim = tener derecho a reclamar ; to hold water = sostenerse ; to put it in writing = ponerlo por escrito ; to have a clear conscience = tener la conciencia tranquila
+phrases: Not in so many words. = No con esas palabras. ; I don't want it hanging over me. = No quiero tenerlo ahí pendiente. ; for the record = que conste ; I wouldn't say no. = No le haría ascos.
+n1: Do sit down. I understand you've found something in Mrs Abernethy's desk. How much are we talking about? || Siéntese, por favor. Tengo entendido que ha encontrado algo en el escritorio de la señora Abernethy. ¿De cuánto estamos hablando?
++ Somewhere in the region of four thousand pounds, in cash. I haven't touched it. || De unas cuatro mil libras, en efectivo. No lo he tocado. >> n2
+- Some four thousand pounds. I suppose it's black money. || Unas cuatro mil libras. Supongo que es dinero negro. !! *Black money* apenas se dice. Lo normal es *undeclared cash*. Y soltar esa sospecha en un despacho, sin pruebas, deja mal a la difunta.
++ Rather a lot, I'm afraid. Enough to keep me awake at night. || Bastante, me temo. Lo suficiente como para quitarme el sueño. >> n2
+n2: I see. Now, strictly speaking, she left you the desk, not its contents. Had she ever mentioned the money to you? || Ya veo. Pues bien, en sentido estricto, le dejó el escritorio, no lo que hay dentro. ¿Le había hablado alguna vez de ese dinero?
++ Not a word. Had I known, I'd have asked her to put it in writing. || Ni una palabra. De haberlo sabido, le habría pedido que lo pusiera por escrito. >> n3
++ Not in so many words, though she did tell me to take good care of the drawers. || No con esas palabras, aunque sí que me dijo que cuidara bien los cajones. >> n4
+- Never, I give you my word of honour. || Nunca, le doy mi palabra de honor. !! Correcto, pero de melodrama: nadie te ha acusado de nada y tanta solemnidad despierta sospechas. Basta con *No, never* o *Not that I recall*.
+n3: Quite. People so rarely do. The difficulty is that her nephew, should he hear of it, may well have a claim. || Claro. Casi nadie lo hace. El problema es que su sobrino, si se enterase, bien podría reclamarlo.
++ Then I'd rather he heard it from me. I don't want it hanging over me. || Entonces prefiero que se entere por mí. No quiero tenerlo ahí pendiente. >> n5
+- And if I make as if I hadn't found anything? || ¿Y si hago como si no hubiera encontrado nada? !! «Hacer como si» es *pretend* o *act as if*: *What if I just pretended I hadn't found it?* Ojo, que ante un abogado conviene añadir *hypothetically*.
++ Supposing, purely hypothetically, I said nothing. What would happen? || Suponiendo, de forma puramente hipotética, que no dijera nada. ¿Qué pasaría? >> n6
+n4: Interesting. Suggestive, even, but I doubt it would hold water in court. Her nephew may well have a claim, should he hear of it. || Interesante. Sugerente, incluso, pero dudo que se sostuviera ante un juez. Su sobrino bien podría reclamarlo, si se enterase.
++ In that case he ought to be told. I'd like to keep a clear conscience. || En ese caso habría que decírselo. Me gustaría tener la conciencia tranquila. >> n5
++ Let's say, purely hypothetically, that he never did hear of it. || Pongamos, de forma puramente hipotética, que nunca se enterara. >> n6
+- What a brown! I wash my hands. || ¡Menudo marrón! Me lavo las manos. !! Un «marrón» no tiene color en inglés: *What a mess!* Y es *wash my hands of it*, con *of it*. Sin eso, vas al baño.
+n5: That does you credit. You'd be surprised how seldom I hear it. Shall I write to him, or would you prefer to do it yourself? || Eso le honra. Le sorprendería lo poco que lo oigo. ¿Le escribo yo o prefiere hacerlo usted?
++ I'd be grateful if you did, provided it doesn't sound like a threat. || Se lo agradecería, siempre que no suene a amenaza. >> n7
+- It's the same for me. Write him yourself, if you want. || Me da igual. Escríbale usted, si quiere. !! Suena a desgana, casi a desplante. El «me da igual» cortés es *I don't mind either way* o *Whichever is easier for you*. Y en inglés británico es *write to him*.
++ I'll ring him first. A solicitor's letter might give him a fright. || Lo llamo yo primero. Una carta de un abogado podría asustarle. >> n7
+n6: Hypothetically, very possibly nothing. In practice, I must advise against it, and you would think about it every time you opened a drawer. || Hipotéticamente, muy posiblemente nada. En la práctica, debo desaconsejárselo, y usted se acordaría cada vez que abriera un cajón.
++ You're right. I'd never sleep again. Let's do it properly. || Tiene razón. No volvería a dormir. Hagámoslo bien. >> n7
+- Okay, okay, don't put yourself like that. || Vale, vale, no se ponga así. !! No existe *put yourself like that*. Un amigo te diría *All right, keep your hair on!* Con un abogado, mejor un digno *Point taken*.
++ Point taken. For the record, I was only ever speaking hypothetically. || Entendido. Que conste que en todo momento hablaba hipotéticamente. >> n7
+n7: Splendid. Between ourselves, the nephew isn't short of a bob or two, and he was very fond of his aunt. I shouldn't be surprised if he told you to keep it. || Estupendo. Entre nosotros, al sobrino no le falta el dinero, y quería mucho a su tía. No me extrañaría que le dijera que se lo quedara.
++ That's not why I'm doing it, but I wouldn't say no. || No lo hago por eso, pero no le haría ascos. >> n8
++ Stranger things have happened. Thank you for being so frank. || Cosas más raras se han visto. Gracias por su franqueza. >> n8
+- Hopefully! The money would come to me very well. || ¡Ojalá! El dinero me vendría muy bien. !! «Venir bien» es *come in handy*: *It would certainly come in handy*. Y dicho con menos entusiasmo, que acabas de quedar como una persona íntegra.
+n8: Good. One last thing before you go: did you try the drawer underneath? In my experience, there's usually a second envelope. || Bien. Una última cosa antes de que se vaya: ¿ha mirado en el cajón de abajo? Según mi experiencia, suele haber un segundo sobre.
+
+@@ dialog council | C1 | Two minutes for a bench | Councillor Frobisher | concejala de Portsmouth | formal | bf_isabella
+desc: El ayuntamiento de Portsmouth quiere quitar unos bancos viejos del paseo marítimo. Has pedido la palabra en una reunión con vecinos y la concejala te escucha.
+vocab: the seafront = el paseo marítimo ; a bench = un banco (para sentarse) ; a false economy = un ahorro que sale caro ; a lamp post = una farola ; a plaque = una placa ; a splinter = una astilla
+phrases: That's one way of putting it. = Es una forma de decirlo. ; Be that as it may… = Sea como sea… ; I take the point. = Entiendo lo que dice. ; Thank you for hearing me out. = Gracias por escucharme hasta el final.
+n1: You have two minutes. I gather you're not entirely happy about our plans for the seafront benches. || Tiene dos minutos. Tengo entendido que nuestros planes para los bancos del paseo no le entusiasman.
++ That's one way of putting it. It's high time somebody asked the people who sit on them. || Es una forma de decirlo. Ya va siendo hora de que alguien pregunte a quienes se sientan en ellos. >> n2
+- I'm totally against, and I demand that you leave them where they are. || Estoy totalmente en contra y exijo que los dejen donde están. !! *I demand* convierte la petición en ultimátum y te deja sin aliados. Aquí se dice *I'd urge you to reconsider*. Y es *against it*, con objeto.
++ Not entirely, no. With respect, removing them strikes me as a false economy. || No del todo, no. Con el debido respeto, quitarlos me parece un ahorro que saldrá caro. >> n3
+n2: We did consult residents, for six whole weeks. There was a notice. || Consultamos a los vecinos, seis semanas enteras. Había un aviso.
++ On a lamp post, at knee height. I'd hardly call that asking. || En una farola, a la altura de la rodilla. Yo a eso no lo llamaría preguntar. >> n4
+- Yes, but nobody found it out. || Sí, pero nadie se enteró. !! *Find out* es descubrir algo, a menudo oculto. «No se enteró nadie» de un aviso es *nobody knew about it* o *word never got round*.
++ I don't doubt it. But the people I'm thinking of don't go looking for notices. || No lo dudo. Pero la gente en la que estoy pensando no va por ahí buscando avisos. >> n4
+n3: Does it? They cost a small fortune to maintain. The salt ruins them. || ¿Ah, sí? Mantenerlos cuesta un dineral. La sal los destroza.
++ I'm sure it does. But what does it cost us when people stop going out? || No me cabe duda. Pero ¿cuánto nos cuesta que la gente deje de salir? >> n4
++ Be that as it may, for some people that bench is the only chat they get all day. || Sea como sea, para algunos ese banco es la única conversación del día. >> n4
+- Perhaps, but the money is not everything in this life. || Quizá, pero el dinero no lo es todo en esta vida. !! En general, sin *the*: *money isn't everything*. Aun así, a quien cuadra las cuentas le suena a sermón. Mejor habla de personas concretas.
+n4: I do take the point. But by and large, the complaints we get are about the state they're in. What would you have us do? || Entiendo lo que dice. Pero, en general, las quejas que recibimos son por el estado en que están. ¿Qué quiere que hagamos?
++ I'd suggest that each bench be sponsored by a local business. A small plaque would do. || Propondría que cada banco lo patrocinara un negocio de la zona. Con una plaquita bastaría. >> n5
+- Put new ones and ready. || Poner unos nuevos y listo. !! «Y listo» es *and that's that* o *job done*, y los bancos se ponen con *put in*. Además, dicho así parece que el dinero cae del cielo: *Couldn't we simply replace them?*
++ Let residents look after them. Half my street would turn up with a paintbrush. || Dejar que los cuiden los vecinos. Media calle mía aparecería con una brocha. >> n6
+n5: Sponsored benches. That's by no means the worst idea I've heard this evening. Would you be willing to draw up a proposal? || Bancos patrocinados. No es ni mucho menos la peor idea que he oído esta tarde. ¿Se animaría a redactar una propuesta?
++ I'd be glad to, as long as nobody expects me to chair a committee. || Con mucho gusto, siempre que nadie espere que presida un comité. >> n7
++ If need be, yes. I'd sooner do the painting, though. || Si hace falta, sí. Aunque prefiero encargarme de la pintura. >> n7
+- Of course, I'm enchanted to do it. || Por supuesto, encantado de hacerlo. !! *Enchanted* es de cuento de hadas. «Encantado de hacerlo» es *I'd be delighted to* o *I'd be happy to*.
+n6: Volunteers are all very well, until someone gets a splinter and sues us. We're sailing rather close to the wind as it is. || Los voluntarios están muy bien, hasta que alguien se clava una astilla y nos demanda. Bastante estamos jugando ya con fuego.
++ Then let's get it all in writing. It's only paint, after all. || Pues pongámoslo todo por escrito. Al fin y al cabo, solo es pintura. >> n7
+- Woman, don't exaggerate! || ¡Mujer, no exagere! !! El «mujer» cariñoso no existe aquí: *Woman!* es un insulto. Para quitar hierro: *Surely it wouldn't come to that*.
++ Understood. Suppose we started with a single bench and saw how it went? || Entendido. ¿Y si empezáramos con un solo banco y viéramos qué tal? >> n7
+n7: Very well. Put something on paper by the end of the month and I'll see that it's discussed. I can't promise it'll be plain sailing. || Muy bien. Póngalo por escrito antes de fin de mes y me encargaré de que se debata. No puedo prometerle que vaya a ser coser y cantar.
++ I wouldn't expect it to be. Thank you for hearing me out. || No lo esperaba. Gracias por escucharme hasta el final. >> n8
+- Perfect. I stay pending of your answer. || Perfecto. Quedo pendiente de su respuesta. !! No hay calco posible: *I look forward to hearing from you* en un correo, o *I'll wait to hear from you* en persona.
++ Understood. You may be taken aback by how many people turn up, though. || Entendido. Aunque a lo mejor le sorprende la cantidad de gente que viene. >> n8
+n8: Good. And between you and me, the third bench from the pier is mine. I eat my sandwiches there every Thursday, so do hurry up. || Bien. Y entre usted y yo, el tercer banco desde el muelle es el mío. Me como ahí el sándwich todos los jueves, así que dese prisa.
+
+@@ dialog seminar | C1 | In defence of boredom | Professor Adair | profesor que dirige el seminario | formal | bm_lewis
+desc: Seminario universitario, nueve de la mañana. Te toca defender ante el grupo una idea poco popular: que aburrirse es bueno. El profesor disfruta buscándole las cosquillas a todo el mundo.
+vocab: a claim = una afirmación, una tesis ; to overlap = solaparse ; undervalued = infravalorado ; to concede = conceder, admitir ; to hedge = matizar para no pillarse los dedos ; a footnote = una nota al pie
+phrases: There's some overlap, I grant you. = Algo se solapan, lo reconozco. ; That's a fair challenge. = Es una objeción justa. ; I'd turn that round. = Yo le daría la vuelta a eso. ; all the more reason to = razón de más para
+n1: Right, let's make a start. Your claim is that boredom is good for us. I've sat through enough meetings to have my doubts. Convince me. || Bueno, empecemos. Su tesis es que aburrirse nos viene bien. He aguantado suficientes reuniones como para tener mis dudas. Convénzame.
++ What I'm arguing is slightly narrower: that we need some empty time in order to think. || Lo que sostengo es algo más concreto: que necesitamos un rato vacío para poder pensar. >> n2
+- I'm going to demonstrate that I'm right. || Voy a demostrar que tengo razón. !! En un seminario suena a combate. Una tesis se plantea, no se impone: *I'd like to argue that…* o *I hope to show that…*
++ I thought you might. Could I start with an example rather than a definition? || Me lo imaginaba. ¿Podría empezar con un ejemplo en vez de una definición? >> n3
+n2: Good, narrower is better. But isn't that simply rest by another name? || Bien, cuanto más concreto, mejor. Pero ¿eso no es descansar, solo que con otro nombre?
++ Not quite. Rest is something you choose, whereas boredom is something you put up with. || No exactamente. El descanso se elige, mientras que el aburrimiento se aguanta. >> n4
+- No. They are not the same concept. || No. No son el mismo concepto. !! El *No* seco cierra la puerta, y la frase no da ningún motivo. Entra con *Not quite* y explica la diferencia.
++ There's some overlap, I grant you. The difference is whether you're enjoying it. || Algo se solapan, lo reconozco. La diferencia está en si lo disfrutas. >> n4
+n3: By all means. Examples are usually where the trouble starts. || Faltaría más. Es en los ejemplos donde suelen empezar los problemas.
++ Think of a child on a long car journey. Having run out of things to do, she invents a game. || Piense en una niña en un viaje largo en coche. Cuando se le acaba todo lo que tenía para hacer, se inventa un juego. >> n4
++ Take queues. Deprived of their phones, people start noticing things, or even talking. || Pongamos las colas. Sin el móvil, la gente empieza a fijarse en las cosas, o hasta a hablar. >> n4
+- We can put the case of a child in a car. || Podemos poner el caso de una niña en un coche. !! «Poner el caso de» es *take*: *Take a child on a long car journey, for example*. *Put the case for* existe, pero es exponer los argumentos a favor de algo.
+n4: All right, I'm with you so far. But where's the evidence? One could just as easily say that bored people set fire to things. || De acuerdo, hasta aquí le sigo. Pero ¿dónde están las pruebas? Igual de fácil sería decir que la gente aburrida le prende fuego a las cosas.
++ That's a fair challenge. I'd claim only that boredom creates the conditions for ideas. || Es una objeción justa. Yo solo diría que el aburrimiento crea las condiciones para tener ideas. >> n5
+- There are many studies that prove it. || Hay muchos estudios que lo demuestran. !! La siguiente pregunta será «¿cuáles?». Y *prove* es demasiado fuerte. Académicamente: *There's some evidence to suggest that…*, y tener uno a mano.
++ Some of them do. I'm not saying it's harmless, merely that it's undervalued. || Alguna lo hace. No digo que sea inofensivo, solo que está infravalorado. >> n5
+n5: Better. You've conceded something and lost nothing by it. Now, Anjali thinks boredom is a luxury, something for people with time on their hands. || Mejor. Ha cedido en algo y no ha perdido nada. Bien, Anjali cree que aburrirse es un lujo, cosa de gente a la que le sobra el tiempo.
++ I take Anjali's point. Not everyone can afford an empty hour. || Entiendo lo que dice Anjali. No todo el mundo puede permitirse una hora vacía. >> n6
++ I'd turn that round. Those with the least time are the ones who need it most. || Yo le daría la vuelta a eso. Quienes menos tiempo tienen son quienes más lo necesitan. >> n7
+- Anjali hasn't understood my argument. || Anjali no ha entendido mi argumento. !! Echas la culpa a una compañera delante de todos. La costumbre es cargar con ella: *Perhaps I didn't put that very clearly*.
+n6: So where does that leave your argument? || ¿Y dónde deja eso su argumento?
++ Stronger, I'd say. If free time is unfairly shared, that's all the more reason to protect it. || Reforzado, diría yo. Si el tiempo libre está mal repartido, razón de más para protegerlo. >> n8
+- It doesn't affect to my argument in absolute. || No afecta a mi argumento en absoluto. !! *Affect* va sin *to*, y «en absoluto» es *at all*. Y conviene ceder un poco antes de resistir: *It complicates it, but it doesn't sink it*.
++ In need of a footnote rather than a funeral, I hope. || Necesitado de una nota al pie más que de un funeral, espero. >> n8
+n7: Careful. "Need" is a strong word. Would you put that in an essay? || Cuidado. «Necesitar» es una palabra fuerte. ¿Pondría eso en un trabajo?
++ Not without hedging it. "Arguably" would do the job. || No sin matizarlo. Con un «podría decirse que» bastaría. >> n8
+- Yes, because it's evident. || Sí, porque es evidente. !! Llamar evidente a lo que tienes que argumentar es pedir pelea. Mejor *I'd argue that…* o *it seems reasonable to assume…*
++ I'd tone it down: "those who might benefit most", say. || Lo rebajaría: «quienes más podrían beneficiarse», por ejemplo. >> n8
+n8: Very good. You haven't quite converted me, but I did just look out of the window for a full minute, which I suppose is your point. Same time next week, everyone. || Muy bien. No me ha convertido del todo, pero acabo de pasarme un minuto entero mirando por la ventana, que supongo que es lo que usted defiende. Hasta la semana que viene a la misma hora.
+
+@@ story st-c1-1 | C1 | The Sixth Man | El sexto hombre | bm_lewis
+It takes six men to dance properly with sticks, and by the first of May the Lower Hatherley Morris had only five. || Para bailar como es debido con los palos hacen falta seis hombres, y el uno de mayo los Morris de Lower Hatherley solo eran cinco.
+Cyril, who had been in charge since before the invention of the sports injury, put up a notice in the pub: "Dancer wanted. No talent necessary." || Cyril, que mandaba desde antes de que se inventaran las lesiones deportivas, colgó un aviso en el pub: «Se busca bailarín. No se requiere talento».
+Nobody came forward, except for a quiet accountant called Anil, who had only gone in to ask for change for the parking meter. || No se presentó nadie, salvo un contable callado que se llamaba Anil y que solo había entrado a pedir cambio para el parquímetro.
+"You've got knees," said Cyril, looking him over. "You'll do." || «Tienes rodillas», dijo Cyril mirándolo de arriba abajo. «Nos vales».
+Not only did Anil have no sense of rhythm, he was also mildly allergic to the flowers on the hat. || Anil no solo no tenía sentido del ritmo, sino que además era un poco alérgico a las flores del sombrero.
+What he did have was a spreadsheet for everything, and within a week he had turned the dances into numbers. || Lo que sí tenía era una hoja de cálculo para todo, y en una semana había convertido los bailes en números.
+Step, step, turn, hit: four, two, seven, one. || Paso, paso, giro, golpe: cuatro, dos, siete, uno.
+The others found this deeply suspicious, but there was no denying that he was always in the right place. || A los demás aquello les parecía sospechosísimo, pero era innegable que siempre estaba donde tenía que estar.
+On the morning of the village fair, with two hundred people watching and the bells tied round their ankles, disaster struck. || La mañana de la feria del pueblo, con doscientas personas mirando y los cascabeles atados a los tobillos, llegó el desastre.
+Cyril, having danced the same steps for forty-one years, forgot them. || A Cyril, después de cuarenta y un años bailando los mismos pasos, se le olvidaron.
+He stood in the middle of the green with his stick in the air, as if he were waiting for a bus. || Se quedó plantado en medio del prado con el palo en alto, como si esperara el autobús.
+Hardly had the accordion begun to slow down when a calm voice behind him said: "Four." || Apenas había empezado a frenar el acordeón cuando una voz tranquila dijo a su espalda: «Cuatro».
+Cyril had always refused to learn the numbers, on principle. || Cyril siempre se había negado a aprenderse los números, por principios.
+And yet his left foot, which evidently had no principles at all, moved to four. || Y sin embargo su pie izquierdo, que por lo visto no tenía principio alguno, se fue al cuatro.
+"Two," said Anil. "Seven. One. Mind the dog." || «Dos», dijo Anil. «Siete. Uno. Cuidado con el perro».
+They got through it to loud applause, and only the dog seemed to have noticed anything. || Lo sacaron adelante entre grandes aplausos, y el único que pareció notar algo fue el perro.
+In the pub afterwards Cyril said nothing about it, which, coming from him, was practically a speech. || Después, en el pub, Cyril no comentó nada, que viniendo de él era casi un discurso.
+But when Anil got home, he found a folded piece of paper inside his hat, with a question written on it in pencil: "What number is the bit with the hankies?" || Pero al llegar a casa Anil encontró dentro del sombrero un papel doblado con una pregunta escrita a lápiz: «¿Qué número es lo de los pañuelos?».
+gl: put up a notice = colgó un aviso ; came forward = se presentó, se ofreció ; mildly = ligeramente ; spreadsheet = hoja de cálculo ; there was no denying = era innegable ; disaster struck = llegó el desastre ; the green = el prado comunal del pueblo ; on principle = por principios ; hankies = pañuelos
+q: Why had Anil gone into the pub? | To join the dancers | *To get some coins | To meet Cyril
+q: How did Anil learn the dances? | By copying Cyril | By watching videos | *By turning the steps into numbers
+q: What went wrong at the fair? | *Cyril's mind went blank. | Anil lost his hat. | The dog attacked a dancer.
+q: What does the note at the end suggest? | Cyril wants Anil to leave. | *Cyril has quietly accepted the system. | Anil has made a mistake.
+
+@@ story st-c1-2 | C1 | Whoever Finds This | Quien encuentre esto | bm_george
+For eleven years Clement had been searching the fields around Salisbury with a metal detector, and for eleven years he had found bottle tops. || Clement llevaba once años recorriendo los campos de los alrededores de Salisbury con un detector de metales, y once años encontrando chapas.
+His wife, Yvonne, was very supportive, by which I mean that she had stopped asking. || Su mujer, Yvonne, lo apoyaba mucho, con lo que quiero decir que había dejado de preguntar.
+So when the machine began to scream one wet Sunday, he told himself not to get carried away. || Así que, cuando el aparato se puso a chillar un domingo de lluvia, se dijo que no se hiciera ilusiones.
+He dug for an hour, with the rain running down his neck, and hit something square. || Cavó durante una hora, con la lluvia bajándole por el cuello, y dio con algo cuadrado.
+It was a biscuit tin, wrapped in so much tape that it might have been a bomb or a birthday present. || Era una lata de galletas envuelta en tanta cinta que podía ser una bomba o un regalo de cumpleaños.
+Inside lay a plastic horse, a school tie, half a pencil, and a letter in purple ink. || Dentro había un caballo de plástico, una corbata de colegio, medio lápiz y una carta en tinta morada.
+"To whoever finds this," it began. "I am nine years old and I am burying my treasure because my brother touches everything." || «A quien encuentre esto», empezaba. «Tengo nueve años y entierro mi tesoro porque mi hermano lo toca todo».
+"If you are a robot from the future, hello. If you are my brother, I am telling Mum." || «Si eres un robot del futuro, hola. Si eres mi hermano, me voy a chivar a mamá».
+Clement sat down in the mud and laughed until his glasses steamed up. || Clement se sentó en el barro y se rio hasta que se le empañaron las gafas.
+Then he turned the page over, and stopped laughing. || Entonces le dio la vuelta a la hoja y dejó de reírse.
+"When I grow up I will marry a man who finds interesting things," it said, "and not a boring one." || «De mayor me casaré con un hombre que encuentre cosas interesantes», decía, «y no con uno aburrido».
+It was signed, with a flourish, Yvonne Marchbanks. || Firmaba, con rúbrica y todo, Yvonne Marchbanks.
+He drove home very slowly, wondering what on earth he was going to say. || Volvió a casa conduciendo muy despacio, sin saber qué demonios iba a decir.
+Yvonne was at the kitchen table, doing the crossword, and she didn't look up. || Yvonne estaba en la mesa de la cocina con el crucigrama y no levantó la vista.
+"Anything interesting?" she asked, for the first time in years, purely out of politeness. || «¿Algo interesante?», preguntó por primera vez en años, por pura educación.
+He put the horse down on the newspaper, between six across and nine down. || Él dejó el caballo encima del periódico, entre el seis horizontal y el nueve vertical.
+She looked at it for a long time, and her hand went to her mouth. || Ella se quedó mirándolo un buen rato y se llevó la mano a la boca.
+"Well," she said at last, "it took you long enough." || «Vaya», dijo por fin, «sí que has tardado».
+gl: bottle tops = chapas ; supportive = que apoya ; get carried away = hacerse ilusiones, dejarse llevar ; wrapped in = envuelta en ; steamed up = se empañaron ; with a flourish = con rúbrica, con adorno ; out of politeness = por educación ; it took you long enough = sí que has tardado
+q: What does "she had stopped asking" suggest about Yvonne? | *She no longer expected good news. | She was angry with him. | She had moved out.
+q: Why had the tin been buried? | To frighten a robot | *To keep it away from a brother | To win a competition
+q: When does Clement stop laughing? | When he sees the horse | When the rain gets heavier | *When he reads the back of the letter
+q: What is the joke in the last line? | *She has been waiting for this for decades. | He was late for dinner. | She doesn't recognise the horse.
+
+@@ story st-c1-3 | C1 | The Voice of the Sea | La voz del mar | bf_isabella
+Olwen had not slept properly since the clocks went back, and she had tried everything short of a hammer. || Olwen no dormía bien desde el cambio de hora, y lo había probado todo menos el martillo.
+Warm milk did nothing, counting sheep only made her worry about the sheep, and the meditation app kept asking her to rate it. || La leche caliente no le hacía nada, contar ovejas solo conseguía que se preocupara por las ovejas, y la aplicación de meditación no paraba de pedirle que la valorara.
+What finally worked, late one night, was the weather forecast for ships. || Lo que por fin funcionó, una noche a las tantas, fue el parte meteorológico para barcos.
+She had never been on a ship, nor did she have the faintest idea where half those places were. || No había subido a un barco en su vida, ni tenía la más remota idea de dónde estaban la mitad de aquellos sitios.
+But there was something about the man who read it, a voice like a heavy blanket, that switched her off like a lamp. || Pero el hombre que lo leía tenía algo, una voz como una manta gorda, que la apagaba como a una lámpara.
+"Rain later. Good, occasionally poor," he would murmur, and that was the last she knew until morning. || «Lluvia más tarde. Buena, a ratos mala», murmuraba él, y ella ya no se enteraba de nada hasta la mañana siguiente.
+By Christmas she was a new woman, and she had even written him a letter, although she never posted it. || En Navidad era otra, e incluso le había escrito una carta, aunque nunca la echó al buzón.
+In February she had to go to Dorchester for a job interview, the most important of her career. || En febrero tuvo que ir a Dorchester a una entrevista de trabajo, la más importante de su carrera.
+She took an early train, found a seat by the window, and went over her notes with a highlighter. || Cogió un tren temprano, encontró un asiento de ventanilla y repasó sus notas con un rotulador fluorescente.
+Never had she felt so awake. || Nunca se había sentido tan despierta.
+Then somebody stopped in the aisle beside her. || Entonces alguien se paró en el pasillo, a su lado.
+"Excuse me," said a voice like a heavy blanket. "Is this seat taken?" || «Perdone», dijo una voz como una manta gorda. «¿Está ocupado este asiento?».
+When Olwen opened her eyes, the train was empty, and a cleaner was telling her that this was Weymouth, the end of the line. || Cuando Olwen abrió los ojos, el tren estaba vacío y un limpiador le decía que aquello era Weymouth, final de trayecto.
+Somebody had put a coat over her, and there was a note tucked into her highlighter. || Alguien la había tapado con un abrigo, y había una nota enganchada en el rotulador.
+"I'm so sorry," it said. "It happens a lot. My wife hasn't heard the end of a sentence since we got married." || «Lo siento muchísimo», decía. «Me pasa mucho. Mi mujer no ha oído el final de una frase desde que nos casamos».
+"I saw from your papers where you were going, so I took the liberty of ringing them. They can see you at two. I kept it brief, but I may have lost the receptionist." || «Vi en sus papeles adónde iba, así que me tomé la libertad de llamar. La pueden recibir a las dos. Fui breve, pero es posible que la recepcionista no llegara al final».
+gl: short of = salvo, excepto ; the faintest idea = la más remota idea ; murmur = murmurar ; posted = echó al correo ; went over = repasó ; highlighter = rotulador fluorescente ; aisle = pasillo ; tucked into = metida en, enganchada en ; took the liberty of = me tomé la libertad de
+q: What cured Olwen's insomnia? | Warm milk | A meditation app | *A voice on the radio
+q: Why did she miss her stop? | *The man's voice sent her to sleep. | She was reading her notes. | The train didn't stop there.
+q: What did the man do for her? | He bought her a ticket. | *He rearranged her interview. | He drove her to Dorchester.
+q: What probably happened to the receptionist? | She lost the number. | She was rude to him. | *She fell asleep.
+
+@@ story st-c1-4 | C1 | The Tortoise Clause | La cláusula de la tortuga | bm_george
+When old Ambrose Tilling died, his three nephews drove down to Winchester in three separate cars, each hoping to arrive first. || Cuando murió el viejo Ambrose Tilling, sus tres sobrinos bajaron a Winchester en tres coches distintos, cada uno con la esperanza de llegar el primero.
+None of them had visited him in years, but all of them remembered the house extremely well. || Ninguno lo había visitado en años, pero todos se acordaban divinamente de la casa.
+The solicitor, a woman with half-moon glasses and no apparent sense of humour, unfolded the will. || La abogada, una mujer con gafas de media luna y sin sentido del humor aparente, desplegó el testamento.
+"To my dear nephews," she read, "I leave my house, my garden and everything in it, provided that they look after Gerald." || «A mis queridos sobrinos», leyó, «les dejo mi casa, mi jardín y todo lo que hay en él, siempre que cuiden de Gerald».
+The nephews looked at one another. || Los sobrinos se miraron.
+"Who," asked Lionel, the eldest, "is Gerald?" || «¿Quién», preguntó Lionel, el mayor, «es Gerald?».
+She pointed her pen at the window, beyond which something resembling a stone was eating a lettuce. || Ella señaló con el boli hacia la ventana, detrás de la cual algo parecido a una piedra se comía una lechuga.
+"Gerald must live in this house, with at least one of you, for the rest of his life," she went on. "Only then may it be sold." || «Gerald debe vivir en esta casa, con al menos uno de ustedes, el resto de su vida», prosiguió. «Solo entonces podrá venderse».
+Lionel smiled for the first time that morning. How long could a tortoise last? || Lionel sonrió por primera vez en toda la mañana. ¿Cuánto podía durar una tortuga?
+"I took the precaution of asking a vet," said the solicitor. "He is forty-two and in excellent health. With luck, he'll see a hundred." || «Me tomé la precaución de preguntar a un veterinario», dijo la abogada. «Tiene cuarenta y dos años y una salud excelente. Con suerte, llegará a los cien».
+Two of the three cars had left before lunch. || Dos de los tres coches se habían ido antes de comer.
+The third belonged to Magnus, the youngest, who had nowhere in particular to be. || El tercero era de Magnus, el pequeño, al que no esperaban en ningún sitio en particular.
+He stayed for the weekend, then for the summer, and by October he was reading the newspaper aloud on the back step. || Se quedó el fin de semana, luego el verano, y en octubre ya leía el periódico en voz alta en el escalón de atrás.
+Gerald had views on politics, or at any rate he hissed at certain names. || Gerald tenía sus opiniones políticas, o por lo menos bufaba al oír ciertos nombres.
+The solicitor took to dropping in on Fridays, strictly to check that the terms were being respected. || La abogada cogió la costumbre de pasarse los viernes, estrictamente para comprobar que se respetaban las condiciones.
+Strictly to check, she would stay for supper. || Estrictamente para comprobarlo, se quedaba a cenar.
+"May I ask you something?" Magnus said one evening. "What would have happened if all three of us had walked out?" || «¿Puedo preguntarle una cosa?», dijo Magnus una noche. «¿Qué habría pasado si nos hubiéramos ido los tres?».
+She took off her half-moon glasses and polished them for rather a long time. || Ella se quitó las gafas de media luna y se pasó un buen rato limpiándolas.
+"In that case, the house would have gone to whoever had been feeding Gerald until then," she said, and passed him the potatoes. "I was furious with you, for about a week." || «En ese caso, la casa habría sido para quien le hubiera dado de comer a Gerald hasta entonces», dijo, y le pasó las patatas. «Estuve furiosa con usted, más o menos una semana».
+gl: unfolded = desplegó ; provided that = siempre que ; the eldest = el mayor ; resembling = parecido a ; went on = prosiguió ; back step = escalón de atrás ; hissed = bufaba, siseaba ; took to = cogió la costumbre de ; dropping in = pasarse, hacer una visita ; polished = limpió, sacó brillo a
+q: What did the three nephews have in common? | They all loved animals. | *They cared more about the house than their uncle. | They had travelled together.
+q: Why did two of them leave so quickly? | *They realised how long tortoises live. | They were afraid of Gerald. | They had to get back to work.
+q: What does "strictly to check" really tell us? | She distrusts Magnus. | She is good at her job. | *She enjoys his company.
+q: Who had been feeding Gerald before Magnus came? | *The solicitor | The vet | Lionel
+
+@@ story st-c1-5 | C1 | The Admiral of the Boating Lake | El almirante del estanque | bm_lewis
+Having spent thirty years on real ships, Captain Hollis was not going to lower his standards merely because he now commanded twelve plastic swans. || Después de treinta años en barcos de verdad, el capitán Hollis no pensaba bajar el listón solo porque ahora tuviera a sus órdenes doce cisnes de plástico.
+The swans went round a boating lake in Portsmouth, two people per swan, half an hour at a time. || Los cisnes daban vueltas por un estanque de Portsmouth, dos personas por cisne, de media hora en media hora.
+He ran a very tight ship: life jackets buttoned, no ice cream on board, and all birds back by five. || Lo llevaba todo con mano firme: los chalecos abrochados, nada de helados a bordo y todas las aves de vuelta a las cinco.
+His assistant, a student called Jas, had been hired for the summer and was counting the days. || Su ayudante, una estudiante llamada Jas, estaba contratada para el verano y contaba los días.
+"It's three feet deep," she would point out. "If anyone falls in, they can stand up." || «Cubre un metro escaso», solía señalar ella. «Si se cae alguien, que se ponga de pie».
+"That," said the captain, "is precisely what they said about the Channel," which was not true, but it was hard to argue with. || «Eso mismo», respondía el capitán, «decían del canal de la Mancha», cosa que no era cierta, pero a ver quién se la discutía.
+On the last Saturday of August the fog came in off the sea, all at once, as though someone had pulled down a blind. || El último sábado de agosto entró la niebla del mar, de golpe, como si alguien hubiera bajado un estor.
+Within a minute you couldn't see the lake, let alone the swans. || En un minuto no se veía ni el estanque, y no digamos los cisnes.
+Out in the whiteness, children began to cry, and so, by the sound of it, did somebody's father. || En medio de aquella blancura empezaron a llorar niños y también, a juzgar por el ruido, el padre de alguien.
+It was then that Jas saw what thirty years at sea look like. || Fue entonces cuando Jas vio cómo son treinta años de mar.
+The captain neither shouted nor hurried. || El capitán ni gritó ni se dio prisa.
+He took an old brass bell out of a cupboard, handed it to her, and told her to ring it every ten seconds, no more and no less. || Sacó de un armario una vieja campana de latón, se la dio y le dijo que la tocara cada diez segundos, ni más ni menos.
+"Ladies and gentlemen," he called, in a voice that could have reached France, "kindly pedal towards the bell. There is no hurry whatsoever. There is, however, cake." || «Damas y caballeros», dijo con una voz que habría llegado a Francia, «tengan la bondad de pedalear hacia la campana. No hay ninguna prisa. Lo que sí hay es tarta».
+One by one, the great white heads came gliding out of the fog, and he counted them in under his breath. || Una a una, las grandes cabezas blancas fueron saliendo de la niebla, deslizándose, y él las fue contando entre dientes.
+Eleven. || Once.
+The two of them stood there, not looking at each other, and Jas went on ringing until her arm hurt. || Los dos se quedaron allí, sin mirarse, y Jas siguió tocando hasta que le dolió el brazo.
+Then the fog lifted, as quickly as it had come, and there was the twelfth swan, tied up at the far side, with nobody in it and a sign round its neck in the captain's own handwriting: "Out of order." || Entonces se levantó la niebla, tan deprisa como había venido, y allí estaba el duodécimo cisne, amarrado en la otra orilla, sin nadie dentro y con un cartel al cuello de puño y letra del capitán: «Averiado».
+"Well," he said, after a silence, "one should never abandon a bird," and the following June, to everyone's surprise including her own, Jas came back. || «Bueno», dijo él tras un silencio, «a un ave no se la abandona nunca», y en junio del año siguiente, para sorpresa de todos, incluida ella misma, Jas volvió.
+gl: lower his standards = bajar el listón ; ran a very tight ship = lo llevaba todo con mano firme ; life jackets = chalecos salvavidas ; blind = estor, persiana enrollable ; let alone = y no digamos, y mucho menos ; brass = latón ; gliding = deslizándose ; under his breath = entre dientes, por lo bajo ; handwriting = letra (de una persona)
+q: How does Jas feel about the job at first? | *She can't wait for it to end. | She finds it exciting. | She is afraid of the water.
+q: How does the captain bring people back? | He pulls them in with a rope. | *He has Jas ring a bell. | He swims out to them.
+q: Why was the twelfth swan missing? | It had sunk. | Someone had stolen it. | *It had never been in use that day.
+q: What does the ending suggest about Jas? | *She has come to respect the captain. | She needs the money badly. | She wants to be a sailor.
+
+@@ story st-c1-6 | C1 | A Glowing Reference | Una recomendación excelente | bf_emma
+In four years at the firm, Julian had never finished a report, answered a phone on purpose, or been seen before ten. || En cuatro años en la empresa, Julian no había terminado un informe, no había cogido el teléfono a propósito ni se le había visto antes de las diez.
+So when he announced that he was applying for a job elsewhere, his boss, Marguerite, had to go and stand in the stationery cupboard until her face behaved itself. || Así que, cuando anunció que se presentaba a un puesto en otro sitio, su jefa, Marguerite, tuvo que meterse en el cuarto del material hasta que consiguió controlar la cara.
+There was only one obstacle: they wanted a reference. || Solo había un obstáculo: pedían una carta de recomendación.
+Marguerite was an honest woman, but she was also a desperate one. || Marguerite era una mujer honrada, pero también desesperada.
+She made a pot of tea, closed the door, and set about telling the truth very, very carefully. || Se hizo una tetera, cerró la puerta y se puso a decir la verdad con muchísimo cuidado.
+"I cannot recommend Julian too highly," she wrote, and felt rather pleased with herself. || «Nunca podré recomendar demasiado a Julian», escribió, y se quedó bastante satisfecha.
+"You will be very lucky if you can get him to work for you." || «Tendrán mucha suerte si consiguen que trabaje para ustedes».
+"The standard of his work has to be seen to be believed." || «El nivel de su trabajo hay que verlo para creerlo».
+She read it through twice, moved a comma, and sent it off before her conscience could get its shoes on. || Lo releyó dos veces, movió una coma y lo mandó antes de que a su conciencia le diera tiempo a calzarse.
+Julian got the job. || A Julian le dieron el trabajo.
+He left on a Friday, at half past two, taking with him somebody else's mug. || Se fue un viernes, a las dos y media, llevándose la taza de otra persona.
+For eighteen months she heard nothing, and assumed that the new people were too polite to complain. || Durante dieciocho meses no supo nada, y dio por hecho que los nuevos eran demasiado educados para quejarse.
+Then her own firm was bought by a larger one, and everyone was invited, one by one, to meet the new director. || Entonces una empresa más grande compró la suya, y los fueron invitando a todos, de uno en uno, a conocer al nuevo director.
+It was Julian who opened the door. || Fue Julian quien abrió la puerta.
+"Marguerite!" he said warmly. "Do come in. I've never forgotten that letter, you know." || «¡Marguerite!», dijo con mucho cariño. «Pasa, pasa. Nunca he olvidado aquella carta, ¿sabes?».
+She sat down, since her legs had more or less decided it for her. || Ella se sentó, ya que las piernas lo habían medio decidido por su cuenta.
+"Nobody had ever believed in me before," he went on, "so I thought I'd better become the person you'd described. I started getting up at six. It was awful." || «Hasta entonces nadie había creído en mí», prosiguió, «así que pensé que más me valía convertirme en la persona que describías. Empecé a levantarme a las seis. Fue horrible».
+Marguerite opened her mouth to come clean, looked at his kind, tired, hard-working face, and thought better of it. || Marguerite abrió la boca para confesar, miró aquella cara amable, cansada y trabajadora, y se lo pensó mejor.
+"I meant every word," she said, which was, after all, perfectly true. || «Lo decía todo muy en serio», dijo ella, cosa que, al fin y al cabo, era la pura verdad.
+"I could tell," said Julian, and he slid a sheet of paper across the desk. "By the way, I've just been asked to write one for you." || «Se notaba», dijo Julian, y deslizó una hoja por la mesa. «Por cierto, me acaban de pedir que escriba una sobre ti».
+gl: on purpose = a propósito ; stationery cupboard = cuarto del material de oficina ; behaved itself = se portó bien ; set about = se puso a ; sent it off = lo mandó ; assumed = dio por hecho ; warmly = con cariño, con calidez ; come clean = confesar ; thought better of it = se lo pensó mejor
+q: Why did Marguerite hide in the cupboard? | She was crying. | *She was trying not to show her delight. | She was looking for paper.
+q: What was clever about her letter? | *Every sentence could be read in two ways. | It was full of lies. | It didn't mention Julian.
+q: How did Julian understand the letter? | He saw it was a joke. | He never read it. | *He took it as sincere praise.
+q: Why is the last line a little worrying for Marguerite? | She has lost her job already. | *She can't be sure how he will phrase it. | Julian can't write.
+
+@@ podcast heritage | C1 | Keep it or knock it down? | Conservar o derribar: el patrimonio | Pódcast | Verity/bf_isabella, Lorcan/bm_george
+scene: Verity es historiadora y Lorcan, arquitecto. En su pódcast discuten si hay que salvar un aparcamiento de hormigón de los años sesenta que medio pueblo quiere ver en el suelo.
+0: Welcome back. Lorcan, you've spent the week defending a car park. Would you care to explain yourself? || Bienvenidos otra vez. Lorcan, te has pasado la semana defendiendo un aparcamiento. ¿Tendrías la bondad de explicarte?
+1: Gladly. It's a magnificent car park. Bold, honest, not a straight ramp in the place. || Encantado. Es un aparcamiento magnífico. Atrevido, sincero, sin una sola rampa recta.
+0: It smells of wet dog, the lift has been broken since the eighties, and bits of it fall on people. || Huele a perro mojado, el ascensor lleva roto desde los ochenta y se le caen trozos encima de la gente.
+1: One bit. Once. And nobody was underneath. || Un trozo. Una vez. Y no había nadie debajo.
+0: What I don't understand is why it has to be saved. Not everything old is precious. || Lo que no entiendo es por qué hay que salvarlo. No todo lo viejo es valioso.
+1: No, but that's exactly what people used to say about Victorian stations. We pulled down some beauties, and we've been regretting it ever since. || No, pero eso es justo lo que se decía antes de las estaciones victorianas. Tiramos algunas maravillas y llevamos arrepintiéndonos desde entonces.
+0: So we should keep everything, just in case our grandchildren develop a taste for concrete? || Entonces, ¿lo guardamos todo por si a nuestros nietos les da por el hormigón?
+1: I didn't say everything. I'd keep the best of each period, even if it isn't pretty. Especially if it isn't pretty. || No he dicho todo. Yo conservaría lo mejor de cada época, aunque no sea bonito. Sobre todo si no es bonito.
+0: And who decides what's best? A committee of men in black polo necks? || ¿Y quién decide qué es lo mejor? ¿Un comité de señores con jersey negro de cuello alto?
+1: I'll have you know this is navy. || Que sepas que este es azul marino.
+0: My point is, the people who have to live next to it hate it. Doesn't that count for something? || Lo que quiero decir es que la gente que tiene que vivir al lado lo odia. ¿Eso no cuenta?
+1: It does, of course it does. But there's a greener argument too. Knocking a building down throws away all the energy that went into it. || Cuenta, claro que cuenta. Pero también hay un argumento más ecológico. Derribar un edificio es tirar toda la energía que costó levantarlo.
+0: All right, that one I'll give you. Though it's a funny sort of green, isn't it, a car park? So what would you actually do with it? || Vale, ese te lo reconozco. Aunque es curioso eso de la ecología en un aparcamiento, ¿no? ¿Y qué harías con él en concreto?
+1: Get rid of the cars, for a start. Put a market on the ground floor, studios above, and a garden on the roof. || Para empezar, quitar los coches. Un mercado en la planta baja, talleres encima y un jardín en la azotea.
+0: Hang on. So you'd save the car park by making it stop being a car park. || Un momento. O sea que salvarías el aparcamiento haciendo que deje de ser un aparcamiento.
+1: Buildings change jobs all the time. Half the chapels in Wales are flats. || Los edificios cambian de oficio constantemente. La mitad de las capillas de Gales son pisos.
+0: Do you know, had you opened with the garden, I'd have been on your side from the start. || ¿Sabes? Si hubieras empezado por el jardín, me habrías tenido de tu parte desde el principio.
+1: Is that a yes, Verity? || ¿Eso es un sí, Verity?
+0: It's a grudging maybe. By the way, how did you get here today? || Es un quizá a regañadientes. Por cierto, ¿cómo has venido hoy?
+1: I drove. It took me forty minutes to find somewhere to park. || En coche. Tardé cuarenta minutos en encontrar aparcamiento.
+ideas:
+- Para defender algo feo sin negar que lo es: *It's no beauty, but…* o *It may not be pretty, but it tells a story*.
+- *Heritage* es el patrimonio histórico y va sin plural. Un edificio protegido es *a listed building*.
+- Lorcan no contesta «no» a secas: concede y contraataca con *No, but that's exactly what…* y *It does, but…*
+- *Knock down, pull down, tear down, demolish*: del más hablado al más formal, todos son derribar.
+- Debate: ¿quién debería decidir qué se conserva, los expertos o los vecinos?
+phrases:
+Would you care to explain yourself? = ¿Tendrías la bondad de explicarte? (con guasa)
+ever since = desde entonces
+I'll have you know… = Que sepas que… (con dignidad fingida)
+Doesn't that count for something? = ¿Eso no cuenta?
+that one I'll give you = ese te lo reconozco
+for a start = para empezar
+Hang on. = Un momento.
+a grudging maybe = un quizá a regañadientes
+questions:
+Is there a building in your town that people love to hate? || There's a glass office block opposite the old market that everyone moans about. What annoys people isn't the building itself so much as the fact that nobody asked them. I must admit I've grown rather fond of it. || Hay un bloque de oficinas de cristal frente al mercado antiguo del que se queja todo el mundo. Lo que molesta no es tanto el edificio en sí como que nadie preguntara. Reconozco que yo le he ido cogiendo cariño.
+Should ugly buildings be protected? || Some of them, yes, provided they represent their time particularly well. Had we kept only what each generation found pretty, we'd have lost half our cities. That said, I wouldn't want to live next door. || Algunos sí, siempre que representen especialmente bien su época. Si solo hubiéramos conservado lo que a cada generación le parecía bonito, habríamos perdido media ciudad. Dicho esto, no me gustaría vivir al lado.
+What would you turn an empty building into? || I'd turn the old cinema in my neighbourhood into a place with workshops, a cheap canteen and rehearsal rooms. What the area lacks isn't flats but somewhere to spend an evening without spending a fortune. || Convertiría el cine antiguo de mi barrio en un sitio con talleres, un comedor barato y salas de ensayo. Lo que le falta a la zona no son pisos, sino un lugar donde pasar la tarde sin gastarse un dineral.
+inter: Reunión en el ayuntamiento. Uno es arquitecto y quiere salvar una piscina municipal abandonada de los años setenta. El otro representa a los vecinos y quiere un parque en su lugar. Usad al menos una inversión (Not only…, Had we…) y una frase con What I…, y salid con un acuerdo que no le guste del todo a ninguno.
+
+@@ podcast luck | C1 | Lucky me | Suerte y mérito | Pódcast | Tilda/bf_emma, Kwame/bm_lewis
+scene: Tilda y Kwame hablan de cuánto de lo que somos se debe al esfuerzo y cuánto a la suerte. Ella montó una panadería que va de maravilla y no le hace gracia que lo llamen suerte.
+0: Hello. Today we're talking about luck, which Kwame says explains my entire career. || Hola. Hoy hablamos de la suerte, que según Kwame explica toda mi carrera.
+1: I said it helped. You make it sound as if I'd accused you of theft. || Dije que ayudó. Lo cuentas como si te hubiera acusado de robo.
+0: I got up at four every morning for six years! Where was luck then? In bed, presumably. || ¡Me levanté a las cuatro todas las mañanas durante seis años! ¿Dónde estaba la suerte entonces? En la cama, supongo.
+1: I'm not denying the hard work. All I'm saying is that lots of people get up at four, and most of them don't end up on television. || No niego el esfuerzo. Lo único que digo es que mucha gente se levanta a las cuatro y la mayoría no acaba saliendo en la tele.
+0: That was one programme, it lasted four minutes, and I had flour in my hair. || Fue un solo programa, duró cuatro minutos y yo tenía harina en el pelo.
+1: But why were they there? Remind me. || Pero ¿por qué estaban allí? Recuérdamelo.
+0: Their van had broken down outside. || Se les había averiado la furgoneta en la puerta.
+1: Thank you. I rest my case. || Gracias. No hay más preguntas, señoría.
+0: Oh, come off it! They'd have driven off if the bread hadn't been any good. || ¡Venga ya! Se habrían largado si el pan no hubiera valido nada.
+1: Exactly, and that's what's interesting. It was luck that brought them to the door, and work that kept them there. || Exacto, y eso es lo interesante. Fue la suerte la que los llevó hasta la puerta, y el trabajo lo que hizo que se quedaran.
+0: Hmm. That's annoyingly reasonable. I'd come here hoping for a proper argument. || Mmm. Qué rabia, tiene sentido. Y yo que venía con ganas de una buena bronca.
+1: What bothers me is when people forget the first half. They climb the ladder and then tell everyone else to try harder. || Lo que me molesta es cuando la gente se olvida de la primera mitad. Suben la escalera y luego les dicen a los demás que se esfuercen más.
+0: But if you tell a teenager it's all luck, why would they bother getting out of bed? || Pero si a un adolescente le dices que todo es suerte, ¿para qué se va a molestar en levantarse?
+1: Fair point. I suppose I'd say: work as if it were all up to you, but be kind, because it isn't. || Tienes razón. Supongo que yo diría: trabaja como si todo dependiera de ti, pero sé amable, porque no es así.
+0: Ooh, that should be on a mug. || Uy, eso tendría que ir en una taza.
+1: It is on a mug. That's where I read it. || Es que está en una taza. Ahí lo leí.
+0: And what about you? What's the luckiest thing that ever happened to you? || ¿Y tú? ¿Qué es lo más afortunado que te ha pasado?
+1: Honestly? Missing a bus in Leeds. I went into a café to get out of the rain and got talking to the man at the next table. || ¿Sinceramente? Perder un autobús en Leeds. Entré en una cafetería para no mojarme y me puse a charlar con el hombre de la mesa de al lado.
+0: And he offered you a job? || ¿Y te ofreció un trabajo?
+1: No, he bored me to tears for an hour. But the radio was on behind the counter, and that's when I decided I could do better. || No, me mató de aburrimiento durante una hora. Pero detrás de la barra tenían la radio puesta, y ahí fue cuando decidí que yo podía hacerlo mejor.
+0: So your whole career is down to bad weather. || Así que toda tu carrera se la debes al mal tiempo.
+1: Whose isn't, in this country? We'd get nothing done if it were sunny. || ¿Y la de quién no, en este país? Con sol no haríamos nada.
+ideas:
+- *Lucky* es afortunado y *happy*, contento. «Por suerte» es *luckily*, y «tener suerte», *be lucky*, mejor que *have luck*.
+- Para reducir tu tesis a lo esencial: *All I'm saying is that…*
+- *It was luck that brought them to the door*: la oración hendida reparte los méritos con precisión.
+- *Be down to* es «deberse a» en conversación: *It's down to luck*. En un ensayo, *be due to*.
+- Debate: ¿es justo que quien tuvo más suerte al nacer pague más impuestos?
+phrases:
+I rest my case. = No tengo más que añadir (acabas de darme la razón).
+Oh, come off it! = ¡Venga ya!
+It's all up to you. = Todo depende de ti.
+to climb the ladder = subir peldaños, ascender
+Why would they bother? = ¿Para qué se iban a molestar?
+to bore someone to tears = matar de aburrimiento a alguien
+It's down to luck. = Es cuestión de suerte.
+That's annoyingly reasonable. = Qué rabia, tiene sentido.
+questions:
+What's the luckiest thing that's ever happened to you? || I once missed a flight and had to spend the night in Bilbao, where I ended up sharing a taxi with the woman who's now my business partner. Had the plane been late, as usual, we'd never have met. || Una vez perdí un vuelo y tuve que pasar la noche en Bilbao, donde acabé compartiendo taxi con la mujer que ahora es mi socia. Si el avión hubiera salido con retraso, como siempre, no nos habríamos conocido.
+Do successful people underestimate the role of luck? || Many of them do, and it's understandable: they remember the effort because they felt it, whereas luck tends to go unnoticed. I'd trust someone more if they admitted that both had played a part. || Muchos sí, y es comprensible: recuerdan el esfuerzo porque lo notaron, mientras que la suerte suele pasar desapercibida. Yo me fiaría más de alguien que reconociera que ambas cosas influyeron.
+Can you make your own luck? || Up to a point. If you never leave the house, nothing unexpected can happen to you. What you can do is put yourself in places where good things are more likely, and then be ready when they turn up. || Hasta cierto punto. Si no sales nunca de casa, no puede pasarte nada inesperado. Lo que sí puedes hacer es ponerte en sitios donde es más probable que pasen cosas buenas, y estar listo cuando aparezcan.
+inter: Cena de antiguos alumnos. A uno le ha ido muy bien y sostiene que se lo ha ganado todo a pulso. El otro cree que tuvo mucha suerte y se lo quiere decir sin ofender. Usad I rest my case, come off it y al menos una frase con It was… that…, y terminad brindando por algo en lo que estéis de acuerdo.

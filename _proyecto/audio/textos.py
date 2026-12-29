@@ -17,7 +17,7 @@ def audio_id(t):
 def lista(D):
     """[(texto, voz, huella, velocidad)] por orden de prioridad. D = datos de la app (los del index.html). La primera voz que pide un texto se lo queda."""
     out, seen = [], set()
-    VEL = {"A1": .88, "A2": .92, "B1": .97, "B2": 1.0}      # más despacio en los niveles bajos
+    VEL = {"A1": .88, "A2": .92, "B1": .97, "B2": 1.0, "C1": 1.0}      # más despacio en los niveles bajos
     def add(t, v, l="A2"):
         if "{" in t or not audio_text(t): return
         i = audio_id(t)

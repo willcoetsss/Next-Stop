@@ -296,7 +296,10 @@ function mapSVG() {
   UNITS.forEach(u => { const c = cityOf(u); const dn = unitDone(u); const isCur = u === cur && !dn;
     o += sc(c.xy[0], c.xy[1], `<circle class="m-hit" r="15"/>${isCur ? `<circle class="m-halo" r="13"/>` : ""}<circle class="m-st ${dn ? "done" : ""}" r="${isCur ? 6.5 : 5}"/>`,
       `m-stg ${sel && sel !== u.route ? "dim" : ""}`, `style="--rc:${RC(u.route)}" data-a="mapCity" data-v="${u.id}" role="button" aria-label="${esc(c.n)}"`); });
-  ROUTES.forEach(r => { const l = r.legs.reduce((a, b) => b.km > a.km ? b : a); const m = legMid(l.pts);
+  // Número de cada ruta: en el tramo más despejado, lejos de ciudades y de otros números
+  const spots = [], far = (m, ps) => Math.min(...ps.map(q => Math.hypot(q[0] - m[0], q[1] - m[1])));
+  ROUTES.forEach(r => { const all = UNITS.map(u => cityOf(u).xy);
+    const m = r.legs.map(l => legMid(l.pts)).map(m => [m, Math.min(far(m, all) * 1.6, spots.length ? far(m, spots) : 1e9, 60)]).reduce((a, b) => b[1] > a[1] ? b : a)[0]; spots.push(m);
     o += sc(m[0].toFixed(1), m[1].toFixed(1), `<circle r="11"/><text>${r.num}</text>`, `m-badge ${sel && sel !== r ? "dim" : ""}`, `style="--rc:${RC(r)}" data-a="mapSel" data-v="${r.id}" role="button" aria-label="Ruta ${r.num}: ${esc(r.name)}"`); });
   UNITS.forEach(u => { if (sel ? u.route !== sel : u !== cur) return; const c = cityOf(u); const [dx, dy, an] = LBL[c.lbl] || LBL.r;
     o += sc(c.xy[0], c.xy[1], `<text class="m-lbl" x="${dx}" y="${dy}" text-anchor="${an}" font-size="${u === cur ? 13.5 : 12.5}">${esc(c.n)}</text>`, "", `pointer-events="none"`); });

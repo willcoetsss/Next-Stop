@@ -48,7 +48,7 @@ def main():
             if k % n != i or (f.exists() and times.get(t["id"], {}).get("h") == len(h)): continue
             parts, offs, pos, prev = [], [], 0.0, None
             for who, en, _ in t["lines"]:
-                s = voz(en, t["sp"][who][2], {"A1": .84, "A2": .87, "B1": .92, "B2": .95}[t["lvl"]]); gap = 0 if prev is None else .45 if who != prev else .3
+                s = voz(en, t["sp"][who][2], {"A1": .84, "A2": .87, "B1": .92, "B2": .95, "C1": .98}[t["lvl"]]); gap = 0 if prev is None else .45 if who != prev else .3
                 parts.append(sil(gap)); pos += int(gap * sr) / sr; offs.append(round(pos, 2)); parts.append(s); pos += len(s) / sr; prev = who
             a = np.concatenate(parts + [sil(.5)]); mp3(a, f, "48k"); d = {"offs": offs, "dur": round(len(a) / sr, 1), "h": len(h)}
             times[t["id"]] = d; (H / f"audio/tiempos-{t['id']}.json" if n > 1 else T).write_text(json.dumps({t["id"]: d} if n > 1 else times)); print("pódcast", t["id"], d["dur"], "s", flush=True)

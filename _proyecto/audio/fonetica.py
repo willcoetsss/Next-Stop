@@ -6,12 +6,13 @@ from .textos import audio_text
 T = Tokenizer()
 BATH = """ask asks asked asking castle castles class classes classroom classmate classmates glass glasses grass pass passed passes passing passport past last lasts lasted fast faster fastest bath baths bathroom bathrooms path paths
 after afternoon afternoons afterwards laugh laughs laughed laughing dance dances danced dancing dancer chance chances answer answers answered answering plant plants planted branch branches photograph photographs example examples basket baskets
-master task tasks mask masks nasty rather staff craft crafts draft graph advance advanced demand demands command France sample samples plaster plasters disaster disasters vast cast broadcast forecast contrast grant granted advantage advantages glance castaway
+master task tasks mask masks nasty rather staff craft crafts draft draughty draught graph advance advanced demand demands command France sample samples plaster plasters disaster disasters vast cast broadcast forecast contrast grant granted advantage advantages glance castaway
 paragraph paragraphs lasting ghastly grasp grasped pastor flask cask slant chant enhance giraffe overpass broadcasts blast rafters raft shaft brass breakfast-no hourglass outcast telegraph autograph autographs""".split()
 SUELTAS = {"read, read, read": "ɹˈiːd, ɹˈɛd, ɹˈɛd", "tear, tore, torn": "tˈeə, tˈɔː, tˈɔːn", "live": "lˈɪv", "use": "jˈuːz", "read": "ɹˈiːd", "lead": "lˈiːd", "close": "klˈəʊz", "wind": "wˈɪnd", "tear": "tˈeə", "to tear": "tə tˈeə", "excuse": "ɛkskjˈuːz", "abuse": "ɐbjˈuːz", "separate": "sˈɛpɹət", "minute": "mˈɪnɪt", "record": "ɹˈɛkɔːd", "present": "pɹˈɛzənt",
   "to record": "tə ɹɪkˈɔːd", "to live": "tə lˈɪv", "to use": "tə jˈuːz", "to close": "tə klˈəʊz", "to lead": "tə lˈiːd", "to read": "tə ɹˈiːd", "increase": "ɪŋkɹˈiːs", "object": "ˈɒbdʒɛkt", "content": "kˈɒntɛnt", "row": "ɹˈəʊ", "bow": "bˈəʊ", "polish": "pˈɒlɪʃ", "Polish": "pˈəʊlɪʃ", "a": "ə", "the": "ðə", "vegetables": "vˈɛdʒtəbəlz", "a vegetable": "ə vˈɛdʒtəbəl"}
 VIVO = re.compile(r"\blive (music|tv|television|coverage|entertainment|show|band|jazz|performance|concert|match|event)|(seen?|saw|watch\w*|play\w*|hear\w*) (it|them|him|her|\w+ )?\s?live\b|\b(their|our|your|my|his|own|people's|save|saved|many|of|nine|whole|busy|private|everyday|modern) lives\b", re.I)
-PASADO = re.compile(r"I read it in one night|I read an article|I only read the headline|I read a book yesterday")
+PRESENTE = re.compile(r"(only you could|only ever|Don't|If you|can you|could you|do you|did you|didn't|hardly anyone will) read\\b".replace("\\\\", "\\"))
+PASADO = re.compile(r"I read the instructions twice|I've just read|I read it in one night|I read an article|I only read the headline|I read a book yesterday")
 def _raw(t): return T.phonemize(t, "en-gb").strip()
 _B = {}
 for w in BATH:
@@ -56,11 +57,14 @@ def fonemas(t):
         out.append(a + k + z)
     s = " ".join(out)
     if re.search(r"\baunt", t, re.I): s = re.sub(r"(?<![\wˈˌ])([ˈˌ]?)ant(?=[is]|\b)", r"\1ɑːnt", s)
+    if re.search(r"(doesn't quite|won't|to|can't|don't|please|didn't) close\b(?! to\b)", t): s = s.replace("klˈəʊs", "klˈəʊz")
+    if re.search(r"\b(the|of|no|any|much|this|in|personal|good|its|their) use\b", t): s = re.sub(r"jˈuːz(?=s| ?əv| ?əvðə|[.,?!]|$)", "jˈuːs", s, count=1)
     # espeak dice «laiv» muchas veces cuando live/lives es el verbo
     if re.search(r"\blives?\b", t, re.I) and not VIVO.search(t): s = re.sub(r"l([ˈˌ]?)aɪv", r"l\1ɪv", s)
     s = re.sub(r"j([ˈˌ]?)uːzd (t[əʊ])", r"j\1uːst \2", s)     # used to = /juːst tə/
     # «read» en pasado o participio suena /red/; en presente e infinitivo, /ri:d/
     if re.search(r"\bread\b", t):
-        if re.search(r"\b(to|'ll|can't|can|please|or|so|will|I) read\b|'ll read", t, re.I) and not PASADO.search(t): s = s.replace("ɹˈɛd", "ɹˈiːd").replace("ɹˌɛd", "ɹˈiːd")
+        if PRESENTE.search(t): s = s.replace("ɹˈɛd", "ɹˈiːd").replace("ɹˌɛd", "ɹˈiːd")
+        elif re.search(r"\b(to|'ll|can't|can|please|or|so|will|I) read\b|'ll read", t, re.I) and not PASADO.search(t): s = s.replace("ɹˈɛd", "ɹˈiːd").replace("ɹˌɛd", "ɹˈiːd")
         else: s = s.replace("ɹˈiːd", "ɹˈɛd").replace("ɹˌiːd", "ɹˈɛd")
     return s

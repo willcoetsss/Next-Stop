@@ -512,7 +512,7 @@ earn | v | ganar (dinero trabajando) | He earns twelve pounds an hour. | Gana do
 injury | s | lesión, herida | She missed the match with a knee injury. | Se perdió el partido por una lesión de rodilla.
 bird | s | pájaro, ave | A bird has made its nest in our shed. | Un pájaro ha hecho su nido en nuestro cobertizo.
 rank | s | rango, categoría | What rank did he have in the navy? | ¿Qué rango tenía en la marina?
-third | adj | tercero, tercera | Our flat is on the third floor. | Nuestro piso está en la tercera planta.
+third | adj | tercero, tercera | This is the third time I've lost my keys. | Es la tercera vez que pierdo las llaves.
 candidate | s | candidato, candidata | We're seeing the last candidate at three. | Vemos a la última candidata a las tres.
 economy | s | economía | Tourism is good for the local economy. | El turismo es bueno para la economía local.
 lake | s | lago | You can hire boats on the lake. | Se pueden alquilar barcas en el lago.

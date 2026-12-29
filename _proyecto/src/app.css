@@ -2,8 +2,8 @@
    Señalética ferroviaria: paneles de salidas oscuros, carteles de estación azules, tipografía condensada. */
 :root{
   --bg:#F3F4F1; --surface:#FFFFFF; --sunk:#E9EBE6; --ink:#15181B; --muted:#5B6168; --line:#D6D9D2;
-  --m1:#D52B1E; --m2:#00843D; --m3:#E9A500; --m5:#8E4F9E;
-  --r1:#C8322A; --r2:#1F6FB2; --r3:#B86B0C; --r4:#2E8540; --r5:#7A4FA0; --r6:#0B8794;
+  --m1:#D52B1E; --m2:#00843D; --m3:#E9A500; --m5:#8E4F9E; --m6:#1B6394;
+  --r1:#C8322A; --r2:#1F6FB2; --r3:#B86B0C; --r4:#2E8540; --r5:#7A4FA0; --r6:#B23A74; --r7:#0B8794; --r8:#66701C; --r9:#2B4C9B; --r10:#8F4B26;
   --sea:#D7E5EC; --land:#FBFAF6; --land-line:#CDC9BE; --neigh:#ECEAE3; --plate:#173E8C; --plate-fg:#FFFFFF;
   --ok:#1C8A4C; --ok-bg:#E3F3E9; --bad:#C2352B; --bad-bg:#FBE7E4; --warn:#9A6A00;
   --sign:#16191C; --sign-fg:#F4F5F2; --sign-muted:#A9AFB5;
@@ -13,15 +13,15 @@
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0F1113; --surface:#181B1E; --sunk:#202428; --ink:#ECEEEA; --muted:#9BA1A8; --line:#2C3136;
-  --m1:#F0574B; --m2:#2EB36B; --m3:#F3BC2F; --m5:#B583C6;
-  --r1:#F0574B; --r2:#5AA2E6; --r3:#EDA03A; --r4:#4CC36B; --r5:#B38AD9; --r6:#35C2CE;
+  --m1:#F0574B; --m2:#2EB36B; --m3:#F3BC2F; --m5:#B583C6; --m6:#62B0E8;
+  --r1:#F0574B; --r2:#5AA2E6; --r3:#EDA03A; --r4:#4CC36B; --r5:#B38AD9; --r6:#EC79AE; --r7:#35C2CE; --r8:#B4C04A; --r9:#8AA6F2; --r10:#D98F63;
   --sea:#0F1B23; --land:#1E2226; --land-line:#3A4046; --neigh:#16191C; --plate:#1D4AA6; --plate-fg:#FFFFFF;
   --ok:#4CC37F; --ok-bg:#16301F; --bad:#F06A5F; --bad-bg:#3A1A17; --warn:#E3B341;
   --sign:#050607; --sign-fg:#F4F5F2; --sign-muted:#9BA1A8; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0F1113; --surface:#181B1E; --sunk:#202428; --ink:#ECEEEA; --muted:#9BA1A8; --line:#2C3136;
-  --m1:#F0574B; --m2:#2EB36B; --m3:#F3BC2F; --m5:#B583C6;
-  --r1:#F0574B; --r2:#5AA2E6; --r3:#EDA03A; --r4:#4CC36B; --r5:#B38AD9; --r6:#35C2CE;
+  --m1:#F0574B; --m2:#2EB36B; --m3:#F3BC2F; --m5:#B583C6; --m6:#62B0E8;
+  --r1:#F0574B; --r2:#5AA2E6; --r3:#EDA03A; --r4:#4CC36B; --r5:#B38AD9; --r6:#EC79AE; --r7:#35C2CE; --r8:#B4C04A; --r9:#8AA6F2; --r10:#D98F63;
   --sea:#0F1B23; --land:#1E2226; --land-line:#3A4046; --neigh:#16191C; --plate:#1D4AA6; --plate-fg:#FFFFFF;
   --ok:#4CC37F; --ok-bg:#16301F; --bad:#F06A5F; --bad-bg:#3A1A17; --warn:#E3B341;
   --sign:#050607; --sign-fg:#F4F5F2; --sign-muted:#9BA1A8; color-scheme:dark}
@@ -86,7 +86,7 @@ button.li:hover{background:var(--sunk)}
 
 /* Chapas de línea */
 .pill{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:999px;font-size:.74rem;font-weight:750;letter-spacing:.04em;color:#fff;font-stretch:90%;white-space:nowrap}
-.pill.M1{background:var(--m1)} .pill.M2{background:var(--m2)} .pill.M3{background:var(--m3);color:#1A1405} .pill.M5{background:var(--m5)}
+.pill.M1{background:var(--m1)} .pill.M2{background:var(--m2)} .pill.M3{background:var(--m3);color:#1A1405} .pill.M5{background:var(--m5)} .pill.M6{background:var(--m6)}
 .chip{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font-size:.72rem;font-weight:650;background:var(--sunk);color:var(--muted);white-space:nowrap}
 .chip.ok{background:var(--ok-bg);color:var(--ok)}
 .chip.warn{color:var(--warn)}

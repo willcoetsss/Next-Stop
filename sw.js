@@ -1,6 +1,6 @@
 // Service worker de Next Stop: la app funciona sin conexión y se actualiza sola.
 // Página: red primero (revalidando con el servidor) y, sin conexión, la copia guardada. Audio: copia guardada primero.
-const CACHE = "ns-v4", AUDIO = "ns-audio-1";
+const CACHE = "ns-v5", AUDIO = "ns-audio-1";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./dunno.svg"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, {cache: "reload"})))).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("ns-") && k !== CACHE && k !== AUDIO).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

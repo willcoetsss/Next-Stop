@@ -1,7 +1,7 @@
 """Uso: validar.py <fichero.txt> …  (o sin argumentos: todo). Imprime errores (hay que corregirlos) y avisos (hay que mirarlos)."""
 import sys, pathlib, contenido as c
 H = c.HERE / "contenido"
-fs = [pathlib.Path(x) for x in sys.argv[1:]] or sorted(H.glob("b*.txt")) + sorted(H.glob("palabras/w*.txt"))
+fs = [pathlib.Path(x) for x in sys.argv[1:]] or sorted(H.glob("b*.txt"), key=lambda f: int(f.stem[1:])) + sorted(H.glob("palabras/w*.txt"))
 bad = 0
 for f in fs:
     t = f.read_text(encoding="utf8")

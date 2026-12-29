@@ -42,14 +42,15 @@ const LV = {
   A1:{code:"M1", name:"Principiante", c:"var(--m1)"},
   A2:{code:"M2", name:"Elemental", c:"var(--m2)"},
   B1:{code:"M3", name:"Intermedio", c:"var(--m3)"},
-  B2:{code:"M5", name:"Avanzado", c:"var(--m5)"},
+  B2:{code:"M5", name:"Intermedio alto", c:"var(--m5)"},
+  C1:{code:"M6", name:"Avanzado", c:"var(--m6)"},
 };
-const LEVELS = ["A1","A2","B1","B2"];
+const LEVELS = ["A1","A2","B1","B2","C1"];
 const UNITS = DATA.units.map(([id, lvl, city, name, deck, tid, dlg]) => ({id, lvl, name, src:{deck}, tid, dlg}));
 /* Cada parada es una ciudad; cada ruta, una línea de tren real */
 const MAP = JSON.parse(document.getElementById("mapdata").textContent), ROUTES = MAP.routes, CITY = MAP.cities;
 const RC = r => `var(--r${r.num})`;
-const ROUTE_HEX = ["#C8322A", "#1F6FB2", "#B86B0C", "#2E8540", "#7A4FA0", "#0B8794"];
+const ROUTE_HEX = ["#C8322A", "#1F6FB2", "#B86B0C", "#2E8540", "#7A4FA0", "#B23A74", "#0B8794", "#66701C", "#2B4C9B", "#8F4B26"];
 (() => { let i = 0; ROUTES.forEach(r => r.stops.forEach((cid, j) => { const u = UNITS[i++]; u.city = cid; u.route = r; u.stopIdx = j; })); })();
 const cityOf = u => CITY[u.city];
 const routeUnits = r => UNITS.filter(u => u.route === r);
@@ -353,8 +354,9 @@ function journey() {
     if (i > 0) km += r.legs[i - 1].km; else if (ri > 0) km += MAP.transfers[ri - 1].km; }); });
   return {cities, regions:regs.size, km};
 }
-function unitUnlocked(u) { const i = unitIndex(u); return S.settings.unlockAll || i === 0 || unitDone(UNITS[i - 1]) || unitDone(u); }
-const currentUnit = () => UNITS.find(u => !unitDone(u)) || UNITS[UNITS.length - 1];
+function unitUnlocked(u) { const i = unitIndex(u); return S.settings.unlockAll || i === 0 || unitDone(UNITS[i - 1]) || unitDone(u) || (u.id === "u28" && unitDone(UNITS.find(x => x.id === "u27"))); }
+// La línea 6 (ampliación de B1) se añadió después de publicar la app: quien ya iba por el B2 no tiene que volver atrás
+const currentUnit = () => { const past = UNITS.some(u => /^u(2[89]|3[0-3])$/.test(u.id) && unitDone(u)); return UNITS.find(u => !unitDone(u) && !(past && u.route.id === "r7")) || UNITS.find(u => !unitDone(u)) || UNITS[UNITS.length - 1]; };
 function stepAvailable(u, k) {
   const st = unitSteps(u); const i = st.findIndex(s => s.k === k);
   return S.settings.unlockAll || unitDone(u) || st.slice(0, i).every(s => uState(u).s[s.k]);

@@ -4,7 +4,7 @@ function sentPool(lvl) {
   const out = []; const add = (it, es) => { const n = it.split(ANSWERS_SEP).length; if (n >= 3 && n <= 16 && !/[{}]/.test(it)) out.push([it, es]); };
   DATA.decks.filter(d => d.lvl === lvl).forEach(d => d.cards.forEach(c => c[2] && add(c[2], c[3])));
   STORIES.filter(s => s.lvl === lvl).forEach(s => s.s.forEach(([a, b]) => add(a.replace(/[«»]/g, ""), b)));
-  const q4 = Math.floor(NW / 4), k = LEVELS.indexOf(lvl); const band = [k * q4, (k + 1) * q4];
+  const k = LEVELS.indexOf(lvl), cut = [0, 400, 900, 1500, 2200, NW]; const band = [cut[k], cut[k + 1]];
   EXAMPLES.slice(band[0], band[1]).forEach(([a, b]) => add(a, b));
   DATA.dialogs.filter(d => d.lvl === lvl).forEach(d => Object.values(d.nodes).forEach(n => add(personal(n.it), personal(n.es))));
   const rec = out.filter(x => hasAudio(x[0])); return rec.length > 30 ? rec : out;   // si hay frases grabadas, solo esas
@@ -91,8 +91,10 @@ function playStory(from = 0) {
 /* =====================================================================
    FASE 2 · Test de nivel
    ===================================================================== */
+// En los niveles A, una pregunta por parada; desde B1, una de cada dos, para que no se haga eterno
+const PLC = PLACEMENT.filter((p, i) => /A/.test(UNITS[p.u].lvl) || (i - PLACEMENT.findIndex(x => !/A/.test(UNITS[x.u].lvl))) % 2 === 0);
 function startPlacement() {
-  const qs = PLACEMENT.map((p, i) => { const order = shuffle(p.o.map((_, j) => j)); return {type:"plc", stat:"plc", i, u:p.u, q:p.q, o:order.map(j => p.o[j]), a:order.indexOf(p.a)}; });
+  const qs = PLC.map((p, i) => { const order = shuffle(p.o.map((_, j) => j)); return {type:"plc", stat:"plc", i, u:p.u, q:p.q, o:order.map(j => p.o[j]), a:order.indexOf(p.a)}; });
   startSession("Test de nivel", qs, {requeue:false, color:"var(--m5)", kind:"placement", onDone: () => {
     const res = SES.plc || []; let place = null;
     for (let k = 0; k < res.length; k++) { const win = res.slice(k, k + 3); if (!res[k].ok && win.filter(x => !x.ok).length >= 2) { place = res[k].u; break; } }
@@ -128,7 +130,7 @@ VIEWS.practice = () => {
       ${card("go", IC.mic, "Pronunciación", "Pares mínimos, schwa, th, -ed, letras mudas, acento y habla encadenada", ' data-v="pron"')}
       ${card("deck", IC.words, "Falsos amigos", "actually, embarrassed, carpet, library…: el mazo completo", ' data-v="falsefriends"')}
       ${card("go", IC.book, "Cultura inglesa", `${Object.keys(CULTURE).length} notas: colas, té, pubs, el NHS, los bank holidays…`, ' data-v="culture"')}
-      ${card("plcIntro", IC.route, "Test de nivel", `${PLACEMENT.length} preguntas como máximo para encontrar tu parada`)}
+      ${card("plcIntro", IC.route, "Test de nivel", `${PLC.length} preguntas como máximo para encontrar tu parada`)}
       ${card("geoQuiz", IC.target, "Quiz de geografía", "Regiones y ciudades de tu ruta")}
       ${card("go", IC.spark, "Practicar en Claude", "Conversación libre, corrección de textos y ejercicios a tu medida", ' data-v="claude"')}
     </div>
@@ -138,7 +140,7 @@ VIEWS.culture = () => `<div class="stack"><div class="top">${backBtn()}<div clas
   ${UNITS.filter(u => CULTURE[u.id]).map(u => `<details class="culture" style="--lc:${RC(u.route)}"><summary><span class="label">${esc(cityOf(u).n)}</span><b>${esc(CULTURE[u.id].t)}</b></summary><p>${inline(CULTURE[u.id].b)}</p></details>`).join("")}</div>`;
 VIEWS.plcIntro = () => `<div class="stack">
   <div class="top">${backBtn()}<div class="grow"><div class="label">Level test</div><h1>¿En qué parada te subes?</h1></div></div>
-  <p>Son preguntas de gramática ordenadas de A1 a B2, una por parada. El test termina solo cuando empiezas a fallar a menudo, así que suele durar entre 3 y 6 minutos.</p>
+  <p>Son preguntas de gramática ordenadas de A1 a C1, de todas las líneas. El test termina solo cuando empiezas a fallar a menudo, así que suele durar entre 3 y 8 minutos.</p>
   <p class="small muted">No mires apuntes: si no sabes una respuesta, elige la que te suene mejor. El resultado nunca te hace retroceder.</p>
   <button class="btn primary full" data-a="plcStart">Empezar el test</button>
 </div>`;

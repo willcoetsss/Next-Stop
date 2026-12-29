@@ -258,8 +258,8 @@ function changeScene(u, nx) {
 function endScene() {
   return `<svg class="scene" viewBox="0 0 360 170" role="img" aria-label="Todas las rutas completadas">
     <rect width="360" height="170" fill="#16191C"/>
-    ${ROUTES.map((r, i) => `<path class="sc-line" style="animation-delay:${i * .2}s" d="M30 ${22 + i * 21}H${310 - i * 18}" stroke="${ROUTE_HEX[i]}" stroke-width="8" stroke-linecap="round"/><circle cx="${310 - i * 18}" cy="${22 + i * 21}" r="6" fill="#fff"/>`).join("")}
-    <text x="30" y="160" font-family="Archivo,sans-serif" font-weight="800" font-size="13" fill="#A9AFB5">From London to the Lakes: all of England</text>
+    ${ROUTES.map((r, i) => `<path class="sc-line" style="animation-delay:${i * .2}s" d="M30 ${16 + i * 13}H${320 - i * 13}" stroke="${ROUTE_HEX[i]}" stroke-width="6" stroke-linecap="round"/><circle cx="${320 - i * 13}" cy="${16 + i * 13}" r="4.5" fill="#fff"/>`).join("")}
+    <text x="30" y="160" font-family="Archivo,sans-serif" font-weight="800" font-size="13" fill="#A9AFB5">From Paddington to the Meridian: all of England</text>
   </svg>`;
 }
 
@@ -379,7 +379,7 @@ function startUnitStep(u, k) {
         const scene = !nx ? "end" : nx.route !== r ? "change" : "arrive";
         const km = r.legs.reduce((a, l) => a + l.km, 0); const ri = ROUTES.indexOf(r);
         const msg = scene === "arrive" ? "" : `Has recorrido las ${r.stops.length} ciudades de <b>${esc(r.name)}</b>: ${r.stops.map(x => esc(CITY[x].n)).join(" → ")}, unos ${km} km por ${esc(andJoin(r.regions))}.` +
-          (nx ? ` ${esc(MAP.transfers[ri].info)}` : " Congratulations! Has recorrido Inglaterra entera, de Londres a los Lagos.");
+          (nx ? ` ${esc(MAP.transfers[ri].info)}` : " Congratulations! Has recorrido Inglaterra entera, de Paddington al meridiano de Greenwich.");
         return {headline: scene === "change" ? `Ruta ${r.num} completada` : scene === "end" ? "End of the line!" : `${c.n}: parada superada`,
           msg, leg: scene === "arrive" ? `Hacia ${cityOf(nx).n}: ${r.legs[u.stopIdx].info}` : "",
           cta:"Ver el mapa", scene, uid:u.id, nid:nx && nx.id};
